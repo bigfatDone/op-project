@@ -1,0 +1,76 @@
+{
+  "name": "eleDeliverManage",
+  "api": {
+    "create": "/comprehensive/elec/contract/template/create",
+    "update": "/comprehensive/elec/contract/template/publish",
+    "records": "/comprehensive/elec/contract/template/pageFindByCriteria",
+    "delete": "/comprehensive/elec/contract/template/delete",
+    "read": "/comprehensive/elec/contract/template/getById"
+  },
+  "pages": {
+    "list": true,
+    "detail": true,
+    "dialogDetail": false
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "电子签类型",
+      "property": "type",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "发布状态",
+      "property": "status",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "流程状态",
+      "property": "wfStatus",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "发布时间",
+      "property": "publishDt",
+      "type": "datePicker",
+      "options": []
+    },
+    {
+      "label": "电子签发布ID/电子签发布名称关键字",
+      "property": "keyword",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    { "label": "序号", "prop": "index", "width": 50, "type": "index" },
+    { "label": "电子签发布ID", "prop": "id", "width": 150 },
+    { "label": "电子签发布名称", "prop": "name", "width": 200 },
+    { "label": "所属事业部", "prop": "belongMarketClassifyName", "width": 140 },
+    { "label": "发布状态", "prop": "status", "width": 100 },
+    { "label": "发布总数", "prop": "pubTotal", "width": 100, "className": "orangeColor" },
+    { "label": "发布成功数量", "prop": "pubSucess", "width": 140, "className": "orangeColor" },
+    { "label": "发布失败数量", "prop": "pubFail", "width": 100, "className": "orangeColor" },
+    { "label": "发布省份", "prop": "province", "width": 140 },
+    { "label": "发布品类", "prop": "category", "width": 100 },
+    { "label": "发布年份", "prop": "year", "width": 100 },
+    { "label": "流程状态", "prop": "wfStatus", "width": 100 },
+    { "label": "当前节点", "prop": "wfCurNode", "width": 120 },
+    { "label": "当前节点处理人", "prop": "wfCurAssignees", "width": 120 },
+    { "label": "电子签发布类型", "prop": "type", "width": 120 },
+    { "label": "发布部门", "prop": "department", "width": 120 },
+    { "label": "接收范围", "prop": "receiveRange", "width": 140, "type": "receiveRange" },
+    { "label": "发布人", "prop": "publisher", "width": 140 },
+    { "label": "发布时间", "prop": "pubDt", "width": 200 },
+    { "label": "创建人", "prop": "creator", "width": 140 },
+    { "label": "所属电子签模板ID", "prop": "tempBusinessKey", "width": 150 },
+    { "label": "所属电子签模板版本", "prop": "tempVersion", "width": 150 }
+  ]
+}

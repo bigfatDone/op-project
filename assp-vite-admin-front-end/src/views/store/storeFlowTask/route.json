@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "StoreStoreFlowTaskList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "StoreFlowTaskDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

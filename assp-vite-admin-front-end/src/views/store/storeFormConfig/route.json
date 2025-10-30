@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "StoreStoreFormConfigList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "StoreFormConfigDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

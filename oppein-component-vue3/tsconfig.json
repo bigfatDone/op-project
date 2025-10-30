@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "jsx": "preserve",
+    "jsxImportSource": "vue",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    /* Bundler mode */
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@oppein/vue-component-plus": ["./packages/vue-component-plus"],
+      "@oppein-component-plus/*": ["./packages/*"]
+    },
+    "resolveJsonModule": true,
+    "types": ["@vue/runtime-dom", "element-plus"],
+    "allowImportingTsExtensions": true,
+    /* Linting */
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noEmit": true,
+    "allowSyntheticDefaultImports": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "packages/**/*.ts",
+    "packages/**/*.tsx",
+    "packages/**/*.vue",
+    "playgrounds/**/*.ts",
+    "playgrounds/**/*.tsx",
+    "playgrounds/**/*.vue",
+    "scripts/**/*.ts",
+    "scripts/build-component.ts"
+  ],
+  "exclude": ["node_modules", "**/dist/**/*", "packages/easy-curd/pages/**/*"]
+}

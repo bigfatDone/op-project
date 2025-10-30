@@ -1,0 +1,27 @@
+{
+
+	"import('vue').Ref<<your_key>>": {
+		"prefix": "reftype",
+		"scope": "javascript,typescript",
+		"body": [
+			"import('vue').Ref<$1>"
+		],
+		"description": "import('vue').Ref<<your_key>>"
+	},
+	"importproxyGetCurrentInstance": {
+		"prefix": "importinst",
+		"scope": "vue, javascript, typescript",
+		"body": [
+			"import { proxyGetCurrentInstance } from '@/helper/getCurrentInstance'"
+		],
+		"description": "import proxyGetCurrentInstance"
+	},
+	"proxyGetCurrentInstance": {
+		"prefix": "getinst",
+		"scope": "vue, javascript, typescript",
+		"body": [
+			"const {$1} = proxyGetCurrentInstance()"
+		],
+		"description": "use proxyGetCurrentInstance"
+	}
+}

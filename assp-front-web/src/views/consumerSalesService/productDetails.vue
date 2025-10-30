@@ -1,0 +1,358 @@
+<template>
+  <div class="market-list">
+    <div class="search-container">
+      <el-row :gutter="10">
+        <el-col :span="4">
+          <el-input
+            clearable
+            v-model="marketParams.installOrderNo"
+            placeholder="单号精确查询"
+          ></el-input>
+        </el-col>
+        <el-col :span="4">
+          <el-input
+            clearable
+            v-model="marketParams.userSearchKey"
+            placeholder="客户姓名关键字模糊查询"
+          ></el-input>
+        </el-col>
+        <el-col :span="4">
+          <el-input
+            clearable
+            v-model="marketParams.userSearchKey"
+            placeholder="客户联系电话精确查询"
+          ></el-input>
+        </el-col>
+        <el-col :span="4">
+          <el-input
+            clearable
+            v-model="marketParams.organizationSearchKey"
+            placeholder="商场名称关键字模糊查询"
+          ></el-input>
+        </el-col>
+        <el-col :span="4">
+          <el-input
+            clearable
+            v-model="marketParams.organizationSearchKey"
+            placeholder="产品型号关键字模糊查询"
+          ></el-input>
+        </el-col>
+      </el-row>
+      <el-row style="text-align: right;">
+        <el-col>
+          <el-button type="primary" @click="search()">搜索</el-button>
+          <el-button type="primary" @click="exportData">导出</el-button>
+        </el-col>
+      </el-row>
+    </div>
+    <div class="list-container">
+      <op-table :data="tableData" :loading="loading">
+        <op-column
+          v-for="(column, index) in tableHeader"
+          :key="index"
+          :type="column.type"
+          :width="column.width"
+          :template="column.template"
+          :min-width="column.minWidth"
+          :label="column.name"
+          :prop="column.key"
+          :fixed="column.fixed"
+        ></op-column>
+      </op-table>
+      <el-pagination
+        @size-change="search()"
+        @current-change="search()"
+        :current-page.sync="marketParams.pageNo"
+        :page-sizes="[10, 20, 50, 100, 200, 300]"
+        :page-size.sync="marketParams.pageSize"
+        :total="total"
+        layout="total, sizes, prev, pager, next, jumper"
+        class="pagination"
+      ></el-pagination>
+    </div>
+  </div>
+</template>
+<script>
+import { defineComponent, ref } from "@vue/composition-api";
+import consumerSalesService from "@/api/consumerSalesService";
+import utils from "@/utils.js";
+import { useRouter } from "@/hooks/useVueApi";
+import { HookFunction } from "@oppein/oppein-component";
+const { useDictData } = HookFunction;
+import ucApi from "@/api/uc";
+import { useLinkToIframe } from "../../hooks/useLinkToIframe.js";
+
+export default defineComponent({
+  name: "integralRecord",
+  components: {},
+  props: {
+    id: {
+      type: String,
+      default: ""
+    }
+  },
+  setup(props) {
+    const user = JSON.parse(sessionStorage.getItem("currentUser"));
+    const { routeToWithIframe } = useLinkToIframe(
+      process.env.VUE_APP_WORK_ORDER
+    );
+    const marketParams = ref({
+      pageSize: 20,
+      pageNo: 1,
+      startTime: null,
+      endTime: null,
+      installOrderNo: "",
+      belongMarketClassify: ""
+    });
+    const serverType = ref("");
+    const total = ref(0);
+    const router = useRouter();
+    const tableData = ref([]);
+    const tableHeader = [
+      {
+        name: "序号",
+        type: "index",
+        fixed: "left"
+      },
+      {
+        name: "售服单号",
+        fixed: "left",
+        width: 200,
+        key: "installOrderNo",
+        template: (h, props) => {
+          return h(
+            "el-link",
+            {
+              props: {
+                type: "primary",
+                size: "small"
+              },
+              style: {
+                fontSize: "12px"
+              }
+              // on: {
+              //   click: () => {
+              //     gotoInstallRecord(props.row);
+              //   }
+              // }
+            },
+            [props.row.installOrderNo]
+          );
+        }
+      },
+      { name: "客户姓名", width: 160, key: "name" },
+      { name: "客户联系电话", width: 160, key: "name" },
+      { name: "商场名称", width: 160, key: "name" },
+      { name: "型号", width: 160, key: "name" },
+      { name: "产品名称", width: 260, key: "name" },
+      { name: "其他品类", width: 260, key: "name" ,
+        template: (h, props) => {
+          return translateCategory(props.row.otherCategory);
+        }
+      },
+      { name: "所属事业线", width: 120, key: "belongMarketClassifyName" }
+
+      // {
+      //   name: "客户姓名",
+      //   width: 160,
+      //   key: "item",
+      //   template: (h, props) => {
+      //     return h("span", {}, translateItem(props.row.item));
+      //   }
+      // },
+    ];
+    const loading = ref(false);
+    let installTimes = ref([]);
+    getTreeDictData;
+    const { ROOT_market_classify, getTreeDictData, getDictData } = useDictData([
+      "ROOT_market_classify"
+    ]);
+    const search = () => {
+      loading.value = true;
+      consumerSalesService
+        .installPoints(marketParams.value)
+        .then(res => {
+          if (res.status === 200 && res.data.status) {
+            tableData.value = res.data.data.records;
+            total.value = res.data.data.total;
+          }
+        })
+        .finally(() => {
+          loading.value = false;
+        });
+    };
+
+    const translateCategory = value => {
+      let text = "";
+      switch (value) {
+        case "CDBH":
+          text = "百货电器";
+          break;
+        case "ZNMT":
+          text = "智能马桶";
+          break;
+        default:
+          break;
+      }
+      return text;
+    };
+    const translateStatus = value => {
+      let text = "";
+      switch (value) {
+        case "ISSUED":
+          text = "已发放";
+          break;
+        default:
+          break;
+      }
+      return text;
+    };
+    const getinitializeTime = () => {
+      var today = new Date();
+      let firstDate = new Date(
+        today.getFullYear(),
+        today.getMonth(),
+        1
+      ).getTime();
+      let lastDay =
+        new Date(today.getFullYear(), today.getMonth() + 1, 1).getTime() - 1;
+      installTimes.value = [firstDate, lastDay];
+      search();
+    };
+    const selectedExpectTime = val => {
+      if (val !== null && installTimes.value[1]) {
+        installTimes.value[1] = installTimes.value[1] + 86399999;
+      }
+    };
+    const gotoInstallRecord = row => {
+      routeToWithIframe({
+        name: "installRecord",
+        query: { no: row.installOrderNo }
+      });
+    };
+
+    const exportData = () => {
+      var date = new Date();
+      var year = String(date.getFullYear());
+      var month = String(date.getMonth() + 1);
+      var strDate = String(date.getDate());
+      if (month < 10) {
+        month = "0" + month;
+      }
+      if (strDate < 10) {
+        strDate = "0" + strDate;
+      }
+      let time = year + month + strDate;
+      loading.value = true;
+      consumerSalesService
+        .contentExport(marketParams.value)
+        .then(res => {
+          if (res.status === 200) {
+            const eleLink = document.createElement("a");
+            eleLink.download = "报修产品明细表" + time + ".xlsx";
+            eleLink.style.display = "none";
+            eleLink.href = URL.createObjectURL(res.data);
+            document.body.appendChild(eleLink);
+            eleLink.click();
+            document.body.removeChild(eleLink);
+            loading.value = false;
+          }
+        })
+        .catch(error => {
+          console.error(error);
+        });
+    };
+    const getUcInfo = () => {
+      ucApi.getCurrentUser({ platformType: "ASSP_CS" }).then(res => {
+        if (res.data.status) {
+          let roleList = res.data.roleList;
+          let belongMarketClassify = user.allBelongClassify[0];
+          // 存在售服平台-集团管理员、售服平台-超级管理员：选项值显示全量事业线，默认选中第一个（因为目前只有衣柜所有默认选中衣柜）
+          if (
+            roleList.some(
+              val =>
+                val.code === "assp_cs_group_admin" ||
+                val.code === "assp_cs_super_admin"
+            )
+          ) {
+            ROOT_market_classify.value.unshift({
+              value: null,
+              label: "全部"
+            });
+            if (
+              marketParams.value.belongMarketClassify === "" ||
+              marketParams.value.belongMarketClassify === null ||
+              marketParams.value.belongMarketClassify === undefined
+            ) {
+              marketParams.value.belongMarketClassify = null;
+            }
+          } else {
+            const user = JSON.parse(sessionStorage.getItem("currentUser"));
+            marketParams.value.belongMarketClassify = user.allBelongClassify[0];
+            if (marketParams.value.belongMarketClassify === "OP-YXZNBM") {
+              ROOT_market_classify.value = [
+                { value: "OP-YXZNBM", label: "营销职能部门" }
+              ];
+            } else {
+              ROOT_market_classify.value = [];
+            }
+          }
+          // proxy.$forceUpdate();
+          search();
+        }
+      });
+    };
+    // 判断是集团端/还是经销商端
+    const judgementServerType = () => {
+      user.attributes.departmentType === "oppein"
+        ? (serverType.value = "group")
+        : (serverType.value = "agent");
+    };
+    judgementServerType();
+    getTreeDictData("ROOT_market_classify").then(val => {
+      getUcInfo();
+    });
+    getinitializeTime();
+    return {
+      marketParams,
+      loading,
+      search,
+      tableHeader,
+      tableData,
+      total,
+      translateStatus,
+      installTimes,
+      getinitializeTime,
+      gotoInstallRecord,
+      selectedExpectTime,
+      exportData,
+      ROOT_market_classify,
+      serverType,
+      judgementServerType,
+      translateCategory
+    };
+  }
+});
+</script>
+<style lang="scss" scoped>
+.datePick {
+  width: calc(100% - 68px);
+}
+.market-list {
+  .search-container {
+    .el-row .el-col {
+      margin-bottom: 15px;
+    }
+  }
+  .pagination {
+    text-align: right;
+  }
+}
+.title {
+  font-size: 14px;
+}
+.createTimelabel {
+  display: inline-block;
+  width: 68px;
+}
+</style>

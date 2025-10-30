@@ -1,0 +1,73 @@
+{
+  "name": "eleSignManage",
+  "api": {
+    "records": "/comprehensive/elec/contract/pub/instance/pageFindByCriteria",
+    "read": "/comprehensive/elec/contract/pub/instance/current/signUrl"
+  },
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": true
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "发布时间",
+      "property": "initiationDt",
+      "type": "date",
+      "options": []
+    },
+    {
+      "label": "请输入电子签发布ID/电子签发布名称关键字",
+      "property": "insKey",
+      "type": "input"
+    },
+    {
+      "label": "请输入商场组织编码/商场名称关键字搜索",
+      "property": "orgKey",
+      "type": "input"
+    },
+    {
+      "label": "请输入文档标题/流程编号关键字搜索",
+      "property": "docKey",
+      "type": "input"
+    },
+    {
+      "label": "请输入待签署人姓名/待签署人手机号码关键词搜索",
+      "property": "signerKey",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    { "width": 70, "type": "selection", "fixed": "left" },
+    { "name": "序号", "width": 70, "type": "index" },
+    { "label": "流程编号", "prop": "id", "width": 170 },
+    { "label": "文档标题", "prop": "docTitle", "width": 370 },
+    { "label": "所属事业部", "prop": "belongMarketClassifyName", "width": 160 },
+    { "label": "所属线别", "prop": "belongLineName", "width": 120 },
+    { "label": "商场组织编码", "prop": "orgNo", "width": 120 },
+    { "label": "商场名称", "prop": "orgName", "width": 160 },
+    { "label": "商场省份", "prop": "orgProvince", "width": 140 },
+    { "label": "发起时间", "prop": "flowStartDt", "width": 160 },
+    { "label": "状态", "prop": "flowStatus", "width": 120 },
+    { "label": "签署方", "prop": "flowSigners", "width": 320 },
+    { "label": "待签署人姓名", "prop": "signer", "width": 120 },
+    { "label": "待签署人手机号码", "prop": "signerMobile", "width": 140 },
+    { "label": "待签署人工号", "prop": "signerNo", "width": 140 },
+    { "label": "签署时间", "prop": "flowEndDt", "width": 160 },
+    { "label": "发布年份", "prop": "pubYear", "width": 120 },
+    { "label": "发布省份", "prop": "pubProvince", "width": 160 },
+    { "label": "发布品类", "prop": "pubCategory", "width": 120 },
+    { "label": "发布人", "prop": "publisher", "width": 120 },
+    { "label": "作废原因", "prop": "flowCancelReason", "width": 170 },
+    { "label": "电子签发布ID", "prop": "pubId", "width": 170 },
+    { "label": "电子签发布名称", "prop": "pubName", "width": 170 },
+    { "label": "所属电子签模板ID", "prop": "tempBusinessKey", "width": 170 },
+    { "label": "所属电子签模板版本", "prop": "tempVersion", "width": 170 }
+  ]
+}

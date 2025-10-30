@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "CustomerManageList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "CustomerManageDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

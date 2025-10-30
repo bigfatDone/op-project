@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "PayCenterUpReconcilationList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "PayCenterUpReconcilationDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

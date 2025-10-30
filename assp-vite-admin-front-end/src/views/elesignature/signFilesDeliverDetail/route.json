@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "SignFilesDeliverDetailList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "SignFilesDeliverDetailDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

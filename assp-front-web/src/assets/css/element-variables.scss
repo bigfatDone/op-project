@@ -1,0 +1,12 @@
+/* 改变主题色变量 */
+// $--color-primary: #646cff;
+$--color-primary: #f08519;
+$--color-secondary: #dfebfc;
+
+/* 左侧树宽度设置 */
+$--aside-width: 230px;
+
+//主要的一步：
+:export {
+  aside_width: $--aside-width;
+}

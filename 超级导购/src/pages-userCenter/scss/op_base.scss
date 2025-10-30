@@ -1,0 +1,65 @@
+span,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  vertical-align: baseline;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  appearance: none !important;
+}
+.op_main {
+  float: none;
+  padding: 0;
+  margin: 0 auto;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  -webkit-touch-callout: none;
+}
+.op_main:after {
+  display: table;
+  content: '';
+  clear: both;
+}
+.op_height100 {
+  height: 100vh;
+}
+.op_min_height100 {
+  min-height: 100vh;
+}
+.op_main2 {
+  @extend .op_position_relative;
+  @extend .op_width_100;
+  @extend .op_height_100;
+}
+
+/* 必填项 */
+.op_required:before {
+  content: '*';
+  color: red;
+  margin-right: 5rpx;
+  vertical-align: middle;
+}
+// 旧的：从assets/css迁移过来的
+.reset-button {
+  border: none;
+  border-radius: 0;
+  background: none;
+  &:after {
+    border: none;
+    border-radius: 0;
+  }
+}
+
+ul,
+li {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}

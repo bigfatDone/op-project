@@ -1,0 +1,19 @@
+{
+  "extends": "../../config/tsconfig.lib.json",
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".",
+    "paths": {
+      "@src/*": [
+        "src/*"
+      ]
+    },
+    "types": [
+      "@dcloudio/types",
+      "miniprogram-api-typings"
+    ]
+  },
+  "include": [
+    "./src"
+  ]
+}

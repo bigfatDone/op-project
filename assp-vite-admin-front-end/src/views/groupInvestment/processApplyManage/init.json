@@ -1,0 +1,150 @@
+{
+  "name": "processApplyManage",
+  "api": {
+    "create": "",
+    "update": "",
+    "read": "",
+    "records": "/investment/potentialCustomerFlowIns/pageFindByCriteria",
+    "delete": "",
+    "export": "",
+    "import": ""
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "流程类型",
+      "property": "flowType",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "流程状态",
+      "property": "flowStatus",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "是否废弃",
+      "property": "hasCancel",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "申请日期",
+      "property": "time",
+      "type": "time"
+    },
+    {
+      "label": "流程编码",
+      "property": "flowInstanceId",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "type": "index",
+      "label": "序号",
+      "width": 80
+    },
+    {
+      "prop": "flowInstanceId",
+      "label": "流程编号",
+      "width": 150
+    },
+    {
+      "prop": "flowTitle",
+      "label": "标题",
+      "width": 250
+    },
+    {
+      "prop": "flowType",
+      "label": "流程类型",
+      "width": 150
+    },
+    {
+      "prop": "flowStatus",
+      "label": "状态",
+      "width": 150
+    },
+    {
+      "prop": "hasCancel",
+      "label": "是否废弃",
+      "width": 150
+    },
+    {
+      "prop": "customerName",
+      "label": "客户姓名",
+      "width": 150
+    },
+    {
+      "prop": "customerMobile",
+      "label": "客户手机号码",
+      "width": 150
+    },
+    {
+      "prop": "belongMarketClassifyName",
+      "label": "所属事业部",
+      "width": 150
+    },
+    {
+      "prop": "channel",
+      "label": "招商渠道",
+      "width": 150
+    },
+    {
+      "prop": "brandCategoryName",
+      "label": "品牌-品类",
+      "width": 150
+    },
+    {
+      "prop": "belongLineName",
+      "label": "所属线别",
+      "width": 150
+    },
+    {
+      "prop": "marketLevelName",
+      "label": "市场级别",
+      "width": 150
+    },
+    {
+      "prop": "province",
+      "label": "所属省级",
+      "width": 150
+    },
+    {
+      "prop": "city",
+      "label": "所属地级市",
+      "width": 150
+    },
+    {
+      "prop": "county",
+      "label": "所属县级",
+      "width": 150
+    },
+    {
+      "prop": "currNodeName",
+      "label": "当前节点",
+      "width": 150
+    },
+    {
+      "prop": "currUserName",
+      "label": "当前节点处理人",
+      "width": 150
+    },
+    {
+      "prop": "applicant",
+      "label": "申请人",
+      "width": 150
+    },
+    {
+      "prop": "applicantTime",
+      "label": "申请时间",
+      "width": 180
+    }
+  ]
+}

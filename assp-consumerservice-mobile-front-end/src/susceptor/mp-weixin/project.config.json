@@ -1,0 +1,31 @@
+{
+    "miniprogramRoot": "miniprogram/",
+    "pluginRoot": "plugin/",
+    "compileType": "plugin",
+    "srcMiniprogramRoot": "miniprogram/",
+    "appid": "wx218cf83de337f0dc",
+    "pluginAppid": "wx5f094b7e59912d3e",
+    "libVersion": "2.30.1",
+    "packOptions": {
+        "ignore": [],
+        "include": []
+    },
+    "setting": {
+        "babelSetting": {
+            "ignore": [],
+            "disablePlugins": [],
+            "outputPath": ""
+        },
+        "urlCheck": true,
+        "es6": false,
+        "packNpmRelationList": [],
+        "compileHotReLoad": false,
+        "bigPackageSizeSupport": false
+    },
+    "condition": {},
+    "editorSetting": {
+        "tabIndent": "insertSpaces",
+        "tabSize": 4
+    },
+    "simulatorPluginLibVersion": {}
+}

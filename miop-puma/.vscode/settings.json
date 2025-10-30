@@ -1,0 +1,11 @@
+{
+  "path-intellisense.mappings": {
+    "@/": "${workspaceRoot}/src/",
+    "pkg": "${workspaceRoot}/packages"
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.formatOnSave": false,
+  "files.eol": "\n",
+}

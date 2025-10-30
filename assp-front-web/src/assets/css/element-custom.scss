@@ -1,0 +1,41 @@
+@import "element-variables.scss";
+
+/* 改变 icon 字体路径变量，必需 */
+$--font-path: "~element-ui/lib/theme-chalk/fonts";
+
+@import "~element-ui/packages/theme-chalk/src/index";
+@import "../icon/iconfont.css";
+
+:root {
+  --primary-color: #f08519;
+  --primary-color-light: #fce3ca;
+}
+
+.background-primary {
+  background-color: var(--primary-color);
+}
+.el-table__cell {
+  padding-top: 4px!important;
+  padding-bottom: 4px!important;
+}
+
+.v-modal {
+  z-index: 1998 !important;
+}
+
+.el-tooltip__popper.is-dark {
+  max-width: 700px !important;
+}
+.el-checkbox {
+  margin-left: 0 !important;
+}
+.el-input.is-disabled .el-input__inner {
+  color: #000 !important;
+}
+.el-textarea.is-disabled .el-textarea__inner {
+  color: #000 !important;
+}
+
+.el-form-item--small.el-form-item {
+  margin-bottom: 9px;
+}

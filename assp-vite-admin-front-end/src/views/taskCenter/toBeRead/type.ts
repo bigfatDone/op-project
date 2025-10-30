@@ -1,0 +1,37 @@
+export interface ToBeReadType {
+  createBy: string
+  updateBy: null
+  createTime: string
+  updateTime: null
+  createOrgId: null
+  typeId: string
+  typeName: string
+  id: string
+  name: string
+  subject: string
+  procInstId: string
+  taskId: null
+  execId: null
+  nodeId: null
+  procDefId: null
+  procDefKey: null
+  procDefName: string
+  ownerId: null
+  ownerName: null
+  assigneeId: null
+  assigneeName: null
+  status: null
+  priority: null
+  dueTime: null
+  suspendState: null
+  parentId: null
+  bpmnInstId: null
+  bpmnDefId: null
+  supportMobile: null
+  isRead: number
+  isRevoke: number
+  dataType: string
+  urlPc: null
+  urlApp: null
+  businessPage: null
+}

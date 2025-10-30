@@ -1,0 +1,132 @@
+{
+  "name": "customerFollowList",
+  "pages": {
+    "list": true,
+    "detail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "read": "",
+    "records": "/investment/smartQuery",
+    "delete": "",
+    "export": "/investment/followRecord/export",
+    "import": ""
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "招商渠道",
+      "property": "channel",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "欲投资城市",
+      "property": "district",
+      "type": "region"
+    }
+  ],
+  "tableConfig": [
+    {
+      "type": "index",
+      "label": "序号",
+      "width": 80
+    },
+    {
+      "prop": "customerName",
+      "label": "客户姓名",
+      "width": 150
+    },
+    {
+      "prop": "customerMobile",
+      "label": "客户手机号码",
+      "width": 150
+    },
+    {
+      "prop": "staffName",
+      "label": "招商专员姓名",
+      "width": 150
+    },
+    {
+      "prop": "staffNo",
+      "label": "招商专员工号",
+      "width": 150
+    },
+    {
+      "prop": "type",
+      "label": "跟进形式",
+      "width": 150
+    },
+    {
+      "prop": "followDt",
+      "label": "跟进日期",
+      "width": 150
+    },
+    {
+      "prop": "situationDesc",
+      "label": "跟进情况描述",
+      "width": 150
+    },
+    {
+      "prop": "nextStep",
+      "label": "下一步计划",
+      "width": 150
+    },
+    {
+      "prop": "nextStepRemindDt",
+      "label": "下一步跟进计划提醒",
+      "width": 150
+    },
+    {
+      "prop": "followPersonName",
+      "label": "跟进人",
+      "width": 150
+    },
+    {
+      "prop": "createDt",
+      "label": "登记跟进时间",
+      "width": 150
+    },
+    {
+      "prop": "belongMarketClassifyName",
+      "label": "所属事业部",
+      "width": 150
+    },
+    {
+      "prop": "channel",
+      "label": "招商渠道",
+      "width": 150
+    },
+    {
+      "prop": "brandCategoryName",
+      "label": "品牌-品类",
+      "width": 150
+    },
+    {
+      "prop": "province",
+      "label": "所属省份",
+      "width": 150
+    },
+    {
+      "prop": "city",
+      "label": "所属地级市",
+      "width": 150
+    },
+    {
+      "prop": "county",
+      "label": "所属县级",
+      "width": 150
+    },
+    {
+      "prop": "sourceChannel",
+      "label": "来源渠道",
+      "width": 150
+    }
+  ]
+}

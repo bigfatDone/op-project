@@ -1,0 +1,40 @@
+{
+  "name": "@oppein/easy-curd",
+  "version": "0.0.44",
+  "description": "",
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "main": "index.js",
+  "bin": {
+    "easycurd": "./index.mjs"
+  },
+  "scripts": {
+    "template": "plop --plopfile ./src/index.mjs",
+    "pub": "pnpm publish --access=public --no-git-checks"
+  },
+  "publishConfig": {
+    "registry": "http://10.10.2.120:8081/repository/op-ui-component/"
+  },
+  "peerDependencies": {
+    "@oppein-component-plus/hooks": "workspace: *",
+    "@oppein-component-plus/services": "workspace: *",
+    "@oppein-component-plus/utils": "workspace: *",
+    "@oppein-lib/op-upload": "0.1.18",
+    "@oppein/vue-component-plus": "workspace: *",
+    "@vueuse/core": ">=10.11.0",
+    "vue-demi": ">=0.14.8"
+  },
+  "dependencies": {
+    "@oppein-component-plus/hooks": "workspace: *",
+    "@oppein-component-plus/services": "workspace: *",
+    "@oppein-component-plus/utils": "workspace: *",
+    "@oppein/vue-component-plus": "workspace: *"
+  },
+  "devDependencies": {
+    "commander": "^12.1.0",
+    "minimist": "^1.2.8",
+    "plop": "^4.0.1",
+    "terminal-kit": "^3.1.1"
+  }
+}

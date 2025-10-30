@@ -1,0 +1,111 @@
+import type { Ref } from 'vue'
+import { computed, reactive, ref } from 'vue'
+import type { FormConfig, SelectOptions } from '@oppein/vue-component-plus'
+import { ElMessage } from 'element-plus'
+import type { FormInstance } from 'element-plus'
+{{#if (hasFieldType formConfig 'upload')}}
+import type { UploadFile } from '@oppein-component-plus/hooks'
+{{/if}}
+
+import { {{#if (hasArrayValue dictKeys)}}useDictData,{{/if}} useFormValidate } from '@oppein-component-plus/hooks'
+import { updateObject } from '@oppein-component-plus/utils'
+
+{{#if api.read}}
+import { read{{name}}Detail } from '../api'
+{{/if}}
+
+export interface FormData {
+  id: string,
+  {{#each keyList}}
+    {{this.property}}: {{#if (eq this.type 'upload')}}UploadFile[]{{else}}string{{/if}},
+  {{/each}}
+}
+
+export function use{{name}}Form() {
+  const formRef: Ref<FormInstance | null> = ref(null)
+  const { validate } = useFormValidate(formRef)
+
+  /** **** 表单options */
+  {{#each formConfig}}
+    {{{ createOptions this }}}
+  {{/each}}
+
+  // 从这里开始实现options的获取
+
+  // 获取字典数据
+  {{#if (hasArrayValue dictKeys)}}
+  const { getDictData } = useDictData([{{#each dictKeys}}'{{this}}',{{/each}}])
+  getDictData().then((dictData) => {
+    {{#each formConfig}}
+      {{#if this.dict}}
+        {{this.property}}Options.value = dictData['{{this.dict}}'].value
+      {{/if}}
+    {{/each}}
+  })
+  {{/if}}
+
+  /** *** 表单数据 */
+  const formData = reactive<FormData>({
+    id: '',
+     {{#each keyList}}
+        {{this.property}}: {{#if (eq this.type 'upload')}}[]{{else}}''{{/if}},
+     {{/each}}
+  })
+
+    // 获取详情页数据
+  async function getDetailData(id: string) {
+    // FIXME: 根据需求处理详情对接
+    {{#if api.read}}
+    const res = await read{{name}}Detail(id)
+    if(res.status) {
+      updateObject(formData, res.data)
+    }
+    {{/if}}
+  }
+   async function setDetailData(data: FormData) {
+    updateObject(formData, data)
+  }
+
+  // 表单编辑保存数据
+  async function handleSave(): Promise<boolean> {
+    console.log(formData)
+    // FIXME: 自行根据具体的后端接口修改逻辑
+    const valid = await validate()
+    if(valid) {
+      ElMessage.success('保存成功')
+    }
+    return valid
+  }
+
+  // 新增表单数据
+  async function handleCreate(): Promise<boolean> {
+    console.log(formData)
+    // FIXME: 自行根据具体的后端接口修改逻辑
+    const valid = await validate()
+    if(valid) {
+      ElMessage.success('新增成功')
+    }
+    return valid
+  }
+
+  // searchConfig主要提供给列表搜索组件使用
+  const searchConfig = computed<FormConfig[]>(() => [
+  {{#each formConfig}}
+    {{{ createSearchConfig this}}}
+  {{/each}}  
+  ])
+
+  return {
+    formRef,
+    searchConfig,
+    formData,
+    handleSave,
+    handleCreate,
+    getDetailData,
+    setDetailData,
+
+  {{#each optionsFields}}
+    {{this}},
+  {{/each}}
+  }
+}

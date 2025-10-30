@@ -1,0 +1,231 @@
+[{
+  "table_name": "",
+  "field_name": "marketType",
+  "field_desc": "卖场类型",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_market_type",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#mai_chang_lei_xing",
+          "field_desc": "卖场类型",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "shopDecorateType",
+  "field_desc": "整改类型",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_reform_type",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#zheng_gai_lei_xing",
+          "field_desc": "整改类型",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "shopType",
+  "field_desc": "店面类型",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_shop_type",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#dian_mian_lei_xing",
+          "field_desc": "店面类型",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "shopPositionType",
+  "field_desc": "店面位置",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_shop_location",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#dian_mian_wei_zhi",
+          "field_desc": "店面位置",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "shopChannel",
+  "field_desc": "店面渠道",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_shop_channel",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#dian_mian_qu_dao",
+          "field_desc": "店面渠道",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "marketLayout",
+  "field_desc": "卖场布局",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_maket_arrangement",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#mai_chang_bu_ju",
+          "field_desc": "卖场布局",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "customerProperty",
+  "field_desc": "客户性质",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "ROOT_ASSP_customer_properties",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#ke_hu_xing_zhi",
+          "field_desc": "客户性质",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "shopTotalArea",
+  "field_desc": "店面总面积",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_subsidy_apply_info_assp_ba",
+          "field_name": "dyfo_subsidy_apply_info_assp_ba#dian_mian_zong_mian_ji",
+          "field_desc": "店面总面积",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "acceptanceArea",
+  "field_desc": "验收面积",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_yf_subsidy_assp",
+          "field_name": "dyfo_yf_subsidy_assp#ni_yan_shou_mian_ji",
+          "field_desc": "拟验收面积(㎡)",
+          "default_value": ""
+      }, {
+          "table_name": "dyfo_hx_subsidy_assp",
+          "field_name": "dyfo_hx_subsidy_assp#yan_shou_mian_ji",
+          "field_desc": "验收面积(㎡)",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "lastCompleteRenovationTime",
+  "field_desc": "上一次全新装修时间",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_yf_subsidy_assp",
+          "field_name": "dyfo_yf_subsidy_assp.shang_yi_ci_quan_xin_zhuang_xiu_shi_jian",
+          "field_desc": "上一次全新装修时间",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "firstSampleDate",
+  "field_desc": "首套下样时间",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_yf_subsidy_assp",
+          "field_name": "dyfo_yf_subsidy_assp#shou_tao_xia_yang_shi_jian",
+          "field_desc": "首套下样时间",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "lastSampleDate",
+  "field_desc": "最后一套下样时间",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_yf_subsidy_assp",
+          "field_name": "dyfo_yf_subsidy_assp#zui_hou_yi_tao_xia_yang_shi_jian",
+          "field_desc": "最后一套下样时间",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "acceptanceTime",
+  "field_desc": "验收时间",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_hx_subsidy_assp",
+          "field_name": "dyfo_hx_subsidy_assp#ying_yan_shou_ri_qi",
+          "field_desc": "验收时间",
+          "default_value": ""
+      }
+  ]
+}, {
+  "table_name": "",
+  "field_name": "acceptanceResult",
+  "field_desc": "验收结果",
+  "type": "varchar",
+  "alter_msg": "",
+  "ctrl_type": "input",
+  "dict_type": "",
+  "mutiple": false,
+  "compare_form_fields": [{
+          "table_name": "dyfo_hx_subsidy_assp",
+          "field_name": "dyfo_hx_subsidy_assp#yan_shou_jie_guo",
+          "field_desc": "验收结果",
+          "default_value": ""
+      }
+  ]
+}
+]

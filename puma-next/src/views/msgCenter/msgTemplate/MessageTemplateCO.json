@@ -1,0 +1,271 @@
+{
+  "projectName": "msgcenter",
+  "name": "messageTemplate",
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": true
+  },
+  "api": {
+    "create": "msgcenter/messageTemplate/create",
+    "update": "msgcenter/messageTemplate/modify",
+    "records": "msgcenter/messageTemplate/smartQuery#messageTemplatePageFindByCriteria",
+    "read": "",
+    "delete": "msgcenter/messageTemplate/delete"
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "property": "sysPlatform",
+      "label": "系統",
+      "type": "input"
+    },
+    {
+      "property": "sysModule",
+      "label": "模块",
+      "type": "input"
+    },
+    {
+      "property": "sysNode",
+      "label": "节点",
+      "type": "input"
+    },
+    {
+      "property": "title",
+      "label": "标题",
+      "type": "input"
+    },
+    {
+      "property": "content",
+      "label": "内容",
+      "type": "input"
+    },
+    {
+      "property": "businessLabel",
+      "label": "业务标签",
+      "type": "input"
+    },
+    {
+      "property": "channels",
+      "label": "渠道",
+      "type": "input"
+    },
+    {
+      "property": "msgDelayType",
+      "label": "推送延迟类型",
+      "type": "input"
+    },
+    {
+      "property": "planPushDt",
+      "label": "计划推送时间",
+      "type": "input"
+    },
+    {
+      "property": "priority",
+      "label": "优先级",
+      "type": "input"
+    },
+    {
+      "property": "description",
+      "label": "描述",
+      "type": "input"
+    },
+    {
+      "property": "creator",
+      "label": "创建人",
+      "type": "input"
+    },
+    {
+      "property": "creatorId",
+      "label": "创建人ID",
+      "type": "input"
+    },
+    {
+      "property": "createDt",
+      "label": "创建时间",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdator",
+      "label": "最后修改人",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdatorId",
+      "label": "最后修改人ID",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdateDt",
+      "label": "最后修改时间",
+      "type": "input"
+    },
+    {
+      "property": "cron",
+      "label": "定时表达式",
+      "type": "input"
+    },
+    {
+      "property": "offlineMsgPushEffectiveDay",
+      "label": "离线消息推送有效天数",
+      "type": "input"
+    },
+    {
+      "property": "newMsgSaveEffectiveDay",
+      "label": "新消息保存有效天数",
+      "type": "input"
+    },
+    {
+      "property": "timing",
+      "label": "定时时间点",
+      "type": "input"
+    },
+    {
+      "property": "timingPeriod",
+      "label": "定时时间段",
+      "type": "input"
+    },
+    {
+      "property": "pushType",
+      "label": "渠道的推送方法",
+      "type": "input"
+    },
+    {
+      "property": "officialAccountTemplate",
+      "label": "公众号模板",
+      "type": "input"
+    },
+    {
+      "property": "threshold",
+      "label": "阈值",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "sysPlatform",
+      "label": "系統",
+      "width": 140
+    },
+    {
+      "prop": "sysModule",
+      "label": "模块",
+      "width": 140
+    },
+    {
+      "prop": "sysNode",
+      "label": "节点",
+      "width": 140
+    },
+    {
+      "prop": "title",
+      "label": "标题",
+      "width": 140
+    },
+    {
+      "prop": "content",
+      "label": "内容",
+      "width": 140
+    },
+    {
+      "prop": "businessLabel",
+      "label": "业务标签",
+      "width": 140
+    },
+    {
+      "prop": "channels",
+      "label": "渠道",
+      "width": 140
+    },
+    {
+      "prop": "msgDelayType",
+      "label": "推送延迟类型",
+      "width": 140
+    },
+    {
+      "prop": "planPushDt",
+      "label": "计划推送时间",
+      "width": 140
+    },
+    {
+      "prop": "priority",
+      "label": "优先级",
+      "width": 140
+    },
+    {
+      "prop": "description",
+      "label": "描述",
+      "width": 140
+    },
+    {
+      "prop": "creator",
+      "label": "创建人",
+      "width": 140
+    },
+    {
+      "prop": "creatorId",
+      "label": "创建人ID",
+      "width": 140
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdator",
+      "label": "最后修改人",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdatorId",
+      "label": "最后修改人ID",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "最后修改时间",
+      "width": 140
+    },
+    {
+      "prop": "cron",
+      "label": "定时表达式",
+      "width": 140
+    },
+    {
+      "prop": "offlineMsgPushEffectiveDay",
+      "label": "离线消息推送有效天数",
+      "width": 140
+    },
+    {
+      "prop": "newMsgSaveEffectiveDay",
+      "label": "新消息保存有效天数",
+      "width": 140
+    },
+    {
+      "prop": "timing",
+      "label": "定时时间点",
+      "width": 140
+    },
+    {
+      "prop": "timingPeriod",
+      "label": "定时时间段",
+      "width": 140
+    },
+    {
+      "prop": "pushType",
+      "label": "渠道的推送方法",
+      "width": 140
+    },
+    {
+      "prop": "officialAccountTemplate",
+      "label": "公众号模板",
+      "width": 140
+    },
+    {
+      "prop": "threshold",
+      "label": "阈值",
+      "width": 140
+    }
+  ]
+}

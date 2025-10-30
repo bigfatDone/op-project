@@ -1,0 +1,271 @@
+{
+  "projectName": "msgcenter",
+  "name": "notice",
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": true
+  },
+  "api": {
+    "create": "msgcenter/notice/create",
+    "update": "msgcenter/notice/modify",
+    "records": "msgcenter/notice/smartQuery#noticePageFindByCriteria",
+    "read": "",
+    "delete": "msgcenter/notice/delete"
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "property": "traceId",
+      "label": "traceId",
+      "type": "input"
+    },
+    {
+      "property": "messageId",
+      "label": "消息ID",
+      "type": "input"
+    },
+    {
+      "property": "sysPlatform",
+      "label": "系统",
+      "type": "input"
+    },
+    {
+      "property": "sysModule",
+      "label": "模块",
+      "type": "input"
+    },
+    {
+      "property": "sysNode",
+      "label": "节点",
+      "type": "input"
+    },
+    {
+      "property": "title",
+      "label": "标题",
+      "type": "input"
+    },
+    {
+      "property": "content",
+      "label": "内容",
+      "type": "input"
+    },
+    {
+      "property": "msgType",
+      "label": "消息类型",
+      "type": "input"
+    },
+    {
+      "property": "sender",
+      "label": "发送者",
+      "type": "input"
+    },
+    {
+      "property": "senderId",
+      "label": "发送者ID",
+      "type": "input"
+    },
+    {
+      "property": "receiver",
+      "label": "接收者",
+      "type": "input"
+    },
+    {
+      "property": "receiverId",
+      "label": "接收者ID",
+      "type": "input"
+    },
+    {
+      "property": "clientId",
+      "label": "客户端ID",
+      "type": "input"
+    },
+    {
+      "property": "businessLabel",
+      "label": "业务标签",
+      "type": "input"
+    },
+    {
+      "property": "businessId",
+      "label": "业务ID",
+      "type": "input"
+    },
+    {
+      "property": "channel",
+      "label": "通道",
+      "type": "input"
+    },
+    {
+      "property": "pushResult",
+      "label": "推送结果",
+      "type": "input"
+    },
+    {
+      "property": "pushDt",
+      "label": "推送时间",
+      "type": "input"
+    },
+    {
+      "property": "pushTerminal",
+      "label": "推送终端",
+      "type": "input"
+    },
+    {
+      "property": "pushTerminalOS",
+      "label": "推送终端系统",
+      "type": "input"
+    },
+    {
+      "property": "createDt",
+      "label": "创建时间",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdateDt",
+      "label": "最后更新时间",
+      "type": "input"
+    },
+    {
+      "property": "expireDt",
+      "label": "过期时间",
+      "type": "input"
+    },
+    {
+      "property": "offlineMsgPushEffectiveDay",
+      "label": "离线消息推送生效天数",
+      "type": "input"
+    },
+    {
+      "property": "pushTypeCode",
+      "label": "mc_push_type表的code字段",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "traceId",
+      "label": "traceId",
+      "width": 140
+    },
+    {
+      "prop": "messageId",
+      "label": "消息ID",
+      "width": 140
+    },
+    {
+      "prop": "sysPlatform",
+      "label": "系统",
+      "width": 140
+    },
+    {
+      "prop": "sysModule",
+      "label": "模块",
+      "width": 140
+    },
+    {
+      "prop": "sysNode",
+      "label": "节点",
+      "width": 140
+    },
+    {
+      "prop": "title",
+      "label": "标题",
+      "width": 140
+    },
+    {
+      "prop": "content",
+      "label": "内容",
+      "width": 140
+    },
+    {
+      "prop": "msgType",
+      "label": "消息类型",
+      "width": 140
+    },
+    {
+      "prop": "sender",
+      "label": "发送者",
+      "width": 140
+    },
+    {
+      "prop": "senderId",
+      "label": "发送者ID",
+      "width": 140
+    },
+    {
+      "prop": "receiver",
+      "label": "接收者",
+      "width": 140
+    },
+    {
+      "prop": "receiverId",
+      "label": "接收者ID",
+      "width": 140
+    },
+    {
+      "prop": "clientId",
+      "label": "客户端ID",
+      "width": 140
+    },
+    {
+      "prop": "businessLabel",
+      "label": "业务标签",
+      "width": 140
+    },
+    {
+      "prop": "businessId",
+      "label": "业务ID",
+      "width": 140
+    },
+    {
+      "prop": "channel",
+      "label": "通道",
+      "width": 140
+    },
+    {
+      "prop": "pushResult",
+      "label": "推送结果",
+      "width": 140
+    },
+    {
+      "prop": "pushDt",
+      "label": "推送时间",
+      "width": 140
+    },
+    {
+      "prop": "pushTerminal",
+      "label": "推送终端",
+      "width": 140
+    },
+    {
+      "prop": "pushTerminalOS",
+      "label": "推送终端系统",
+      "width": 140
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "最后更新时间",
+      "width": 140
+    },
+    {
+      "prop": "expireDt",
+      "label": "过期时间",
+      "width": 140
+    },
+    {
+      "prop": "offlineMsgPushEffectiveDay",
+      "label": "离线消息推送生效天数",
+      "width": 140
+    },
+    {
+      "prop": "pushTypeCode",
+      "label": "mc_push_type表的code字段",
+      "width": 140
+    }
+  ]
+}

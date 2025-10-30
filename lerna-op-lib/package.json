@@ -1,0 +1,41 @@
+{
+  "name": "op-form-mobule",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "serve:demo": "lerna run --stream --scope @oppein/demo-app serve",
+    "serve:hotent": "lerna run --stream --scope @third-part/hotent-ui serve",
+    "serve:webform": "lerna run --stream --scope @oppein/op-web-form serve",
+    "build": "lerna run build-bundle --stream",
+    "lint": "lerna run lint",
+    "lint:fix": "lerna run lint:fix",
+    "pub": "npm run build && npx lerna publish",
+    "pub:lerna": "npx lerna publish",
+    "bootstrap": "npx lerna bootstrap"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "core-js": "^3.6.5",
+    "vue": "~2.6.14",
+    "vue-router": "^3.2.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~4.5.0",
+    "@vue/cli-plugin-eslint": "~4.5.0",
+    "@vue/cli-plugin-router": "~4.5.0",
+    "@vue/cli-service": "~4.5.0",
+    "@vue/runtime-dom": "~3.0.0",
+    "@vue/eslint-config-prettier": "^7.0.0",
+    "@babel/eslint-parser": "^7.5.4",
+    "eslint": "^7.32.0",
+    "vue-eslint-parser": "^9.0.0",
+    "lerna": "^4.0.0",
+    "prettier": "^2.8.3",
+    "vue-template-compiler": "~2.6.14",
+    "eslint-config-prettier": "~7.2.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

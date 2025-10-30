@@ -1,0 +1,6 @@
+.notice {
+  @apply text-5xl bg-green-400 p-3
+}
+.todo {
+  @apply text-5xl bg-blue-400 p-3
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "StoreFlowConfigList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "StoreFlowConfigDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

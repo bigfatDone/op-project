@@ -1,0 +1,81 @@
+{
+  "name": "eleParameterLibraryManage",
+  "api": {
+    "update": "/comprehensive/info/template/lib/modify",
+    "records": "/comprehensive/info/template/lib/pageFindByCriteria",
+    "read": "/comprehensive/info/template/lib/getById"
+  },
+  "pages": {
+    "list": true,
+    "detail": true,
+    "dialogDetail": false
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": [],
+      "dict": "ROOT_market_classify"
+    },
+    {
+      "label": "模板类型",
+      "property": "type",
+      "type": "select",
+      "options": [
+        { "label": "合作协议", "value": "CONTRACT_EXTEND" },
+        { "label": "对赌协议", "value": "GAMBLE_AGREEMENT" },
+        { "label": "金钻协议", "value": "GOLD_DIAMOND_AGREEMENT" },
+        { "label": "借款协议", "value": "LOAN_AGREEMENT" },
+        { "label": "主体变更协议", "value": "SUBJECT_CHANGE_AGREEMENT" },
+        { "label": "烈火计划协议", "value": "BLAZING_PLAN_AGREEMENT" },
+        { "label": "商标授权书", "value": "TRADEMARK_AUTHORIZATION" },
+        { "label": "函告", "value": "NOTIFY" },
+        { "label": "承诺书", "value": "PROMISE" }
+      ]
+    },
+    {
+      "label": "",
+      "property": "keyword",
+      "type": "input",
+      "placeholder": "请输入参数库ID/参数库名称关键字"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "id",
+      "label": "参数库ID",
+      "width": 120
+    },
+    {
+      "prop": "belongMarketClassifyName",
+      "label": "所属事业线",
+      "width": 120
+    },
+    {
+      "prop": "type",
+      "label": "参数库类型",
+      "width": 120
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "更新时间",
+      "width": 120
+    },
+    {
+      "prop": "lastUpdator",
+      "label": "更新人",
+      "width": 120
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "width": 120
+    },
+    {
+      "prop": "creator",
+      "label": "创建人",
+      "width": 120
+    }
+  ]
+}

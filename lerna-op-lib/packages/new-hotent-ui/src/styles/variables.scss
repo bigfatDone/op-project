@@ -1,0 +1,71 @@
+$--font-size-extra-large: 20px !default;
+$--font-size-large: 16px !default;
+$--font-size-medium: 14px !default;
+$--font-size-base: 12px !default;
+$--font-size-small: 10px !default;
+$--font-size-extra-small: 9px !default;
+/* 改变主题色变量 */
+$base-color-black: #000000 !default;
+$base-color-white: #ffffff !default;
+$base-color-blue: #409eff !default;
+$base-color-green: #67c23a !default;
+$base-color-gray: #909399 !default;
+$base-color-orange: #cf9236 !default;
+$base-color-red: #dd6161 !default;
+
+@mixin base-scrollbar {
+  &::-webkit-scrollbar {
+    width: 13px;
+    height: 13px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.4);
+    background-clip: padding-box;
+    border: 3px solid transparent;
+    border-radius: 7px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  &::-webkit-scrollbar-track:hover {
+    background-color: #f8fafc;
+  }
+}
+
+.ht-typography__header {
+  position: relative;
+  padding-left: var(--header-padding-left);
+
+  &::before {
+    content: "";
+    width: var(--bar-width);
+    background-color: var(--bar-color);
+    border-radius: calc(var(--bar-width) / 2);
+    transition: background-color 0.3s var(--bezier);
+    left: 0;
+    top: 0;
+    bottom: 0;
+    position: absolute;
+  }
+}
+
+.el-popover__reference-wrapper > svg.fa-icon.el-popover__reference {
+  vertical-align: -3px;
+}
+
+.inputs.ht-form-inputs__block {
+  display: inline-block;
+  width: 100%;
+}
+
+.inputs.ht-form-inputs__inline {
+  display: inline-block;
+  width: 220px;
+}

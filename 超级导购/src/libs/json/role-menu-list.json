@@ -1,0 +1,210 @@
+{
+  "code": "100000",
+  "data": {
+    "unpaid": {
+      "applicationList": [
+        "sale-tool-frontend/zhixuetang",
+        "sale-tool-frontend/dianshangpaidan",
+        "sale-tool-frontend/chaojidaogouxueyuan",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool-frontend/activity"
+      ],
+      "scenizationList": []
+    },
+    "xiaoshou": {
+      "applicationList": [
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool/dingzhichanpin",
+        "sale-tool/product",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/group-info",
+        "sale-tool-frontend/design",
+        "sale-tool-frontend/natural-materials",
+        "sale-tool/template-case",
+        "sale-tool-frontend/brand-culture",
+        "sale-tool-frontend/wording",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/family-picture-book",
+        "sale-tool-frontend/dingdanchaxun",
+        "sale-tool-frontend/mingpianguanli",
+        "sale-tool-frontend/yuyuedanbaodan",
+        "sale-tool-frontend/daibanrenwu",
+        "sale-tool-frontend/quananyusuan",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video",
+        "sale-tool-frontend/article-59800"
+      ],
+      "scenizationList": []
+    },
+    "dianzhang": {
+      "applicationList": [
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool/dingzhichanpin",
+        "sale-tool/product",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/group-info",
+        "sale-tool-frontend/design",
+        "sale-tool-frontend/natural-materials",
+        "sale-tool/template-case",
+        "sale-tool-frontend/brand-culture",
+        "sale-tool-frontend/wording",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/family-picture-book",
+        "sale-tool-frontend/dingdanchaxun",
+        "sale-tool-frontend/mingpianguanli",
+        "sale-tool-frontend/yuyuedanbaodan",
+        "sale-tool-frontend/daibanrenwu",
+        "sale-tool-frontend/quananyusuan",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video",
+        "sale-tool-frontend/article-59800",
+        "sale-tool-frontend/marketing-declaration"
+      ],
+      "scenizationList": []
+    },
+    "sheji": {
+      "applicationList": [
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool/dingzhichanpin",
+        "sale-tool-frontend/liangchigongju",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/group-info",
+        "sale-tool-frontend/design",
+        "sale-tool/product",
+        "sale-tool-frontend/natural-materials",
+        "sale-tool-frontend/daibanrenwu",
+        "sale-tool-frontend/xiaojishouce",
+        "sale-tool-frontend/taotaiku",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/family-picture-book",
+        "sale-tool-frontend/mingpianguanli",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video",
+        "sale-tool-frontend/article-59800"
+      ],
+      "scenizationList": []
+    },
+    "dianshang": {
+      "applicationList": [
+        "sale-tool-frontend/dianshangpaidan",
+        "sale-tool-frontend/chudianziliao",
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool-frontend/wording",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/article-59800",
+        "sale-tool-frontend/family-picture-book"
+      ],
+      "scenizationList": []
+    },
+    "anzhuangshouhou": {
+      "applicationList": [
+        "sale-tool-frontend/anzhuanggongju",
+        "sale-tool-frontend/dingdanchaxun",
+        "sale-tool/product",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/taotaiku",
+        "sale-tool-frontend/article-59800",
+        "sale-tool-frontend/family-picture-book"
+      ],
+      "scenizationList": []
+    },
+    "jiazhuangsheji": {
+      "applicationList": [
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool/dingzhichanpin",
+        "sale-tool-frontend/liangchigongju",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/group-info",
+        "sale-tool-frontend/design",
+        "sale-tool/product",
+        "sale-tool-frontend/natural-materials",
+        "sale-tool-frontend/daibanrenwu",
+        "sale-tool-frontend/xiaojishouce",
+        "sale-tool-frontend/taotaiku",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/family-picture-book",
+        "sale-tool-frontend/mingpianguanli",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video",
+        "sale-tool-frontend/article-59800"
+      ],
+      "scenizationList": []
+    },
+    "zhuangqisheji": {
+      "applicationList": [
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool/dingzhichanpin",
+        "sale-tool-frontend/liangchigongju",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video",
+        "sale-tool/product",
+        "sale-tool-frontend/design",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video"
+      ],
+      "scenizationList": []
+    },
+    "quanbu": {
+      "applicationList": [
+        "sale-tool/local-case",
+        "sale-tool/design-case",
+        "sale-tool/dingzhichanpin",
+        "sale-tool/product",
+        "sale-tool-frontend/activity",
+        "sale-tool-frontend/group-info",
+        "sale-tool-frontend/design",
+        "sale-tool-frontend/natural-materials",
+        "sale-tool/template-case",
+        "sale-tool-frontend/brand-culture",
+        "sale-tool-frontend/wording",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/family-picture-book",
+        "sale-tool-frontend/dingdanchaxun",
+        "sale-tool-frontend/mingpianguanli",
+        "sale-tool-frontend/yuyuedanbaodan",
+        "sale-tool-frontend/daibanrenwu",
+        "sale-tool-frontend/quananyusuan",
+        "sale-tool-frontend/material",
+        "sale-tool-frontend/video",
+        "sale-tool-frontend/article-59800",
+        "sale-tool-frontend/liangchigongju",
+        "sale-tool-frontend/xiaojishouce",
+        "sale-tool-frontend/taotaiku",
+        "sale-tool-frontend/dianshangpaidan",
+        "sale-tool-frontend/chudianziliao",
+        "sale-tool-frontend/anzhuanggongju",
+        "sale-tool-frontend/tongzhigonggao",
+        "sale-tool-frontend/study-map",
+        "sale-tool-frontend/asspdianjiang",
+        "sale-tool-frontend/chaojidaogouxueyuan",
+        "sale-tool-frontend/price-book",
+        "sale-tool-frontend/channelsLive",
+        "sale-tool-frontend/chanpinshouce",
+        "sale-tool-frontend/zhinengjiajushouce",
+        "sale-tool-frontend/room-machines",
+        "sale-tool-frontend/yijianfankui",
+        "sale-tool-frontend/marketing-declaration",
+        "sale-tool-frontend/yewuyuanbaobei",
+        "sale-tool-frontend/kujialeai",
+        "sale-tool-frontend/chugui13800",
+        "sale-tool-frontend/moments"
+      ],
+      "scenizationList": []
+    }
+  },
+  "debug": null,
+  "message": "",
+  "status": true,
+  "success": true,
+  "tid": null
+}

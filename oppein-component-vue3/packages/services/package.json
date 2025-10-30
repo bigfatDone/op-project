@@ -1,0 +1,37 @@
+{
+  "name": "@oppein-component-plus/services",
+  "type": "module",
+  "version": "0.0.11",
+  "private": false,
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./*": "./*"
+  },
+  "publishConfig": {
+    "registry": "http://10.10.2.120:8081/repository/op-ui-component/"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "scripts": {
+    "pub": "pnpm publish --access=public --no-git-checks"
+  },
+  "peerDependencies": {
+    "@oppein-component-plus/utils": "workspace: *",
+    "axios": "^1.7.0",
+    "axios-cache-interceptor": "^1.6.0",
+    "qs": "^6.12.3"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "axios-cache-interceptor": "^1.6.0",
+    "path-to-regexp": "^6.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

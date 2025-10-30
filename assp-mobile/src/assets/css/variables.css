@@ -1,0 +1,16 @@
+:root {
+  --primary-color: #f08519;
+}
+
+.fixedWidth {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.el-dialog__wrapper {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.shop-selector {
+  max-width: 100%;
+}

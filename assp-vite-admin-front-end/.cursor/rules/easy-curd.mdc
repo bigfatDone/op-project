@@ -1,0 +1,572 @@
+---
+description:
+globs:
+alwaysApply: false
+---
+# Vue CRUD页面生成规则
+
+你需要基于`@oppein/easy-curd/plop-templates`的模板内容生成业务代码。
+
+## 概述
+这是一份基于用户提供的字段信息和接口文档，自动生成Vue项目中列表页面和详情页面的指导规则。支持基于私有组件库的Vue3项目快速生成标准的CRUD页面。
+
+## 生成流程图
+
+```mermaid
+flowchart TD
+    A[用户开始对话] --> B{提供信息类型}
+
+    B -->|完整信息| C[字段信息 + 接口文档]
+    B -->|分步提供| D[仅字段信息]
+
+    C --> E[解析字段配置]
+    D --> F[生成基础配置]
+    F --> G[等待接口文档]
+    G --> H[补充接口配置]
+
+    E --> I[生成配置JSON]
+    H --> I
+
+    I --> J[确定页面类型]
+    J --> K{页面类型选择}
+
+    K -->|列表+详情页| L[生成List.vue + Detail.vue]
+    K -->|列表+弹窗详情| M[生成List.vue + DialogDetail]
+    K -->|仅列表页| N[生成List.vue]
+
+    L --> O[生成Composables]
+    M --> O
+    N --> O
+
+    O --> P[生成API文件]
+    P --> Q[生成路由配置]
+    Q --> R[输出完整页面文件]
+
+    R --> S[用户确认和调整]
+    S --> T[完成生成]
+```
+
+## 字段配置规则
+
+### 基础字段结构
+用户需要提供以下字段信息：
+
+```typescript
+interface FieldConfig {
+  label: string // 字段显示名称，如"用户名"
+  property: string // 字段属性名，如"userName"
+  type: string // 控件类型
+  search?: boolean // 是否可搜索，默认true
+  collapse?: string // 所属折叠面板名称
+  options?: Array<{ label: string, value: any }> // 选项数据（select/radio/checkbox用）
+  dict?: string // 字典编码（用于动态获取选项）
+  extra?: { // 额外配置
+    businessType?: string // 文件上传业务类型
+  }
+}
+```
+
+### 支持的控件类型
+
+| 类型 | 说明 | 额外配置要求 |
+|------|------|-------------|
+| `input` | 文本输入框 | 无 |
+| `select` | 下拉选择框 | 需要options或dict |
+| `radio` | 单选按钮组 | 需要options或dict |
+| `checkbox` | 复选框组 | 需要options或dict |
+| `number` | 数字输入框 | 无 |
+| `date` | 日期范围选择器 | 无 |
+| `region` | 地区选择器 | 无 |
+| `upload` | 文件上传 | 需要extra.businessType |
+
+### 表格列配置
+用户需要提供表格显示的列信息：
+
+```typescript
+interface TableColumn {
+  label: string // 列显示名称
+  prop: string // 数据属性名
+  width?: number // 列宽度，默认140
+  valueProperty?: string // 用于显示的实际字段（如userName对应user字段）
+}
+```
+
+## 接口文档规范
+
+### 必需的接口配置
+
+```typescript
+interface ApiConfig {
+  create?: string // 新增接口地址
+  update?: string // 更新接口地址
+  records: string // 列表查询接口地址（必需）
+  read?: string // 详情查询接口地址
+  delete?: string // 删除接口地址
+}
+```
+
+### 接口地址格式
+- 普通请求：`"/api/user/list"`
+- 智能查询：`"/smartQuery#executorName"`（支持复杂查询场景）
+
+## 用户交互规范
+
+### 场景1：完整信息提供
+用户一次性提供字段信息和接口文档：
+
+```
+用户：我需要生成一个用户管理页面，字段包括：
+- 用户名(userName, input)
+- 状态(status, select, 选项: 启用/禁用)
+- 创建时间(createTime, date)
+
+接口：
+- 列表：/api/user/list
+- 详情：/api/user/detail
+- 新增：/api/user/create
+- 更新：/api/user/update
+- 删除：/api/user/delete
+```
+
+### 场景2：分步提供信息
+用户先提供字段信息：
+
+```
+用户：我需要生成一个商品管理页面，字段包括：
+- 商品名称(productName, input)
+- 商品分类(categoryId, select, 需要从字典获取)
+- 商品图片(images, upload, 业务类型: product)
+- 上架状态(status, radio, 选项: 上架/下架)
+
+（接口信息稍后提供）
+```
+
+AI响应：生成基础配置，等待接口文档。
+
+后续用户补充：
+```
+用户：接口信息如下：
+- 列表：/api/product/list
+- 详情：/api/product/detail
+- 新增：/api/product/create
+```
+
+## 生成的文件结构
+
+```
+generated-pages/
+├── List.vue                    # 列表页面
+├── Detail.vue                  # 详情页面（可选）
+├── api.ts                      # 接口定义
+├── route.json                  # 路由配置
+├── composables/
+│   ├── index.ts               # 导出所有composables
+│   ├── form.ts                # 表单逻辑
+│   ├── table.ts               # 表格逻辑
+│   └── permission.ts          # 权限控制（详情页需要）
+└── components/
+    └── DetailDialog/          # 弹窗详情组件（可选）
+        ├── Dialog.vue
+        ├── FormDetail.vue
+        └── index.ts
+```
+
+## 配置解析逻辑
+
+### 字段信息解析
+
+#### 用户输入格式解析规则
+**格式1: 基础格式**
+```
+- 用户名(userName, input)
+```
+解析为：`{ label: "用户名", property: "userName", type: "input", search: true }`
+
+**格式2: 带选项格式**
+```
+- 状态(status, select, 启用/禁用)
+```
+解析为：
+```javascript
+{
+  label: "状态",
+  property: "status",
+  type: "select",
+  search: true,
+  options: [
+    { label: "启用", value: "1" },
+    { label: "禁用", value: "0" }
+  ]
+}
+```
+
+**格式3: 字典格式**
+```
+- 分类(categoryId, select, 字典: product_category)
+```
+解析为：`{ label: "分类", property: "categoryId", type: "select", search: true, dict: "product_category" }`
+
+**格式4: 上传格式**
+```
+- 头像(avatar, upload, 业务类型: user)
+```
+解析为：`{ label: "头像", property: "avatar", type: "upload", search: false, extra: { businessType: "user" } }`
+
+**格式5: 折叠面板格式**
+```
+基本信息面板:
+- 用户名(userName, input)
+- 手机号(phone, input)
+
+详细信息面板:
+- 地址(address, input)
+```
+
+#### 模板变量构建算法
+
+1. **formConfig构建**：直接使用解析后的字段配置数组
+
+2. **tableConfig构建**：
+   ```javascript
+   tableConfig = formConfig
+     .filter(field => field.type !== 'upload') // 排除文件上传字段
+     .map(field => ({
+       label: field.label,
+       prop: field.property,
+       width: field.extra?.width || 140
+     }))
+   ```
+
+3. **collapse构建**：
+   ```javascript
+   collapse = [...new Set(formConfig.filter(f => f.collapse).map(f => f.collapse))]
+   ```
+
+4. **optionsFields构建**：
+   ```javascript
+   optionsFields = formConfig
+     .filter(field => ['select', 'radio', 'checkbox'].includes(field.type) && field.options)
+     .map(field => `${field.property}Options`)
+   ```
+
+5. **dictKeys构建**：
+   ```javascript
+   dictKeys = formConfig
+     .filter(field => field.dict)
+     .map(field => field.dict)
+   ```
+
+6. **firstSearchKey构建**：
+   ```javascript
+   firstSearchKey = formConfig.find(field => field.search !== false)?.property || ''
+   ```
+
+### 接口信息解析
+1. 解析接口地址配置
+2. 识别智能查询格式
+3. 生成对应的API方法
+4. 配置请求参数结构
+
+### 页面类型判断
+
+#### 判断逻辑算法
+```javascript
+function determinePageType(api, userPreference) {
+  const hasDetailApi = !!api.read
+
+  // 用户明确指定弹窗
+  if (userPreference?.includes('弹窗') || userPreference?.includes('dialog')) {
+    return { detail: false, dialogDetail: hasDetailApi }
+  }
+
+  // 用户明确指定详情页
+  if (userPreference?.includes('详情页') || userPreference?.includes('detail')) {
+    return { detail: hasDetailApi, dialogDetail: false }
+  }
+
+  // 默认逻辑：有详情接口则生成详情页
+  return { detail: hasDetailApi, dialogDetail: false }
+}
+```
+
+#### Composables模板选择
+```javascript
+function selectFormTemplate(createPages) {
+  // 如果生成详情页，使用完整的formTs.hbs
+  if (createPages.detail) {
+    return 'composables/formTs.hbs'
+  }
+  // 仅列表页，使用简化的formTsOnlyList.hbs
+  return 'composables/formTsOnlyList.hbs'
+}
+```
+
+## 默认配置和约定
+
+### 命名约定
+- 页面组件：`${ProjectName}${ModuleName}List/Detail`
+- Composables：`use${ProjectName}${ModuleName}Form/Table`
+- 路由名称：`${ProjectName}${ModuleName}List/Detail`
+
+### 默认功能
+- 列表页自动包含：搜索、分页、表格配置、导入导出按钮
+- 详情页自动包含：权限控制、表单验证、保存/新增逻辑
+- 自动生成TypeScript类型定义
+- 响应式布局适配
+
+### 可配置项
+- 折叠面板配置（collapse）
+- 搜索字段过滤
+- 表格列宽和显示控制
+- 权限字段控制
+- 自定义业务逻辑扩展点
+
+## 使用示例
+
+### 快速生成示例
+```
+用户：生成订单管理页面
+字段：订单号(orderNo,input)、客户名称(customerName,input)、订单状态(status,select,待付款/已付款/已发货/已完成)、订单金额(amount,number)、下单时间(createTime,date)
+接口：列表/api/order/list，详情/api/order/detail，新增/api/order/create，更新/api/order/update
+```
+
+AI将自动解析并生成完整的订单管理页面文件。
+
+## 错误处理和验证
+
+### 必需验证
+- 字段property不能重复
+- upload类型必须提供businessType
+- 选择类控件必须提供options或dict
+- 生成详情页时必须提供read接口
+
+### 警告提示
+- 字段名称不规范时给出建议
+- 接口地址格式不正确时提醒
+- 缺少必要配置时提供补充建议
+
+## 模板代码生成规范
+
+### 严格基于 plop-templates 模板
+
+**重要原则：所有代码生成必须严格基于 `node_modules/@oppein/easy-curd/plop-templates/` 中的模板内容，不得自行编写代码结构。**
+
+### 核心模板文件对应关系
+
+1. **List.vue** - 基于 `List.hbs` 模板 (216行)
+   ```typescript
+   // 模板变量结构
+   {
+     name: string,           // 模块名称，如 "User"
+     createPages: {          // 页面生成配置
+       detail?: boolean,
+       dialogDetail?: boolean
+     },
+     firstSearchKey: string  // 第一个搜索字段的property
+   }
+   ```
+
+2. **Detail.vue** - 基于 `Detail.hbs` 模板 (130行)
+   ```typescript
+   // 模板变量结构
+   {
+     name: string,
+     formConfig: FieldConfig[],
+     collapse: string[],     // 折叠面板名称数组
+     optionsFields: string[] // 需要options的字段名数组
+   }
+   ```
+
+3. **api.ts** - 基于 `apiTs.hbs` 模板 (43行)
+   ```typescript
+   // 模板变量结构
+   {
+     name: string,
+     api: ApiConfig,
+     tableConfig: TableColumn[]
+   }
+   ```
+
+4. **route.json** - 基于 `route.hbs` 模板 (19行)
+   ```typescript
+   // 模板变量结构
+   {
+     name: string  // 用于生成路由名称
+   }
+   ```
+
+### Composables 模板对应关系
+
+1. **form.ts** - 基于 `composables/formTs.hbs` (115行) 或 `formTsOnlyList.hbs` (44行)
+2. **table.ts** - 基于 `composables/tableTs.hbs` (65行)
+3. **permission.ts** - 基于 `composables/permissionTs.hbs` (31行)
+4. **index.ts** - 基于 `composables/indexTs.hbs` 导出文件
+
+#### Permission.ts 模板详细说明
+
+**基于表单详情开发说明文档，permission.ts 必须包含：**
+
+1. **useFormPermission Hook** - 使用 `@oppein-component-plus/hooks` 的 `useFormPermission<FormData>`
+2. **baseRules 校验规则** - 使用 `reactive<FormRules<FormData>>` 定义基础校验
+3. **createRules 方法** - 通过 `createRules(baseRules)` 生成最终规则
+4. **watchEffect 响应式控制** - 监听 formData 变化，控制字段显隐和校验
+5. **getField 方法** - 控制字段属性：`readonly()`, `write()`, `required()`, `none()`
+
+#### 权限控制开发模式
+
+```typescript
+// 字段控制方法
+getField('fieldName').readonly()  // 设置只读
+getField('fieldName').write()     // 设置可写
+getField('fieldName').required()  // 设置必填
+getField('fieldName').none()      // 设置隐藏
+
+// 字段状态判断
+getField('fieldName').isReadonly   // 是否只读
+getField('fieldName').isWrite      // 是否可写
+getField('fieldName').isRequired   // 是否必填
+getField('fieldName').isNone       // 是否隐藏
+```
+
+### Handlebars Helper 函数实现
+
+**必须严格按照 `src/helper.mjs` 中的实现逻辑：**
+
+#### 核心Helper实现算法
+
+1. **hasFieldType(formConfig, type)**
+   ```javascript
+   return formConfig.some(item => item.type === type)
+   ```
+
+2. **hasArrayValue(array)**
+   ```javascript
+   return Array.isArray(array) && array.length > 0
+   ```
+
+3. **createFormItem(field, activeName)**
+   ```javascript
+   // 折叠面板过滤逻辑
+   if (activeName && activeName !== 'no-collapse' && (!field.collapse || field.collapse !== activeName)) {
+     return ''
+   }
+   // 根据字段类型生成对应的表单控件HTML
+   ```
+
+4. **createOptions(item)**
+   ```javascript
+   if (item.type === 'select' || item.options) {
+     return `const ${item.property}Options = ref<SelectOptions>(${JSON.stringify(item.options || [])})`
+   }
+   return ''
+   ```
+
+5. **createSearchConfig(item)**
+   ```javascript
+   // 过滤条件：search !== false && type !== 'upload'
+   if (item.search === false || item.type === 'upload') {
+     return ''
+   }
+   // 选项类控件转为select类型
+   let type = item.type
+   if (['radio', 'checkbox'].includes(type)) {
+     type = 'select'
+   }
+   ```
+
+6. **createSmartQuery(apiStr, key)**
+   ```javascript
+   const [api, executor = ''] = apiStr.split('#')
+   return key === 'api' ? api : executor
+   ```
+
+7. **createDisplays(tableConfig)**
+   ```javascript
+   return JSON.stringify(
+     tableConfig.map(item => item.valueProperty || item.prop).filter(x => !!x)
+   )
+   ```
+
+### 代码生成约束条件
+
+#### List.vue 生成约束
+- 必须包含 `OpAdvanceSearch`, `OpColumn`, `OpImportButton`, `OpTable`, `OpTableHeaderConfig` 组件
+- 必须使用 `use{{name}}Form`, `use{{name}}Table` composables
+- 根据 `createPages.detail` 决定是否导入 `useRouter`
+- 根据 `createPages.dialogDetail` 决定是否使用 `useDetailDialog`
+- 组件名称必须为 `{{name}}List`
+
+#### Detail.vue 生成约束
+- 必须包含 `OpFormItemWrap` 组件
+- 根据字段类型条件导入 `OpRegionSelect`, `OpFileUpload`
+- 必须使用 `use{{name}}Form`, `use{{name}}Permission` composables
+- 组件名称必须为 `{{name}}Detail`
+- 支持折叠面板结构 `{{#if (hasArrayValue collapse)}}`
+- **OpFormItemWrap 权限控制**：
+  - `permission` 属性：`r/w/b/n` (只读/可写/必填/隐藏)
+  - `options` 属性：配合 `r` 使用，自动翻译选项值
+  - `text` 属性：配合 `r` 使用，只读时直接显示文本
+  - 响应式断点：`md`, `lg`, `xl` 设置
+
+#### API 生成约束
+- 接口函数命名：`create{{name}}`, `update{{name}}`, `fetch{{name}}Records`, `read{{name}}Detail`, `delete{{name}}`
+- 智能查询格式：使用 `createSmartQuery` helper 处理
+- 列表接口必须包含 `displays` 和 `executor` 参数
+
+#### 表单控件生成约束
+**严格按照 `createFormItem` helper 的实现：**
+- `input` → `<el-input v-model="formData.${property}" clearable placeholder="请输入${label}" />`
+- `select` → `<el-select>` + `<el-option v-for="item of ${property}Options">`
+- `radio` → `<el-radio-group>` + `<el-radio v-for="item of ${property}Options">`
+- `checkbox` → `<el-checkbox-group>` + `<el-checkbox v-for="item of ${property}Options">`
+- `number` → `<el-input-number v-model="formData.${property}" :min="1" :max="10" />`
+- `date` → `<el-date-picker type="daterange" value-format="x">`
+- `region` → `<OpRegionSelect v-model="formData.${property}" />`
+- `upload` → `<OpFileUpload v-model="formData.${property}" business-type="${businessType}"/>`
+
+**所有表单控件必须包裹在 `OpFormItemWrap` 中：**
+```vue
+<OpFormItemWrap label="${label}" prop="${property}" :permission="permission.${property}">
+  <!-- 具体控件 -->
+</OpFormItemWrap>
+```
+
+### 模板变量构建规则
+
+**基于用户输入构建的模板变量必须包含：**
+
+```typescript
+interface TemplateData {
+  name: string                    // PascalCase 模块名
+  formConfig: FieldConfig[]       // 表单字段配置
+  tableConfig: TableColumn[]      // 表格列配置
+  api: ApiConfig                  // 接口配置
+  createPages: CreatePages        // 页面生成配置
+  collapse: string[]              // 折叠面板名称(去重)
+  keyList: FieldConfig[]          // 用于FormData类型的字段列表
+  optionsFields: string[]         // 需要options的字段名(property + "Options")
+  dictKeys: string[]              // 字典编码数组
+  firstSearchKey: string          // 第一个search=true字段的property
+}
+```
+
+### 文件生成顺序和逻辑
+
+1. **解析用户输入** → 构建 TemplateData
+2. **应用模板引擎** → 将 TemplateData 填入对应 .hbs 模板
+3. **生成文件内容** → 严格按照模板结构输出
+4. **文件命名规范** → `${name}List.vue`, `${name}Detail.vue`, `api.ts`, `route.json`
+
+#### 重要导入路径约定
+- **在 Detail.vue 中导入 composables**：必须使用 `'./composables/index.ts'` 而不是 `'./composables'`
+- **组件名称使用 kebab-case**：所有自定义组件必须使用 kebab-case 格式
+- **属性顺序规范**：按字母顺序排列组件属性
+
+### 质量保证
+
+- **代码结构**：必须完全符合模板定义，不得添加自定义结构
+- **组件依赖**：严格使用 `@oppein/vue-component-plus` 组件
+- **TypeScript类型**：按照模板中的类型定义生成
+- **注释标记**：保留模板中的 `// FIXME:` 注释提示
+
+通过以上规范，确保AI助手生成的代码完全符合 plop-templates 模板标准，保证代码的一致性和可维护性。

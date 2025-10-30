@@ -1,0 +1,68 @@
+import { defineConfig } from 'vite'
+import commonPlugins from './common-plugins'
+import { external, globals } from './external'
+import glob from 'fast-glob'
+import fs from 'fs'
+import { resolve } from './utils'
+import path from 'path'
+import { alias, css } from './base-config'
+
+async function buildEs() {
+  const components = []
+  const inputs = {}
+
+  const getComponentFiles = async () => {
+    const files = await glob([resolve('../packages/**/package.json'), '!**/node_modules/**/*'])
+    files.forEach((file) => {
+      const content = fs.readFileSync(file, 'utf-8')
+      const pkg = JSON.parse(content)
+      inputs[pkg.name] = path.resolve(file, '../', pkg.main)
+      components.push({
+        name: pkg.name,
+        lib: inputs[pkg.name]
+      })
+    })
+  }
+  await getComponentFiles()
+
+  return defineConfig({
+    plugins: commonPlugins,
+    resolve: {
+      alias
+    },
+    css,
+    build: {
+      lib: {
+        entry: resolve('../src/components/index.js'),
+        name: '{{name}}'
+      },
+      cssCodeSplit: false,
+      rollupOptions: {
+        input: inputs,
+        external: external,
+        output: [
+          {
+            entryFileNames: ({ facadeModuleId }) => {
+              const module = components.filter((x) => x.lib === facadeModuleId)
+              return `${module[0].name}/index.js`
+            },
+            globals: globals,
+            format: 'esm',
+            dir: resolve('../lib/es')
+          },
+          {
+            entryFileNames: ({ facadeModuleId }) => {
+              const module = components.filter((x) => x.lib === facadeModuleId)
+              return `${module[0].name}.cjs.js`
+            },
+            globals: globals,
+            format: 'commonjs',
+            exports: 'named',
+            dir: resolve('../lib/cjs')
+          }
+        ]
+      }
+    }
+  })
+}
+export default buildEs

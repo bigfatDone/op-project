@@ -1,0 +1,7 @@
+[x] 增加事业线选择器生成
+[x] 增加商场选择生成
+[x] 搜索对接orderDescs, 排序逻辑
+[x] 增加mock生成
+[x] advancedSearch增加字段过滤
+[x] 简单快捷搜索支持region搜索，固定占据一半的宽度
+[x] simpleInput增加placeholder

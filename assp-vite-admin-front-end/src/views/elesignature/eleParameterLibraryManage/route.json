@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "EleParameterLibraryManageList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "EleParameterLibraryManageDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

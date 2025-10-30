@@ -1,0 +1,58 @@
+{
+  "name": "@oppein/miop-authcenter-login-page",
+  "version": "0.0.1",
+  "description": "MIOP authcenter login with Nuxt 3",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.oppein.com/Front-End-Team-MIMD/miop-authcenter-login-page.git"
+  },
+  "author": "BLACK CLOTEE",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "nuxi:dev": "npx nuxi dev --dotenv .env.development --host authorize.oppein.com",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "deploy:sit": "yarn build && pm2 start ecosystem.config.js --env sit && pm2 restart MIOP_AUTH_CENTER_LOGIN_PAGE",
+    "deploy:uat": "yarn build && pm2 start ecosystem.config.js --env development && pm2 restart MIOP_AUTH_CENTER_LOGIN_PAGE",
+    "deploy:ver": "yarn build && pm2 start ecosystem.config.js --env ver && pm2 restart MIOP_AUTH_CENTER_LOGIN_PAGE",
+    "deploy:production": "yarn build && pm2 start ecosystem.config.js --env production && pm2 restart MIOP_AUTH_CENTER_LOGIN_PAGE"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.0.10",
+    "@types/qs": "^6.9.15",
+    "axios": "^1.6.8",
+    "element-plus": "^2.2.22",
+    "nuxt-security": "^0.12.0",
+    "pinia": "^2.0.22",
+    "pinia-plugin-persist": "^1.0.0",
+    "qrcode": "^1.5.1",
+    "qs": "^6.12.1",
+    "vue": "^3.2.40"
+  },
+  "devDependencies": {
+    "@nuxtjs/color-mode": "^3.4.0",
+    "@nuxtjs/svg": "^0.4.0",
+    "@pinia/nuxt": "^0.4.2",
+    "@types/node": "^18.14.6",
+    "@vant/nuxt": "^1.0.4",
+    "@vueuse/nuxt": "^9.13.0",
+    "browserslist": "^4.21.5",
+    "esbuild-plugin-browserslist": "^0.7.0",
+    "nuxt": "^3.2.3",
+    "nuxt-lodash": "^2.4.1",
+    "nuxt-windicss": "^2.5.2",
+    "postcss": "^7.0.0",
+    "postcss-loader": "^7.0.1",
+    "sass": "^1.55.0",
+    "tailwindcss-triangle-after": "^1.2.0",
+    "typescript": "^4.8.4",
+    "unplugin-icons": "^0.14.12",
+    "unplugin-vue-components": "^0.22.9",
+    "vant": "^4.8.11",
+    "vite": "^3.1.6"
+  }
+}

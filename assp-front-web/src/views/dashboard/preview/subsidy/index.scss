@@ -1,0 +1,14 @@
+.action-panel {
+  height: 58px;
+  line-height: 58px;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  background-color: #fff;
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  width: calc(100% - 190px);
+  justify-content: center;
+  border-top: 1px solid #eee;
+}

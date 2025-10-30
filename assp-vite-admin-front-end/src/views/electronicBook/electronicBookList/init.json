@@ -1,0 +1,67 @@
+{
+  "name": "electronicBookManage",
+  "api": {
+    "r": "/apply/ebook/pageByAuth"
+  },
+  "formConfig": [
+    {
+      "label": "请选择是否已下载",
+      "property": "isDownload",
+      "type": "select",
+      "options": [
+        {
+          "label": "未下载",
+          "value": "false"
+        },
+        {
+          "label": "已下载",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "label": "请选择分类",
+      "property": "categoryIdList",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "请输入电子书名称",
+      "property": "name",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "name",
+      "label": "电子书籍名称",
+      "width": 280
+    },
+    {
+      "prop": "categoryName",
+      "label": "分类",
+      "width": 120
+    },
+    {
+      "prop": "startDt",
+      "label": "有效时间",
+      "width": 280
+    },
+    {
+      "prop": "download",
+      "label": "是否已下载",
+      "width": 120
+    },
+    {
+      "prop": "onlineDt",
+      "label": "上线时间",
+      "type": "date",
+      "width": 150
+    },
+    {
+      "prop": "creator",
+      "label": "创建人",
+      "width": 120
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+    "description": "项目私有配置文件。此文件中的内容将覆盖 project.config.json 中的相同字段。项目的改动优先同步到此文件中。详见文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/projectconfig.html",
+    "projectname": "plugins-test",
+    "condition": {
+        "plugin": {
+            "list": [
+                {
+                    "name": "",
+                    "pathName": "__plugin__/wx5f094b7e59912d3e/pages/index/index",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                }
+            ]
+        }
+    }
+}

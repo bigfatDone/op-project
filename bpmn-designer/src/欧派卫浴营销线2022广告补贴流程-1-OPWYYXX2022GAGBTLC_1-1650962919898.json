@@ -1,0 +1,603 @@
+{
+    "Activity_064vchw": {
+        "user": {
+            "assignee": [
+                {
+                    "condition": "{\"junction\":\"and\",\"condition\":[]}",
+                    "conditionMode": "",
+                    "name": "",
+                    "parentFlowKey": "",
+                    "calcs": [
+                        {
+                            "pluginType": "cusers",
+                            "extract": "no",
+                            "logicCal": "or",
+                            "source": "start",
+                            "vars": "",
+                            "description": "发起人",
+                            "parentParam": {},
+                            "curEditIndex": ""
+                        }
+                    ],
+                    "description": "发起人"
+                }
+            ]
+        },
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "permission": [],
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_0x5x399": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "user": {
+            "assignee": [
+                {
+                    "condition": "{\"junction\":\"and\",\"condition\":[]}",
+                    "conditionMode": "",
+                    "name": "",
+                    "parentFlowKey": "",
+                    "calcs": [
+                        {
+                            "pluginType": "hrScript",
+                            "extract": "no",
+                            "logicCal": "or",
+                            "source": "start",
+                            "vars": "",
+                            "description": "[人员脚本]【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify",
+                            "parentParam": {},
+                            "curEditIndex": "",
+                            "id": 1316329114953056300,
+                            "className": "com.oppein.miop.workflow.groovy.script.CustomerUserScript",
+                            "classInName": "customerUserScript",
+                            "methodName": "getStoreManager",
+                            "methodDesc": "获取商场管理员",
+                            "returnType": "java.util.Set",
+                            "argument": [
+                                {
+                                    "paraName": "arg0",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgId",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_id\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg1",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgBrand",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_brand\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg2",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgCategory",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_category\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg3",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgBelongMarketClassify",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"belong_classify_type\")",
+                                    "valueType": 2
+                                }
+                            ],
+                            "enable": 1,
+                            "type": "USER_SCRIPT",
+                            "desc": "【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify"
+                        }
+                    ],
+                    "description": "[人员脚本]【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify"
+                }
+            ]
+        },
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_1500qen": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "user": {
+            "assignee": [
+                {
+                    "condition": "{\"junction\":\"and\",\"condition\":[]}",
+                    "conditionMode": "",
+                    "name": "",
+                    "parentFlowKey": "",
+                    "calcs": [
+                        {
+                            "pluginType": "hrScript",
+                            "extract": "no",
+                            "logicCal": "or",
+                            "source": "start",
+                            "vars": "",
+                            "description": "[人员脚本]【根据商场id与角色Code获取人员】参数：商场id、事业线、平台类型、角色Code",
+                            "parentParam": {},
+                            "curEditIndex": "",
+                            "id": 1430786709540831200,
+                            "className": "com.oppein.miop.workflow.groovy.script.CustomerUserScript",
+                            "classInName": "customerUserScript",
+                            "methodName": "getByMarketRoles",
+                            "methodDesc": "根据商场id与角色Code获取人员",
+                            "returnType": "java.util.Set",
+                            "argument": [
+                                {
+                                    "paraName": "arg0",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "商场id",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_id\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg1",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "事业线",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"belong_classify_type\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg2",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "平台类型",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "\"ASSP\"",
+                                    "valueType": 1
+                                },
+                                {
+                                    "paraName": "arg3",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "角色Code",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "headOfSales",
+                                    "valueType": 1
+                                }
+                            ],
+                            "enable": 1,
+                            "type": "USER_SCRIPT",
+                            "desc": "【根据商场id与角色Code获取人员】参数：商场id、事业线、平台类型、角色Code"
+                        }
+                    ],
+                    "description": "[人员脚本]【根据商场id与角色Code获取人员】参数：商场id、事业线、平台类型、角色Code"
+                }
+            ]
+        },
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_1vus9mi": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "user": {
+            "assignee": [
+                {
+                    "condition": "{\"junction\":\"and\",\"condition\":[]}",
+                    "conditionMode": "",
+                    "name": "",
+                    "parentFlowKey": "",
+                    "calcs": [
+                        {
+                            "pluginType": "hrScript",
+                            "extract": "no",
+                            "logicCal": "or",
+                            "source": "start",
+                            "vars": "",
+                            "description": "[人员脚本]【根据商场id与角色Code获取人员】参数：商场id、事业线、平台类型、角色Code",
+                            "parentParam": {},
+                            "curEditIndex": "",
+                            "id": 1430786709540831200,
+                            "className": "com.oppein.miop.workflow.groovy.script.CustomerUserScript",
+                            "classInName": "customerUserScript",
+                            "methodName": "getByMarketRoles",
+                            "methodDesc": "根据商场id与角色Code获取人员",
+                            "returnType": "java.util.Set",
+                            "argument": [
+                                {
+                                    "paraName": "arg0",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "商场id",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_id\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg1",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "事业线",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"belong_classify_type\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg2",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "平台类型",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "\"ASSP\"",
+                                    "valueType": 1
+                                },
+                                {
+                                    "paraName": "arg3",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "角色Code",
+                                    "paraCt": "",
+                                    "paraCtBindKey": "",
+                                    "value": "headOfSales",
+                                    "valueType": 1
+                                }
+                            ],
+                            "enable": 1,
+                            "type": "USER_SCRIPT",
+                            "desc": "【根据商场id与角色Code获取人员】参数：商场id、事业线、平台类型、角色Code"
+                        }
+                    ],
+                    "description": "[人员脚本]【根据商场id与角色Code获取人员】参数：商场id、事业线、平台类型、角色Code"
+                }
+            ]
+        },
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_0m6p25u": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_0cdv493": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_0ijwmkn": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "user": {
+            "assignee": [
+                {
+                    "condition": "{\"junction\":\"and\",\"condition\":[]}",
+                    "conditionMode": "",
+                    "name": "",
+                    "parentFlowKey": "",
+                    "calcs": [
+                        {
+                            "pluginType": "hrScript",
+                            "extract": "no",
+                            "logicCal": "or",
+                            "source": "start",
+                            "vars": "",
+                            "description": "[人员脚本]【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify",
+                            "parentParam": {},
+                            "curEditIndex": "",
+                            "id": 1316329114953056300,
+                            "className": "com.oppein.miop.workflow.groovy.script.CustomerUserScript",
+                            "classInName": "customerUserScript",
+                            "methodName": "getStoreManager",
+                            "methodDesc": "获取商场管理员",
+                            "returnType": "java.util.Set",
+                            "argument": [
+                                {
+                                    "paraName": "arg0",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgId",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_id\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg1",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgBrand",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_brand\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg2",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgCategory",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_category\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg3",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgBelongMarketClassify",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"belong_classify_type\")",
+                                    "valueType": 2
+                                }
+                            ],
+                            "enable": 1,
+                            "type": "USER_SCRIPT",
+                            "desc": "【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify"
+                        }
+                    ],
+                    "description": "[人员脚本]【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify"
+                }
+            ]
+        },
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_06xpdw0": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "Activity_1htz7gj": {
+        "buttonList": [
+            {
+                "id": "1457974113288073217",
+                "order": 1,
+                "name": "同意",
+                "method": "POST",
+                "requestUri": "/task/apply",
+                "isPeopleSelection": false,
+                "beforeScript": null,
+                "groovyScript": null
+            }
+        ],
+        "otherSetting": {
+            "title": "",
+            "exchange": null,
+            "pushChannel": []
+        },
+        "permission": [],
+        "user": {
+            "assignee": [
+                {
+                    "condition": "{\"junction\":\"and\",\"condition\":[]}",
+                    "conditionMode": "",
+                    "name": "",
+                    "parentFlowKey": "",
+                    "calcs": [
+                        {
+                            "pluginType": "hrScript",
+                            "extract": "no",
+                            "logicCal": "or",
+                            "source": "start",
+                            "vars": "",
+                            "description": "[人员脚本]【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify",
+                            "parentParam": {},
+                            "curEditIndex": "",
+                            "id": 1316329114953056300,
+                            "className": "com.oppein.miop.workflow.groovy.script.CustomerUserScript",
+                            "classInName": "customerUserScript",
+                            "methodName": "getStoreManager",
+                            "methodDesc": "获取商场管理员",
+                            "returnType": "java.util.Set",
+                            "argument": [
+                                {
+                                    "paraName": "arg0",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgId",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_id\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg1",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgBrand",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_brand\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg2",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgCategory",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"org_category\")",
+                                    "valueType": 2
+                                },
+                                {
+                                    "paraName": "arg3",
+                                    "paraType": "java.lang.String",
+                                    "paraDesc": "orgBelongMarketClassify",
+                                    "value": "dyfo_ad_subsidy_assp_ba.get(\"belong_classify_type\")",
+                                    "valueType": 2
+                                }
+                            ],
+                            "enable": 1,
+                            "type": "USER_SCRIPT",
+                            "desc": "【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify"
+                        }
+                    ],
+                    "description": "[人员脚本]【获取商场管理员】参数：orgId、orgBrand、orgCategory、orgBelongMarketClassify"
+                }
+            ]
+        },
+        "properties": {
+            "backNode": [],
+            "skipHistoryNode": false,
+            "isBatchCheck": false,
+            "isBatchReject": false
+        }
+    },
+    "OPWYYXX2022GAGBTLC_1": {
+        "form": {
+            "pc": {
+                "type": "INNER",
+                "formValue": "opwy_ggbtform_2022",
+                "name": "欧派卫浴营销线广告补贴2022表单"
+            }
+        },
+        "otherSetting": {
+            "title": "{组织编码:dyfo_ad_subsidy_assp_ba.get(\"org_code\")}【{商场名称:dyfo_ad_subsidy_assp_ba.get(\"org_name\")}】发起的{标题:title}",
+            "exchange": "miop.workflow.assp.notice.exchange",
+            "pushChannel": [
+                "oa",
+                "inner",
+                "miopMsgcenter"
+            ]
+        }
+    }
+}

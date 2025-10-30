@@ -1,0 +1,271 @@
+{
+  "projectName": "msgcenter",
+  "name": "message",
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": true
+  },
+  "api": {
+    "create": "msgcenter/message/create",
+    "update": "msgcenter/message/modify",
+    "records": "msgcenter/message/smartQuery#messagePageFindByCriteria",
+    "read": "",
+    "delete": "msgcenter/message/delete"
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "property": "traceId",
+      "label": "traceId",
+      "type": "input"
+    },
+    {
+      "property": "sysPlatform",
+      "label": "系统",
+      "type": "input"
+    },
+    {
+      "property": "sysModule",
+      "label": "模块",
+      "type": "input"
+    },
+    {
+      "property": "sysNode",
+      "label": "节点",
+      "type": "input"
+    },
+    {
+      "property": "title",
+      "label": "标题",
+      "type": "input"
+    },
+    {
+      "property": "content",
+      "label": "内容",
+      "type": "input"
+    },
+    {
+      "property": "sender",
+      "label": "发送人",
+      "type": "input"
+    },
+    {
+      "property": "senderId",
+      "label": "发送人ID",
+      "type": "input"
+    },
+    {
+      "property": "receiver",
+      "label": "接收人",
+      "type": "input"
+    },
+    {
+      "property": "receiverId",
+      "label": "接收人ID",
+      "type": "input"
+    },
+    {
+      "property": "businessLabel",
+      "label": "业务标签",
+      "type": "input"
+    },
+    {
+      "property": "businessLabelName",
+      "label": "业务标签名称",
+      "type": "input"
+    },
+    {
+      "property": "businessId",
+      "label": "业务ID",
+      "type": "input"
+    },
+    {
+      "property": "msgStatus",
+      "label": "消息状态",
+      "type": "input"
+    },
+    {
+      "property": "msgStatusName",
+      "label": "消息状态名称",
+      "type": "input"
+    },
+    {
+      "property": "msgUrgencyLevel",
+      "label": "紧急程度",
+      "type": "input"
+    },
+    {
+      "property": "msgUrgencyLevelName",
+      "label": "紧急程度名称",
+      "type": "input"
+    },
+    {
+      "property": "msgType",
+      "label": "消息类型",
+      "type": "input"
+    },
+    {
+      "property": "msgTypeName",
+      "label": "消息类型名称",
+      "type": "input"
+    },
+    {
+      "property": "priority",
+      "label": "优先级",
+      "type": "input"
+    },
+    {
+      "property": "createDt",
+      "label": "创建时间",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdateDt",
+      "label": "最后更新时间",
+      "type": "input"
+    },
+    {
+      "property": "expireDt",
+      "label": "过期时间",
+      "type": "input"
+    },
+    {
+      "property": "newMsgSaveEffectiveDay",
+      "label": "新消息保存有效期天数",
+      "type": "input"
+    },
+    {
+      "property": "userBizType",
+      "label": "用户业务类型",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "traceId",
+      "label": "traceId",
+      "width": 140
+    },
+    {
+      "prop": "sysPlatform",
+      "label": "系统",
+      "width": 140
+    },
+    {
+      "prop": "sysModule",
+      "label": "模块",
+      "width": 140
+    },
+    {
+      "prop": "sysNode",
+      "label": "节点",
+      "width": 140
+    },
+    {
+      "prop": "title",
+      "label": "标题",
+      "width": 140
+    },
+    {
+      "prop": "content",
+      "label": "内容",
+      "width": 140
+    },
+    {
+      "prop": "sender",
+      "label": "发送人",
+      "width": 140
+    },
+    {
+      "prop": "senderId",
+      "label": "发送人ID",
+      "width": 140
+    },
+    {
+      "prop": "receiver",
+      "label": "接收人",
+      "width": 140
+    },
+    {
+      "prop": "receiverId",
+      "label": "接收人ID",
+      "width": 140
+    },
+    {
+      "prop": "businessLabel",
+      "label": "业务标签",
+      "width": 140
+    },
+    {
+      "prop": "businessLabelName",
+      "label": "业务标签名称",
+      "width": 140
+    },
+    {
+      "prop": "businessId",
+      "label": "业务ID",
+      "width": 140
+    },
+    {
+      "prop": "msgStatus",
+      "label": "消息状态",
+      "width": 140
+    },
+    {
+      "prop": "msgStatusName",
+      "label": "消息状态名称",
+      "width": 140
+    },
+    {
+      "prop": "msgUrgencyLevel",
+      "label": "紧急程度",
+      "width": 140
+    },
+    {
+      "prop": "msgUrgencyLevelName",
+      "label": "紧急程度名称",
+      "width": 140
+    },
+    {
+      "prop": "msgType",
+      "label": "消息类型",
+      "width": 140
+    },
+    {
+      "prop": "msgTypeName",
+      "label": "消息类型名称",
+      "width": 140
+    },
+    {
+      "prop": "priority",
+      "label": "优先级",
+      "width": 140
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "最后更新时间",
+      "width": 140
+    },
+    {
+      "prop": "expireDt",
+      "label": "过期时间",
+      "width": 140
+    },
+    {
+      "prop": "newMsgSaveEffectiveDay",
+      "label": "新消息保存有效期天数",
+      "width": 140
+    },
+    {
+      "prop": "userBizType",
+      "label": "用户业务类型",
+      "width": 140
+    }
+  ]
+}

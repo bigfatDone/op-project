@@ -1,0 +1,129 @@
+{
+  "projectName": "payment",
+  "name": "channelConfig",
+  "pages": {
+    "list": true,
+    "dialogDetail": true
+  },
+  "api": {
+    "create": "/payment/config/channel/create",
+    "update": "/payment/config/channel/modify",
+    "records": "payment/smartQuery#channelConfigPageFindByCriteria",
+    "read": "",
+    "delete": "payment/config/channel/delete"
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "property": "channelType",
+      "label": "渠道类型",
+      "type": "input"
+    },
+    {
+      "property": "appCode",
+      "label": "应用编码",
+      "type": "input"
+    },
+    {
+      "property": "subAppCode",
+      "label": "子应用编码",
+      "type": "input"
+    },
+    {
+      "property": "extendParams",
+      "label": "渠道额外配置参数",
+      "type": "input"
+    },
+    {
+      "property": "merchantId",
+      "label": "支付渠道默认配置商户id",
+      "type": "input"
+    },
+    {
+      "property": "status",
+      "label": "渠道状态",
+      "type": "select",
+      "options": [
+        {
+          "label": "停止使用",
+          "value": "1"
+        },
+        {
+          "label": "使用中",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "property": "remark",
+      "label": "备注",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "type": "index",
+      "width": 60
+    },
+    {
+      "prop": "channelType",
+      "label": "渠道类型",
+      "width": 140
+    },
+    {
+      "prop": "appCode",
+      "label": "应用编码",
+      "width": 140
+    },
+    {
+      "prop": "subAppCode",
+      "label": "子应用编码",
+      "width": 140
+    },
+    {
+      "prop": "extendParams",
+      "label": "渠道额外配置参数",
+      "width": 140
+    },
+    {
+      "prop": "merchantId",
+      "label": "支付渠道默认配置商户id",
+      "width": 140
+    },
+    {
+      "prop": "status",
+      "label": "控制开关 渠道状态,1-停止使用,0-使用中",
+      "width": 140
+    },
+    {
+      "prop": "remark",
+      "label": "备注",
+      "width": 140
+    },
+    {
+      "prop": "validTimes",
+      "label": "订单有效时长(秒)",
+      "width": 140
+    },
+    {
+      "prop": "orgId",
+      "label": "关联经销商ID",
+      "width": 140
+    },
+    {
+      "prop": "brandCode",
+      "label": "品牌编码",
+      "width": 140
+    },
+    {
+      "prop": "categoryCode",
+      "label": "品类编码",
+      "width": 140
+    },
+    {
+      "prop": "subMchid",
+      "label": "子商户号",
+      "width": 140
+    }
+  ]
+}

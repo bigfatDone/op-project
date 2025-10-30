@@ -1,0 +1,13 @@
+.op-upload-item {
+  background-color: #fbfdff;
+  border: 1px dashed #c0ccda;
+  border-radius: 6px;
+  box-sizing: border-box;
+  cursor: pointer;
+  line-height: 146px;
+  vertical-align: top;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}

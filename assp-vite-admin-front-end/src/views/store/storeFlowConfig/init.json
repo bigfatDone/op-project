@@ -1,0 +1,123 @@
+{
+  "projectName": "store",
+  "name": "storeFlowConfig",
+  "pages": {
+    "list": true,
+    "detail": true
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "api/ucenter/storeFlowConfig/queryPageV2",
+    "delete": "",
+    "read": "api/ucenter/processConfig/page"
+  },
+  "formConfig": [
+    {
+      "label": "所属营销线",
+      "property": "belongMarketClassify",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "流程类型",
+      "property": "processTypeName",
+      "type": "input",
+      "options": [
+        {
+          "label": "APPLYING",
+          "value": "审批中"
+        },
+        {
+          "label": "REJECT",
+          "value": "驳回"
+        },
+        {
+          "label": "ERROR",
+          "value": "异常"
+        },
+        {
+          "label": "END",
+          "value": "办结"
+        },
+        {
+          "label": "STOP",
+          "value": "终止"
+        },
+        {
+          "label": "DELETED",
+          "value": "已删除"
+        }
+      ]
+    },
+    {
+      "label": "最新版本号",
+      "property": "newestVersion",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "更新人",
+      "property": "createByName",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "更新时间",
+      "property": "updateDate",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "创建人",
+      "property": "updateByName",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "创建时间",
+      "property": "createDate",
+      "type": "date",
+      "options": []
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "所属营销线",
+      "property": "belongMarketClassify",
+      "width": 200
+    },
+    {
+      "label": "流程类型",
+      "property": "processTypeName",
+      "width": 180
+    },
+    {
+      "label": "最新版本号",
+      "property": "newestVersion",
+      "width": 200
+    },
+    {
+      "label": "更新人",
+      "property": "createByName",
+      "width": 120
+    },
+    {
+      "label": "更新时间",
+      "property": "updateDate",
+      "width": 180,
+      "type": "date"
+    },
+    {
+      "label": "创建人",
+      "property": "updateByName",
+      "width": 120
+    },
+    {
+      "label": "创建时间",
+      "property": "createDate",
+      "width": 120,
+      "type": "date"
+    }
+  ]
+}

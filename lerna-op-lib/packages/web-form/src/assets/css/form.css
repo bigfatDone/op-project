@@ -1,0 +1,19 @@
+@media screen and (max-width: 450px) {
+  .online-form-wrap .el-form-item .el-form-item__label {
+    text-align: left;
+  }
+  .online-form-wrap .el-form-item .el-form-item__content {
+    text-align: right;
+  }
+  .online-form-wrap .el-form-item .inputs .ht-component,
+  .online-form-wrap .el-form-item .ht-field-tail {
+    text-align: right;
+  }
+  .el-scrollbar {
+    > .el-scrollbar__bar {
+      opacity: 1 !important;
+    }
+  }
+}
+
+

@@ -1,0 +1,45 @@
+import { resolve } from './utils'
+import { alias, css } from './base-config'
+import commonPlugins from './common-plugins'
+import { external, globals } from './external'
+import { visualizer } from 'rollup-plugin-visualizer'
+export default async function buildBundel() {
+  /**
+   * @type {import('vite').UserConfig}
+   */
+  const config = {
+    resolve: {
+      alias
+    },
+    css,
+    build: {
+      lib: {
+        entry: resolve('../src/components/index.js'),
+        name: '{{name}}',
+        fileName: (format) => `{{name}}.${format}.js`
+      },
+      rollupOptions: {
+        external: external,
+        output: {
+          globals: globals,
+          dir: resolve('../dist'),
+          exports: 'named',
+          assetFileNames: (assetInfo) => {
+            if (assetInfo.name === 'style.css') {
+              return '{{name}}.css'
+            }
+            return assetInfo.name
+          }
+        }
+      }
+    },
+    plugins: [
+      ...commonPlugins,
+      visualizer({
+        open: true,
+        brotliSize: true
+      })
+    ]
+  }
+  return config
+}

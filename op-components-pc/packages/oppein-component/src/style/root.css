@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #FF7F26;
+  --light-color: #FFFFFF;
+  --placeholder-color: #c0c4cc;
+  --disabled: #f9f9f9;
+  --main-text-color: #000000;
+  --sub-color:#dcdfe6;
+
+  /* tag */
+  --tag-color: #f0f2f5;
+}

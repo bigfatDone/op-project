@@ -1,0 +1,82 @@
+<script lang="ts" setup>
+import { computed, onMounted, ref  } from 'vue'
+import { OpFormItemWrap {{#if (hasFieldType formConfig 'region')}},OpRegionSelect{{/if}} {{#if (hasFieldType formConfig 'upload')}},OpFileUpload{{/if}} } from '@oppein/vue-component-plus'
+import { use{{name}}Form, use{{name}}Permission } from '../../composables'
+
+const props = defineProps({
+  type: {
+    type: String,
+    default: 'view',
+  },
+})
+
+// FIXME: 这里根据需求补充详细的页面可编辑逻辑
+const editable = computed(() => props.type !== 'view')
+
+
+{{#if (hasArrayValue collapse)}}const activeName = ref({{{json collapse}}}){{/if}}
+
+// 表单字段
+const { formRef, formData, loading, {{#each optionsFields}}{{this}}, {{/each}}handleSave, handleCreate, setDetailData, getDetailData } = use{{name}}Form()
+const { permission, rules } = use{{name}}Permission(formData)
+
+async function handleSubmit() {
+  let valid = false
+  if(props.type === 'add') {
+    valid = await handleCreate()
+  } else {
+    valid = await handleSave()
+  }
+  return valid
+}
+
+defineExpose({
+  handleSubmit,
+  setDetailData,
+  getDetailData,
+})
+// 其他业务逻辑在这下面开始写，建议写成组合式函数，方便逻辑整合
+</script>
+
+<template>
+  <el-form
+    ref="formRef"
+    :rules="rules"
+    v-loading="loading"
+    :model="formData"
+    :disabled="!editable"
+    label-width="auto"
+    class="overflow-x-hidden"
+    status-icon
+    :validate-on-rule-change="editable"
+  >
+    {{!-- 检查 collapse 数组是否有值 --}}
+    {{#if (hasArrayValue collapse)}}
+    <el-collapse v-model="activeName" class="mb-3">
+      {{!-- 遍历 collapse 数组 --}}
+      {{#each collapse as |item this|}}
+      <el-collapse-item :title="`{{item}}`" :name="`{{item}}`">
+        <el-row :gutter="20">
+          {{!-- 遍历 formConfig 数组 --}}
+          {{#each ../formConfig as |field this|}}
+          {{{ createFormItem field item}}}
+          {{/each}}
+        </el-row>
+      </el-collapse-item>
+      {{/each}}
+    </el-collapse>
+    <el-row :gutter="20">
+    {{#each formConfig}}
+    {{{ createFormItem this ''}}}
+    {{/each}}
+    </el-row>
+    {{!-- 如果没有 collapse 数组 --}}
+    {{else}}
+    <el-row :gutter="20">
+    {{#each formConfig}}
+    {{{ createFormItem this ''}}}
+    {{/each}}
+    </el-row>
+    {{/if}}
+  </el-form>
+</template>

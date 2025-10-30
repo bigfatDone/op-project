@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "MarketReportActivityListList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "MarketReportActivityListDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

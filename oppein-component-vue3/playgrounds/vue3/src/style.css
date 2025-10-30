@@ -1,0 +1,21 @@
+body {
+  overflow: hidden;
+}
+
+.base-table {
+  .search-area {
+    margin-bottom: 10px;
+    .el-card__body {
+      padding:10px 14px 4px 14px;
+    }
+  }
+  .table-area{
+    .el-card__body {
+      padding:10px 14px 10px 14px;
+    }
+    .el-card__header {
+      border-bottom: 0px;
+      padding: 14px 14px 8px 14px;
+    }
+  }
+}

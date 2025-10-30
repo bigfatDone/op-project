@@ -1,0 +1,11 @@
+.dynamic-dialog {
+  .el-dialog__header .el-dialog__headerbtn .el-dialog__close {
+    color: #000;
+  }
+  .el-dialog__header .el-dialog__title {
+    color: #000;
+  }
+  .el-dialog__body {
+    margin-top: 30px !important;
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "@oppein/bpmn-component",
+  "version": "0.0.3",
+  "description": "> TODO: description",
+  "author": "Star.Diao <clotee@foxmail.com>",
+  "homepage": "http://index",
+  "license": "ISC",
+  "main": "dist/op-bpmn-component.common.js",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build-bundle": "vue-cli-service build --target lib --name op-bpmn-component ./src/components/index.js",
+    "build-bundle:report": "vue-cli-service build --target lib --name op-bpmn-component ./src/components/index.js --report",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "pub": "npm publish --access=public"
+  },
+  "dependencies": {
+    "@oppein/bpmn-component": "0.0.3",
+    "axios": "^0.24.0",
+    "bpmn-js": "^7.4.0",
+    "bpmn-js-token-simulation": "^0.10.0",
+    "core-js": "^3.6.5",
+    "dayjs": "^1.10.7",
+    "element-ui": "^2.13.2",
+    "lodash": "^4.17.21",
+    "sass": "^1.30.0",
+    "sass-loader": "^8.0.2",
+    "timers": "^0.1.1",
+    "vue": "^2.6.11"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~4.5.0",
+    "@vue/cli-plugin-eslint": "~4.5.0",
+    "@vue/cli-service": "~4.5.0",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.7.2",
+    "eslint-plugin-vue": "^6.2.2",
+    "vue-template-compiler": "^2.6.11"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/essential"
+    ],
+    "parserOptions": {
+      "parser": "babel-eslint"
+    },
+    "rules": {
+      "no-use-before-define": "off",
+      "no-unused-vars": "off"
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "directories": {
+    "lib": "lib",
+    "test": "__tests__"
+  },
+  "files": [
+    "lib"
+  ],
+  "publishConfig": {
+    "registry": "http://10.10.2.120:8081/repository/op-ui-component/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://gitlab.oppein.com/Front-End-Team-MIMD/bpmn-designer.git"
+  }
+}

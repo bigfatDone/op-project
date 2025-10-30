@@ -1,0 +1,121 @@
+{
+  "projectName": "marketReport",
+  "name": "activityList",
+  "pages": {
+    "list": true,
+    "detail": true,
+    "dialogDetail": false
+  },
+  "api": {
+    "create": "/assp/activityCommon/v1/save",
+    "update": "",
+    "records": "subsidyMarketing/activityCommonLists",
+    "read": "/assp/activityCommon/v1/getDetail",
+    "delete": ""
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "label": "活动名称",
+      "property": "activityName",
+      "type": "input"
+    },
+    {
+      "label": "所属事业部",
+      "property": "classifyCode",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "填报类型",
+      "property": "type",
+      "type": "select",
+      "options": [],
+      "search": false
+    },
+    {
+      "label": "所属流程",
+      "property": "processKey",
+      "type": "select",
+      "options": [],
+      "search": false
+    },
+    {
+      "label": "填报时间范围",
+      "property": "period",
+      "type": "date"
+    },
+    {
+      "label": "接收范围",
+      "property": "receiver",
+      "type": "input",
+      "search": false
+    },
+    {
+      "label": "填报要求描述",
+      "property": "content",
+      "type": "input",
+      "options": [],
+      "search": false
+    },
+    {
+      "label": "附件合集",
+      "property": "attachments",
+      "type": "upload",
+      "search": false,
+      "extra": {
+        "businessType": "subsidy/activity"
+      }
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "activityName",
+      "prop": "活动名称",
+      "valueProperty": ""
+    },
+    {
+      "label": "classifyName",
+      "prop": "所属事业部",
+      "valueProperty": ""
+    },
+    {
+      "label": "type",
+      "prop": "填报类型",
+      "valueProperty": ""
+    },
+    {
+      "label": "processName",
+      "prop": "所属流程",
+      "valueProperty": ""
+    },
+    {
+      "label": "startDt",
+      "prop": "填报开始时间",
+      "valueProperty": "",
+      "type": "date"
+    },
+    {
+      "label": "endDt",
+      "prop": "填报截止时间",
+      "type": "date",
+      "valueProperty": ""
+    },
+    {
+      "label": "createDt",
+      "prop": "创建时间",
+      "type": "date",
+      "valueProperty": ""
+    },
+    {
+      "label": "status",
+      "prop": "状态",
+      "valueProperty": ""
+    },
+    {
+      "label": "creator",
+      "prop": "创建人",
+      "valueProperty": ""
+    }
+  ]
+}

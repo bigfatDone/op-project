@@ -1,0 +1,72 @@
+{
+  "projectName": "store",
+  "name": "storeFormConfig",
+  "pages": {
+    "list": true,
+    "detail": true
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "api/ucenter/storeFormConfig/queryPageV2",
+    "delete": "",
+    "read": "api/ucenter/shop/baseFormConfig/page"
+  },
+  "formConfig": [
+    {
+      "label": "表单类型",
+      "property": "formTypeName",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassifyName",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "更新人",
+      "property": "updateByName",
+      "type": "input"
+    },
+    {
+      "label": "更新时间",
+      "property": "createDate",
+      "type": "date"
+    },
+    {
+      "label": "创建人",
+      "property": "createByName",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "表单类型",
+      "property": "formTypeName",
+      "width": 100
+    },
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassifyName",
+      "width": 200
+    },
+    {
+      "label": "更新人",
+      "property": "updateByName",
+      "width": 200
+    },
+    {
+      "label": "更新时间",
+      "property": "createDate",
+      "width": 120,
+      "type": "date"
+    },
+    {
+      "label": "创建人",
+      "property": "createByName",
+      "width": 180
+    }
+  ]
+}

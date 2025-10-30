@@ -1,0 +1,11 @@
+[
+  {
+    "path": "intentionCustomerManage/list",
+    "name": "IntentionCustomerManageList"
+  },
+  {
+    "path": "intentionCustomerManage/detail/:type",
+    "name": "IntentionCustomerManageDetail",
+    "props": true
+  }
+]

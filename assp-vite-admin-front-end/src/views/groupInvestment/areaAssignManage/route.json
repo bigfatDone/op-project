@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "AreaAssignManageList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "AreaAssignManageDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

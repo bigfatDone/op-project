@@ -1,0 +1,42 @@
+import { AjaxConfig, request } from '@oppein-component-plus/services'
+import type { ListData } from '@oppein-component-plus/services'
+
+const ajax = () => new AjaxConfig()
+
+// FIXME: 自行按需替换类型, 和替换接口请求方式（get/post）
+{{#if api.create}}
+export async function create{{name}}(params: any) {
+  return await request<any>(ajax().post('{{api.create}}').format('json'), params)
+}
+{{/if}}
+
+{{#if api.update}}
+export async function update{{name}}(params: any) {
+  return await request<any>(ajax().post('{{api.update}}').format('json'), params)
+}
+{{/if}}
+
+{{#if api.records}}
+export async function fetch{{name}}Records(params: any) {
+  return await request<ListData<any>>(ajax().post('{{ createSmartQuery api.records 'api' }}').format('json'), {
+    executor: '{{ createSmartQuery api.records 'executor' }}',
+    displays: {{{ createDisplays tableConfig }}},
+    ...params,  
+  })
+}
+{{/if}}
+
+{{#if api.delete}}
+export async function delete{{name}}(params: any) {
+  return await request<any>(ajax().post('{{api.delete}}').format('json'), params)
+}
+{{/if}}
+
+
+{{#if api.read}}
+export async function read{{name}}Detail(id: string) {
+  return await request<any>(ajax().get('{{api.read}}').format('json'), { id})
+}
+{{/if}}
+
+

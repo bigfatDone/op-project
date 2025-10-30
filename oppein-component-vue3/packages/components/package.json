@@ -1,0 +1,17 @@
+{
+  "name": "@oppein-component-plus/components",
+  "version": "0.0.0",
+  "private": true,
+  "description": "all components are settled here",
+  "sideEffects": false,
+  "main": "./index.ts",
+  "module": "./index.ts",
+  "unpkg": "index.js",
+  "types": "index.d.ts",
+  "peerDependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "element-plus": "^2.8.1",
+    "file-saver": "^2.0.5",
+    "vue": "^3.4.0"
+  }
+}

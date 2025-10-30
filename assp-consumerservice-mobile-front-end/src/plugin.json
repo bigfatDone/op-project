@@ -1,0 +1,11 @@
+{
+  "publicComponents": {
+    "safe-bottom-button": "components/SafeBottomButton"
+  },
+  "pages": {
+    "index": "pages/index/index",
+    "feedbackFormOrder": "pages/feedbackForm/order",
+    "serviceProgressList": "pages/serviceProgress/list"
+  },
+  "main": "index.js"
+}

@@ -1,0 +1,131 @@
+{
+  "projectName": "msgCenter",
+  "name": "app",
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "/smartQuery#clientPageFindByCriteria",
+    "read": "",
+    "delete": ""
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "property": "id",
+      "label": "主键id",
+      "type": "input"
+    },
+    {
+      "property": "userId",
+      "label": "用户id",
+      "type": "input"
+    },
+    {
+      "property": "userName",
+      "label": "用户名",
+      "type": "input"
+    },
+    {
+      "property": "phone",
+      "label": "手机号",
+      "type": "input"
+    },
+    {
+      "property": "terminal",
+      "label": "终端",
+      "type": "input"
+    },
+    {
+      "property": "terminalOS",
+      "label": "终端系统",
+      "type": "input"
+    },
+    {
+      "property": "terminalOSVersion",
+      "label": "终端系统版本",
+      "type": "input"
+    },
+    {
+      "property": "clientId",
+      "label": "客户端id",
+      "type": "input"
+    },
+    {
+      "property": "clientAlias",
+      "label": "客户端别名",
+      "type": "input"
+    },
+    {
+      "property": "createDt",
+      "label": "创建时间",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdateDt",
+      "label": "最后修改时间",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "id",
+      "label": "主键id",
+      "width": 140
+    },
+    {
+      "prop": "userId",
+      "label": "用户id",
+      "width": 140
+    },
+    {
+      "prop": "userName",
+      "label": "用户名",
+      "width": 140
+    },
+    {
+      "prop": "phone",
+      "label": "手机号",
+      "width": 140
+    },
+    {
+      "prop": "terminal",
+      "label": "终端",
+      "width": 140
+    },
+    {
+      "prop": "terminalOS",
+      "label": "终端系统",
+      "width": 140
+    },
+    {
+      "prop": "terminalOSVersion",
+      "label": "终端系统版本",
+      "width": 140
+    },
+    {
+      "prop": "clientId",
+      "label": "客户端id",
+      "width": 140
+    },
+    {
+      "prop": "clientAlias",
+      "label": "客户端别名",
+      "width": 140
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "最后修改时间",
+      "width": 140
+    }
+  ]
+}

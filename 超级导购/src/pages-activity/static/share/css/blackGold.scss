@@ -1,0 +1,499 @@
+.blackGold {
+  $priceColor: #ffb574;
+
+  .index-card-wrap {
+    background: linear-gradient(90deg, #161616 0%, #292322 100%);
+  }
+
+  .index-card-content {
+    background: #302d2b;
+  }
+
+  .buy-button-common {
+    color: #3c1d02;
+    background: linear-gradient(180deg, #fff5e6, #ffbb63);
+  }
+
+  .header-title-color {
+    font-weight: bold;
+    color: #ecd3bc;
+    //background: linear-gradient(0deg, #C18F62 0%, #FFFFFF 100%);
+    //-webkit-background-clip: text;
+    //-webkit-text-fill-color: transparent;
+  }
+
+  .activity-main {
+    background: #000000;
+    //background: linear-gradient(0deg, #272727 0%, #000000 100%);
+
+    .content-box {
+      .signup-block {
+        padding-bottom: 30rpx;
+
+        .sign-up-button {
+          height: 110rpx;
+        }
+      }
+
+      .guide-image {
+      }
+    }
+  }
+
+  // 直播倒计时
+  /deep/.live {
+    .header {
+      background: linear-gradient(90deg, #865834 0%, #865834 40%, #b7956e 80%, #865834 100%);
+
+      .time__custom {
+        background: #56351e !important;
+      }
+      .time__custom__item {
+        color: #eed5bd !important;
+      }
+    }
+
+    .booking {
+      background: #11151c;
+    }
+
+    .booking-btn {
+      color: #fff;
+      background: linear-gradient(180deg, #fe7a60, #eb2212);
+    }
+
+    .data-box {
+      background: #fff;
+      height: 120rpx;
+    }
+    .data {
+      padding: 0;
+      background: linear-gradient(0deg, #272727 0%, #000000 100%);
+      .people-num {
+        color: #e1bb96;
+      }
+      .label {
+        color: #e1bb96;
+      }
+      > div {
+        border-color: #75695e;
+      }
+    }
+  }
+
+  // 服务承诺
+  /deep/.home-promise {
+    @extend .index-card-wrap;
+
+    .header {
+      padding-bottom: 20rpx;
+      border-bottom: 0;
+      @extend .header-title-color;
+      > img {
+        height: 34rpx;
+      }
+    }
+    .content {
+      color: #e2ba94;
+    }
+
+    .bg-image {
+      width: 412rpx;
+      height: 300rpx;
+    }
+  }
+
+  // 广告位
+  /deep/.home-advert {
+    @extend .index-card-wrap;
+    .header {
+      @extend .header-title-color;
+      padding-bottom: 20rpx;
+      border: 0;
+    }
+  }
+  /deep/.home-advert.no-title {
+    background: unset;
+  }
+
+  // 秒杀
+  /deep/.second-kill-wrap {
+    @extend .index-card-wrap;
+    padding: 0 19rpx 19rpx 19rpx;
+
+    .header {
+      @extend .header-title-color;
+      > img {
+        height: 32rpx;
+      }
+      .assist-icon {
+        width: 30rpx;
+        height: 30rpx;
+      }
+    }
+
+    .content {
+      @extend .index-card-content;
+      box-shadow: 0px 1px 10px 0px rgba(0, 0, 0, 0.05);
+
+      .top {
+        > img {
+          border-radius: 10px;
+        }
+      }
+
+      .right {
+        color: #fff;
+
+        .stock-data {
+          color: #fff;
+
+          .num {
+            color: $priceColor;
+          }
+        }
+
+        .original-price {
+          color: #fff;
+        }
+      }
+
+      .date {
+        color: #474848;
+        background: #feb777;
+        .time__custom__colon {
+          color: #474848 !important;
+        }
+        .time__doc {
+          color: #474848 !important;
+        }
+      }
+
+      .footer {
+        .buy-button {
+          @extend .buy-button-common;
+        }
+      }
+      .bottom {
+        background: #505151;
+        color: #fff;
+        .line {
+          background: #ffbf4f;
+        }
+      }
+    }
+    .sale {
+      color: #fff;
+    }
+    .style2-content {
+      padding-top: 10rpx;
+      background: unset;
+    }
+    .style2 {
+      background: #312b2a;
+      padding: 20rpx;
+      .style2-single-wrapper {
+        //height: 566rpx;
+      }
+      .cover-image {
+        border-radius: 20rpx;
+      }
+      .price-block {
+        .price-label {
+          color: #ffffff;
+        }
+      }
+      .snap-up-price {
+        color: #ffffff !important;
+      }
+      .product-name {
+        padding: 20rpx 0 10rpx 0;
+        color: #ffffff;
+      }
+      .price-block,
+      .sale,
+      .original-price,
+      .original-price {
+        padding: 0rpx 0rpx;
+      }
+      .sale {
+        .red {
+          padding: 0 4rpx;
+        }
+      }
+      .start-time {
+        margin: 16rpx 0rpx 0;
+        padding: 0rpx 4rpx;
+        border-radius: 4rpx;
+      }
+      .buy-button {
+        background: linear-gradient(180deg, #fff5e6, #ffbb63);
+      }
+    }
+  }
+
+  // 售卡
+  /deep/.sell-card-wrap {
+    @extend .index-card-wrap;
+
+    .header {
+      @extend .header-title-color;
+    }
+
+    .style3 {
+      .new-stock-data {
+        .num {
+          color: #ed3142 !important;
+        }
+      }
+    }
+
+    .content {
+      @extend .index-card-content;
+
+      .name {
+        color: #fff;
+      }
+
+      .card-info {
+        @extend .index-card-content;
+      }
+
+      .new-stock-data {
+        padding: 5rpx 0;
+        color: #fff;
+        border: 0;
+        .num {
+          color: $priceColor;
+        }
+        .fire {
+          display: none;
+        }
+      }
+
+      .stock-data {
+        color: #fff;
+        .num {
+          color: $priceColor;
+        }
+      }
+
+      //.price {
+      //  color: $priceColor;
+      //}
+
+      .buy-button {
+        @extend .buy-button-common;
+      }
+    }
+    .style {
+      > img {
+        border: 10rpx;
+      }
+    }
+  }
+
+  // 优惠券
+  /deep/.sell-coupon-wrap {
+    @extend .index-card-wrap;
+
+    .header {
+      @extend .header-title-color;
+    }
+
+    .content {
+      //@extend .index-card-content;
+
+      .name {
+        color: #fff;
+      }
+    }
+    .style {
+      > img {
+        border: 10rpx;
+      }
+    }
+  }
+
+  // 拼团
+  /deep/.group-purchase-wrap {
+    @extend .index-card-wrap;
+
+    .header {
+      @extend .header-title-color;
+      > img {
+        height: 32rpx;
+      }
+    }
+    .u-countdown-colon {
+      color: #ffffff !important;
+    }
+
+    .content2 {
+      @extend .index-card-content;
+      .right {
+        .name {
+          color: #fff;
+        }
+        .sell-num,
+        .deposit,
+        .original-price,
+        .group-price {
+          color: #fff;
+        }
+        .price {
+          .unit {
+            color: #fff;
+          }
+        }
+        .head-btn {
+          background: #505151;
+        }
+      }
+    }
+
+    .content {
+      @extend .index-card-content;
+
+      .mission {
+      }
+
+      .title-box {
+      }
+
+      .title {
+        margin-top: 20rpx;
+        text-align: center;
+      }
+
+      .join-button {
+        width: 600rpx;
+        background: linear-gradient(0deg, #e1a265, #ffe0cb);
+        box-shadow: unset;
+        color: #3c1d02;
+      }
+
+      .two-circle {
+        .circle {
+          background: #1c1826;
+        }
+
+        .line {
+          border-top: 2rpx solid #3f4e6a;
+        }
+      }
+    }
+    .footer {
+      background: #505151;
+      .count-text {
+        color: #dddddd;
+      }
+      .join-data {
+        color: #fff;
+        .red-text {
+          color: #ffbf4f;
+        }
+      }
+      .swiper-tips {
+        background: #505151;
+        color: #ffffff;
+        .red-text {
+          color: #ffbf4f;
+        }
+      }
+      .count {
+        color: #ffffff;
+        .time__custom__colon {
+          color: #191f2c !important;
+        }
+        .time__custom {
+          background: #ffb574 !important;
+        }
+      }
+    }
+  }
+
+  // 抽奖
+  /deep/.lottery-wrap {
+    margin: 0 20rpx 20rpx;
+    .main {
+      padding: 0;
+      .winner-list {
+        left: 46rpx;
+        width: 625rpx;
+        .winner-content {
+          height: 260rpx;
+        }
+        .publish-time {
+          color: #fff;
+        }
+        .list-item {
+          background: #505151;
+          box-shadow: 0px 1px 1px 0px rgba(82, 40, 0, 0.56);
+          color: #fff;
+        }
+      }
+    }
+    .share-num-text {
+      color: #fff !important;
+    }
+    .prizeCountDown {
+      color: #fff;
+      box-shadow: unset;
+      background: unset;
+    }
+    .no-winner {
+      > div {
+        color: #fff;
+      }
+    }
+  }
+
+  /deep/.home-advert,
+  /deep/.home-promise,
+  /deep/.second-kill-wrap,
+  /deep/.card-bg,
+  /deep/.sell-coupon-wrap,
+  /deep/.sell-card-wrap {
+    .header-bottom {
+      position: relative;
+      bottom: 10rpx;
+      width: 100%;
+      height: 2rpx;
+      background: linear-gradient(90deg, #232323 0% 0%, #555454 20%, #555454 80%, #232323 100%);
+    }
+  }
+  /deep/.second-kill-wrap,
+  /deep/.sell-card-wrap {
+    .buy-button {
+      color: #3c1d02;
+    }
+  }
+  /deep/.card-bg {
+    .detail-header {
+      border: 0 !important;
+    }
+  }
+
+  //单售卡
+  /deep/.card-info {
+    background: linear-gradient(0deg, #171414, #352e2b);
+  }
+
+  /deep/.main-content {
+    .home-promise {
+      .content {
+        color: #ffffff;
+      }
+    }
+  }
+
+  /deep/.sing-sell-warp {
+    .detail {
+      background: linear-gradient(90deg, #1c1c1c 0%, #292322 100%);
+      .detail-header {
+        @extend .header-title-color;
+      }
+    }
+  }
+}

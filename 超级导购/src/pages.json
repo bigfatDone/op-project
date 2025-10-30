@@ -1,0 +1,3700 @@
+{
+  "easycom": {
+    "^u-(.*)": "@oppein/market-uview-ui/components/u-$1/u-$1.vue",
+    "^sl-b-(.*)": "@/components/business/$1/index.vue",
+    "^sl-(.*)": "@/components/op-$1/index.vue"
+  },
+  "pages": [
+    {
+      "name": "home",
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom",
+        "componentPlaceholder": {
+          "application-common": "view",
+          "redpacket": "view",
+          "message-notice": "view"
+        }
+      }
+    },
+    {
+      "name": "findpage",
+      "path": "pages/findpage/index",
+      "style": {
+        "navigationBarTitleText": "发现页",
+        "navigationStyle": "custom",
+        "componentPlaceholder": {
+          "findpage-share-popup": "view",
+          "findpage-render": "view"
+        }
+      }
+    },
+    {
+      "name": "h5",
+      "path": "pages/common/h5",
+      "style": {
+        "navigationBarTitleText": "加载中.."
+      }
+    },
+    {
+      "name": "openMiniProgram",
+      "path": "pages/common/miniProgram",
+      "style": {
+        "navigationBarTitleText": "加载中.."
+      }
+    },
+    {
+      "name": "zgjShare",
+      "path": "pages/common/zgjShare",
+      "style": {
+        "navigationBarTitleText": "加载中.."
+      }
+    },
+    {
+      "name": "my",
+      "path": "pages/my/index",
+      "style": {
+        "navigationBarTitleText": "工作台",
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white",
+        "componentPlaceholder": {
+          "application-group": "view"
+        }
+      }
+    },
+    {
+      "name": "payment",
+      "path": "pages/payment/payment",
+      "style": {
+        "navigationBarTitleText": "支付页面"
+      }
+    }
+  ],
+  "subpackages": [
+    {
+      "root": "pages-statistics",
+      "pages": [
+        {
+          "name": "statistics-index",
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "数据",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "statistics-details",
+          "path": "details",
+          "style": {
+            "disableScroll": true,
+            "navigationBarTitleText": "明细",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "statistics-customer-landscape",
+          "path": "customer-landscape/index",
+          "style": {
+            "disableScroll": true,
+            "navigationBarTitleText": "客户类型统计",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "pageOrientation": "landscape"
+          }
+        },
+        {
+          "name": "statistics-dept-select",
+          "path": "dept-select/index",
+          "style": {
+            "navigationBarTitleText": "选择数据范围",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-common",
+      "pages": [
+        {
+          "name": "operation-guidance",
+          "path": "operation-guidance/index",
+          "style": {
+            "navigationBarTitleText": "操作指引"
+          }
+        },
+        {
+          "name": "scan-code",
+          "path": "scan-code/index",
+          "style": {
+            "navigationBarTitleText": "扫码",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "scan-code-help",
+          "path": "scan-code/help",
+          "style": {
+            "navigationBarTitleText": "扫码帮助"
+          }
+        },
+        {
+          "name": "qrcode-login",
+          "path": "qrcode-login/index",
+          "style": {
+            "navigationBarTitleText": "扫码登录"
+          }
+        },
+        {
+          "name": "choose-customer",
+          "path": "choose-customer/index",
+          "style": {
+            "navigationBarTitleText": "选择客户",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "choose-shop",
+          "path": "choose-shop/index",
+          "style": {
+            "navigationBarTitleText": "选择门店"
+          }
+        },
+        {
+          "name": "choose-city",
+          "path": "choose-city/index",
+          "style": {
+            "navigationBarTitleText": "选择城市"
+          }
+        },
+        {
+          "name": "download-page",
+          "path": "download-page/index",
+          "style": {
+            "navigationBarTitleText": "下载文件"
+          }
+        },
+        {
+          "name": "choose-member",
+          "path": "choose-member/index",
+          "style": {
+            "navigationBarTitleText": "选择人员",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "choose-gongyi-cailiao-code",
+          "path": "choose-gongyi-cailiao-code/index",
+          "style": {
+            "navigationBarTitleText": "选择编码"
+          }
+        },
+        {
+          "name": "download-image-video",
+          "path": "download-image-video/index",
+          "style": {
+            "navigationBarTitleText": "下载",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "download-file",
+          "path": "download-file/index",
+          "style": {
+            "navigationBarTitleText": "下载文件",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "preview-image",
+          "path": "preview-image/index",
+          "style": {
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "oppein-description",
+          "path": "oppein-description/index",
+          "style": {
+            "navigationBarTitleText": "用户协议说明",
+            "componentPlaceholder": {
+              "html-json-parse": "view"
+            }
+          }
+        },
+        {
+          "name": "empty-page",
+          "path": "empty-page/index",
+          "style": {
+            "navigationBarTitleText": "欧派超级导购"
+          }
+        },
+        {
+          "name": "landscape-screen-guide",
+          "path": "landscape-screen-guide/index",
+          "style": {
+            "navigationBarTitleText": "投屏指引"
+          }
+        },
+        {
+          "name": "common-cms-detail",
+          "path": "cms-detail/index",
+          "style": {
+            "navigationBarTitleText": "详情",
+            "componentPlaceholder": {
+              "share-footer": "view",
+              "material-content-cms": "view",
+              "material-more": "view",
+              "float-icons": "view"
+            }
+          }
+        },
+        {
+          "name": "common-open-channels-user-profile",
+          "path": "open-channels-user-profile/index",
+          "style": {
+            "navigationBarTitleText": "微信视频号"
+          }
+        },
+        {
+          "name": "common-open-tencent-qestionnaire",
+          "path": "open-tencent-qestionnaire/index",
+          "style": {
+            "navigationBarTitleText": "腾讯问卷"
+          }
+        },
+        {
+          "name": "choose-community",
+          "path": "choose-community/index",
+          "style": {
+            "navigationBarTitleText": "选择小区"
+          }
+        },
+        {
+          "name": "choose-instructors",
+          "path": "choose-instructors/index",
+          "style": {
+            "navigationBarTitleText": "选择点将师"
+          }
+        },
+        {
+          "name": "mcs-attach-download",
+          "path": "mcs-attach-download/index",
+          "style": {
+            "navigationBarTitleText": "附件下载"
+          }
+        },
+        {
+          "name": "mcs-detail",
+          "path": "mcs-detail/index",
+          "style": {
+            "navigationBarTitleText": "详情",
+            "navigationBarTextStyle": "black",
+            "componentPlaceholder": {
+              "mcs-common-module": "view",
+              "mcs-common-long-image": "view"
+            }
+          }
+        },
+        {
+          "name": "mcs-article-detail",
+          "path": "mcs-article-detail/index",
+          "style": {
+            "navigationBarTitleText": "详情",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "black",
+            "componentPlaceholder": {
+              "share-footer": "view",
+              "mcs-common-module": "view",
+              "mcs-common-long-image": "view",
+              "material-more": "view",
+              "float-icons": "view"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-material",
+      "pages": [
+        {
+          "name": "obsolescence-library",
+          "path": "obsolescence-library/index",
+          "style": {
+            "navigationBarTitleText": "淘汰库",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "family-picture-book",
+          "path": "family-picture-book/list",
+          "style": {
+            "navigationBarTitleText": "大家居画册",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "new-retail",
+          "path": "new-retail/list",
+          "style": {
+            "navigationBarTitleText": "新零售专区",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "article-59800",
+          "path": "article-59800/list",
+          "style": {
+            "navigationBarTitleText": "59800",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "smart-home-manual",
+          "path": "smart-home-manual/index",
+          "style": {
+            "navigationBarTitleText": "智能家居手册",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "share-footer": "view"
+            }
+          }
+        },
+        {
+          "name": "material-home",
+          "path": "home/index",
+          "style": {
+            "navigationBarTitleText": "装修话题",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view",
+              "mcs-menu-card": "view",
+              "mcs-article-item": "view"
+            }
+          }
+        },
+        {
+          "name": "decoration-shooting",
+          "path": "decoration-shooting/index",
+          "style": {
+            "navigationBarTitleText": "装修实拍",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "decoration-shooting-detail",
+          "path": "decoration-shooting/detail",
+          "style": {
+            "navigationBarTitleText": "装修实拍详情",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "material-room-machines-list",
+          "path": "room-machines/index",
+          "style": {
+            "navigationBarTitleText": "全屋电器"
+          }
+        },
+        {
+          "name": "material-room-machines-space",
+          "path": "room-machines/space",
+          "style": {
+            "navigationBarTitleText": "空间电器"
+          }
+        },
+        {
+          "name": "material-kitchen-product-index",
+          "path": "kitchen-product/index",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "厨房空间展示"
+          }
+        },
+        {
+          "name": "material-kitchen-product-space",
+          "path": "kitchen-product/space",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "厨房空间区域"
+          }
+        },
+        {
+          "name": "material-kitchen-product-list",
+          "path": "kitchen-product/list",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "厨房空间列表",
+            "componentPlaceholder": {
+              "material-more": "view",
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "material-kitchen-product-detail",
+          "path": "kitchen-product/detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "厨房空间产品详情",
+            "componentPlaceholder": {
+              "material-more": "view"
+            }
+          }
+        },
+        {
+          "name": "material-good-things-list",
+          "path": "good-things/list",
+          "style": {
+            "navigationBarTitleText": "配套产品",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "material-more": "view",
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "material-good-things-detail",
+          "path": "good-things/detail",
+          "style": {
+            "navigationBarTitleText": "产品详情",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-footer": "view",
+              "material-more": "view",
+              "mcs-product-module": "view",
+              "mcs-common-long-image": "view",
+              "mcs-product-image-param": "view",
+              "float-icons": "view"
+            }
+          }
+        },
+        {
+          "name": "calling-card-material-choose",
+          "path": "home/calling-card-material-choose",
+          "style": {
+            "navigationBarTitleText": "选择话题"
+          }
+        },
+        {
+          "name": "wording-home",
+          "path": "wording/index",
+          "style": {
+            "navigationBarTitleText": "沟通词库",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "wording-detail",
+          "path": "wording/detail",
+          "style": {
+            "navigationBarTitleText": "词库详情",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-footer": "view"
+            }
+          }
+        },
+        {
+          "name": "wording-edit",
+          "path": "wording/edit",
+          "style": {
+            "navigationBarTitleText": "词库编辑"
+          }
+        },
+        {
+          "name": "choose-miniprogram",
+          "path": "wording/selectMiniprogram",
+          "style": {
+            "navigationBarTitleText": "选择小程序"
+          }
+        },
+        {
+          "name": "channels-live",
+          "path": "channels-live/index",
+          "style": {
+            "navigationBarTitleText": "视频号专区",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "h5": {
+              "titleNView": false
+            }
+          }
+        },
+        {
+          "name": "decoration-treasure-box",
+          "path": "decoration-treasure-box/index",
+          "style": {
+            "navigationBarTitleText": "装修百宝箱"
+          }
+        },
+        {
+          "name": "decoration-treasure-box-detail",
+          "path": "decoration-treasure-box/detail",
+          "style": {
+            "navigationBarTitleText": "详情",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-footer": "view",
+              "material-more": "view"
+            }
+          }
+        },
+        {
+          "name": "marketing-package",
+          "path": "marketing-package/index",
+          "style": {
+            "navigationBarTitleText": "营销套餐"
+          }
+        },
+        {
+          "name": "hot-package",
+          "path": "hot-package/index",
+          "style": {
+            "navigationBarTitleText": "热销套餐"
+          }
+        },
+        {
+          "name": "hot-package-list",
+          "path": "hot-package/list",
+          "style": {
+            "navigationBarTitleText": "热销套餐"
+          }
+        },
+        {
+          "name": "custom-page-inside-list",
+          "path": "custom-page-inside/list",
+          "style": {
+            "navigationBarTitleText": "自定义页面列表"
+          }
+        },
+        {
+          "name": "custom-page-inside-detail",
+          "path": "custom-page-inside/detail",
+          "style": {
+            "navigationBarTitleText": "自定义页面详情",
+            "componentPlaceholder": {
+              "findpage-render": "view"
+            }
+          }
+        },
+        {
+          "name": "new-content",
+          "path": "new-content/list",
+          "style": {
+            "navigationBarTitleText": "内容上新",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-my",
+      "pages": [
+        {
+          "name": "login",
+          "path": "login/index",
+          "style": {
+            "navigationBarTitleText": "登陆",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "h5": {
+              "titleNView": {
+                "type": "none"
+              }
+            }
+          }
+        },
+        {
+          "name": "modifyPassword",
+          "path": "login/modifyPassword",
+          "style": {
+            "navigationBarTitleText": "修改密码",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "h5": {
+              "titleNView": {
+                "type": "none"
+              }
+            }
+          }
+        },
+        {
+          "name": "my-info",
+          "path": "my-info/index",
+          "style": {
+            "navigationBarTitleText": "个人资料",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "my-info-editMobile",
+          "path": "my-info/component/editMobile",
+          "style": {
+            "navigationBarTitleText": "修改手机号"
+          }
+        },
+        {
+          "name": "my-info-accountManage",
+          "path": "my-info/accountManage",
+          "style": {
+            "navigationBarTitleText": "账号管理"
+          }
+        },
+        {
+          "name": "my-info-accountWriteOff",
+          "path": "my-info/accountWriteOff",
+          "style": {
+            "navigationBarTitleText": "账号注销",
+            "componentPlaceholder": {
+              "mcs-common-module": "view",
+              "mcs-common-long-image": "view"
+            }
+          }
+        },
+        {
+          "name": "my-info-agreement",
+          "path": "my-info/agreement",
+          "style": {
+            "navigationBarTitleText": "协议与说明"
+          }
+        },
+        {
+          "name": "my-collection",
+          "path": "my-collection/index",
+          "style": {
+            "navigationBarTitleText": "收藏列表"
+          }
+        },
+        {
+          "name": "my-collection-soldOut",
+          "path": "my-collection/soldOut",
+          "style": {
+            "navigationBarTitleText": "下架页"
+          }
+        },
+        {
+          "name": "my-account",
+          "path": "my-account/index",
+          "style": {
+            "navigationBarTitleText": "选择帐号"
+          }
+        },
+        {
+          "name": "my-account-login",
+          "path": "my-account/login",
+          "style": {
+            "navigationBarTitleText": "帐号登录",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "my-account-activation",
+          "path": "my-account/activation",
+          "style": {
+            "navigationBarTitleText": "帐号激活",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "my-account-activation-mobile",
+          "path": "my-account/activationMobile",
+          "style": {
+            "navigationBarTitleText": "手机号帐号激活"
+          }
+        },
+        {
+          "name": "my-account-apply",
+          "path": "my-account/apply",
+          "style": {
+            "navigationBarTitleText": "申请账号",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "my-account-approved",
+          "path": "my-account/approved",
+          "style": {
+            "navigationBarTitleText": "申请账号审核结果",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "feedback",
+          "path": "feedback/index",
+          "style": {
+            "navigationBarTitleText": "意见反馈"
+          }
+        },
+        {
+          "name": "marketing-declaration",
+          "path": "marketing-declaration/index",
+          "style": {
+            "navigationBarTitleText": "营销报单",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "declaration-records",
+          "path": "marketing-declaration/RecordsList",
+          "style": {
+            "navigationBarTitleText": "报单记录",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "study",
+          "path": "study/index",
+          "style": {
+            "navigationBarTitleText": "学习中心",
+            "h5": {
+              "titleNView": false
+            }
+          }
+        },
+        {
+          "name": "sf-install-tool",
+          "path": "installTool/index",
+          "style": {
+            "navigationBarTitleText": "安装工具"
+          }
+        },
+        {
+          "name": "calling-card",
+          "path": "calling-card/index",
+          "style": {
+            "navigationBarTitleText": "名片管理",
+            "componentPlaceholder": {
+              "ku-painter": "view"
+            }
+          }
+        },
+        {
+          "name": "calling-card-preview",
+          "path": "calling-card/calling-card-preview/index",
+          "style": {
+            "navigationBarTitleText": "名片预览",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "ku-painter": "view"
+            }
+          }
+        },
+        {
+          "name": "calling-card-template-list",
+          "path": "calling-card/template-list/index",
+          "style": {
+            "navigationBarTitleText": "模板切换"
+          }
+        },
+        {
+          "name": "calling-card-company",
+          "path": "calling-card/calling-card-company/index",
+          "style": {
+            "navigationBarTitleText": "公司信息"
+          }
+        },
+        {
+          "name": "order-query",
+          "path": "order-query/index",
+          "style": {
+            "navigationBarTitleText": "订单查询",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "h5": {
+              "titleNView": false
+            }
+          }
+        },
+        {
+          "name": "order-query-detail",
+          "path": "order-query/info/index",
+          "style": {
+            "navigationBarTitleText": "订单详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "study-map",
+          "path": "study-map/index",
+          "style": {
+            "navigationBarTitleText": "学习地图"
+          }
+        },
+        {
+          "name": "marketing-manual",
+          "path": "manual/marketing-manual",
+          "style": {
+            "navigationBarTitleText": "销技手册"
+          }
+        },
+        {
+          "name": "product-manual",
+          "path": "manual/product-manual",
+          "style": {
+            "navigationBarTitleText": "产品手册"
+          }
+        },
+        {
+          "name": "announcement-list",
+          "path": "notice-announcement/index",
+          "style": {
+            "navigationBarTitleText": "消息通知",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "announcement-detail",
+          "path": "notice-announcement/announcement-detail/index",
+          "style": {
+            "navigationBarTitleText": "公告详情"
+          }
+        },
+        {
+          "name": "brand-strength",
+          "path": "brand-strength/index",
+          "style": {
+            "navigationBarTitleText": "品牌实力",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "findpage-share-popup": "view",
+              "mcs-article-item": "view"
+            }
+          }
+        },
+        {
+          "name": "substitute-repair",
+          "path": "substitute-repair/index",
+          "style": {
+            "navigationBarTitleText": "代客报修"
+          }
+        },
+        {
+          "name": "substitute-repair-detail",
+          "path": "substitute-repair/detail",
+          "style": {
+            "navigationBarTitleText": "代客报修详情",
+            "componentPlaceholder": {
+              "share-footer": "view"
+            }
+          }
+        },
+        {
+          "name": "substitute-repair-select-list",
+          "path": "substitute-repair/selectList",
+          "style": {
+            "navigationBarTitleText": "选择报修标准品"
+          }
+        },
+        {
+          "name": "integral-get-use",
+          "path": "integral/getUse",
+          "style": {
+            "navigationBarTitleText": "积分获取及使用"
+          }
+        },
+        {
+          "name": "kujiale-ai",
+          "path": "kujiale-ai/index",
+          "style": {
+            "navigationBarTitleText": "AI生成"
+          }
+        },
+        {
+          "name": "open-account",
+          "path": "open-account/index",
+          "style": {
+            "navigationBarTitleText": "账号开通"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-case",
+      "pages": [
+        {
+          "name": "ai-assistant",
+          "path": "ai-assistant/index",
+          "style": {
+            "navigationBarTitleText": "AI助手小欧"
+          }
+        },
+        {
+          "name": "findCase",
+          "path": "local-case/find-case/index",
+          "style": {
+            "navigationBarTitleText": "本地案例",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "house-case",
+          "path": "house-case/index",
+          "style": {
+            "navigationBarTitleText": "找户型",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "house-case-list",
+          "path": "house-case/list",
+          "style": {
+            "navigationBarTitleText": "找户型",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "house-case-details",
+          "path": "house-case/details",
+          "style": {
+            "navigationBarTitleText": "户型详情",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-footer": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-case",
+          "path": "local-case/activity-case/index",
+          "style": {
+            "navigationBarTitleText": "全案设计与成交大赛",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-case-quanan",
+          "path": "local-case/activity-case/common",
+          "style": {
+            "navigationBarTitleText": "设计大赛",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-case-ershiyebu-v1",
+          "path": "local-case/activity-case/ershiyebu/v1",
+          "style": {
+            "navigationBarTitleText": "设计大赛",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-case-ershiyebu-v2",
+          "path": "local-case/activity-case/ershiyebu/v2",
+          "style": {
+            "navigationBarTitleText": "设计大赛",
+            "navigationStyle": "custom",
+            "navigationBarBackgroundColor": "#000",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-case-sanshiyebu-v1",
+          "path": "local-case/activity-case/sanshiyebu/v1",
+          "style": {
+            "navigationBarTitleText": "设计大赛",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-case-ershiyebu-v3",
+          "path": "local-case/activity-case/ershiyebu/v3",
+          "style": {
+            "navigationBarTitleText": "设计大赛",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-dream-home",
+          "path": "local-case/activity-case/direct-division/index",
+          "style": {
+            "navigationBarTitleText": "设计大赛",
+            "navigationBarBackgroundColor": "#050301",
+            "navigationBarTextStyle": "#FFFFFF",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "template-case",
+          "path": "template-case/index",
+          "style": {
+            "navigationBarTitleText": "总部展厅",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "choose-template-case",
+          "path": "template-case/choose-list/index",
+          "style": {
+            "navigationBarTitleText": "选择案例",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "case-info",
+          "path": "case/info/index",
+          "style": {
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-footer": "view",
+              "float-icons": "view"
+            }
+          }
+        },
+        {
+          "name": "sales-language-detail",
+          "path": "case/info/salesLanguageDetail",
+          "style": {
+            "navigationBarTitleText": "话术详情"
+          }
+        },
+        {
+          "name": "image-verbal-trick-share",
+          "path": "case/image-verbal-trick-share/index",
+          "style": {
+            "navigationBarTitleText": "图片及话术分享",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-poster": "view"
+            }
+          }
+        },
+        {
+          "name": "case-info-landscape",
+          "path": "case/info/landscape",
+          "style": {
+            "navigationStyle": "custom",
+            "pageOrientation": "landscape"
+          }
+        },
+        {
+          "name": "local-case-info",
+          "path": "local-case/info/index",
+          "style": {
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "case-h5-720",
+          "path": "case/common-page/h5-720/index",
+          "style": {
+            "navigationBarTitleText": "全景图"
+          }
+        },
+        {
+          "name": "case-h5-720-landscape",
+          "path": "case/common-page/h5-720/landscape",
+          "style": {
+            "navigationBarTitleText": "全景图",
+            "pageOrientation": "landscape"
+          }
+        },
+        {
+          "name": "case-qrcode-share",
+          "path": "case/common-page/qrcode-share/index",
+          "style": {
+            "navigationBarTitleText": "分享",
+            "componentPlaceholder": {
+              "share-poster": "view"
+            }
+          }
+        },
+        {
+          "name": "customer-favorite",
+          "path": "group-case/customer-favorite/index",
+          "style": {
+            "navigationBarTitleText": "客户喜欢",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "customer-favorite-share",
+          "path": "group-case/customer-favorite/share",
+          "style": {
+            "navigationBarTitleText": "案例分享"
+          }
+        },
+        {
+          "name": "choose-case",
+          "path": "group-case/choose-list/index",
+          "style": {
+            "navigationBarTitleText": "选择案例",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "calling-card-case-choose",
+          "path": "case/calling-card-choose-list/index",
+          "style": {
+            "navigationBarTitleText": "选择案例",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "local-case-edit",
+          "path": "local-case/edit/index",
+          "style": {
+            "navigationBarTitleText": "案例编辑",
+            "navigationStyle": "custom",
+            "backgroundColorTop": "#FFF",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "local-case-space-edit",
+          "path": "local-case/space-edit/index",
+          "style": {
+            "navigationBarTitleText": "编辑空间",
+            "backgroundColorTop": "#FFF",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "overall-search",
+          "path": "overall-case/search",
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "overall-searchResult",
+          "path": "overall-case/searchResult",
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "find-floor-case-list",
+          "path": "local-case/find-floor/list",
+          "style": {
+            "enablePullDownRefresh": true,
+            "navigationBarTitleText": "小区案例",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "find-floor",
+          "path": "local-case/find-floor/index",
+          "style": {
+            "enablePullDownRefresh": true,
+            "navigationBarTitleText": "找小区"
+          }
+        },
+        {
+          "name": "case-rank-list",
+          "path": "case/rank-list/index",
+          "style": {
+            "enablePullDownRefresh": true,
+            "navigationBarTitleText": "排行榜",
+            "navigationBarBackgroundColor": "#000",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "guileituijian-case-list",
+          "path": "guileituijian-case/list",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "定制柜类列表"
+          }
+        },
+        {
+          "name": "video-info",
+          "path": "case/videoInfo/index",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationBarTextStyle": "#fff",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "standard-process-select-case",
+          "path": "select-case/index",
+          "style": {
+            "navigationBarTitleText": "选择案例",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "explosive-case",
+          "path": "explosive-case/index",
+          "style": {
+            "navigationBarTitleText": "爆款案例",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "tuijiananli",
+          "path": "tuijiananli/index",
+          "style": {
+            "navigationBarTitleText": "推荐案例",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "quanguoanli",
+          "path": "quanguoanli/index",
+          "style": {
+            "navigationBarTitleText": "全国案例",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "national-case-search",
+          "path": "national-case/search",
+          "style": {
+            "navigationBarTitleText": "全国案例",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "lifestyle-museum",
+          "path": "lifestyle-museum/index",
+          "style": {
+            "navigationBarTitleText": "生活方式馆",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "lifestyle-list",
+          "path": "lifestyle-museum/list",
+          "style": {
+            "navigationBarTitleText": "生活方式馆列表",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-bulletin-board",
+      "pages": [
+        {
+          "name": "bulletin-board-home",
+          "path": "home/index",
+          "style": {
+            "navigationBarTitleText": "数据看板",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-todo-task",
+      "pages": [
+        {
+          "name": "todo-task-list",
+          "path": "list/index",
+          "style": {
+            "navigationBarTitleText": "待办任务",
+            "componentPlaceholder": {
+              "ku-painter": "view"
+            }
+          }
+        },
+        {
+          "name": "todo-task-contract",
+          "path": "contract/index",
+          "style": {
+            "navigationBarTitleText": "合同签订",
+            "componentPlaceholder": {
+              "ku-painter": "view",
+              "customer-confirmation-modal": "view",
+              "number-confirmation-modal": "view"
+            }
+          }
+        },
+        {
+          "name": "todo-task-measure",
+          "path": "measure/index",
+          "style": {
+            "navigationBarTitleText": "初尺"
+          }
+        },
+        {
+          "name": "todo-task-design-drawing",
+          "path": "designDrawing/index",
+          "style": {
+            "navigationBarTitleText": "出设计图"
+          }
+        },
+        {
+          "name": "todo-task-customer-invitation",
+          "path": "customerInvitation/index",
+          "style": {
+            "navigationBarTitleText": "客户邀约"
+          }
+        },
+        {
+          "name": "todo-task-scheme-confirm",
+          "path": "schemeConfirm/index",
+          "style": {
+            "navigationBarTitleText": "方案确认"
+          }
+        },
+        {
+          "name": "todo-task-audit",
+          "path": "audit/index",
+          "style": {
+            "navigationBarTitleText": "审核"
+          }
+        },
+        {
+          "name": "todo-task-assigned",
+          "path": "business-pages/assigned/index",
+          "style": {
+            "navigationBarTitleText": "指派任务"
+          }
+        },
+        {
+          "name": "todo-task-return",
+          "path": "task-return/index",
+          "style": {
+            "navigationBarTitleText": "回退任务"
+          }
+        },
+        {
+          "name": "order-standard-products",
+          "path": "business-pages/order-standard-products/index",
+          "style": {
+            "navigationBarTitleText": "编辑标准品明细"
+          }
+        },
+        {
+          "name": "order-standard-products-choose",
+          "path": "business-pages/order-standard-products/choose/index",
+          "style": {
+            "navigationBarTitleText": "选择标准品"
+          }
+        },
+        {
+          "name": "measure-location-list",
+          "path": "business-pages/measure-location/index",
+          "style": {
+            "navigationBarTitleText": "量尺打卡",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "measure-location-create",
+          "path": "business-pages/measure-location/create",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "name": "measure-location-service",
+          "path": "business-pages/measure-location/service",
+          "style": {
+            "navigationBarTitleText": "服务单列表",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "measure-location-tool",
+          "path": "business-pages/measure-location/tool",
+          "style": {
+            "navigationBarTitleText": "量尺工具",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-activity",
+      "pages": [
+        {
+          "name": "activity-list",
+          "path": "home/index",
+          "style": {
+            "navigationBarTitleText": "营销活动",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "activity-recommend-courtesy",
+          "path": "home/recommend-courtesy",
+          "style": {
+            "navigationBarTitleText": "老介新",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "create-activity",
+          "path": "home/CreateActivity",
+          "style": {
+            "navigationBarTitleText": "创建活动"
+          }
+        },
+        {
+          "name": "permission-setting",
+          "path": "home/PermissionSetting",
+          "style": {
+            "navigationBarTitleText": "参与经销商管理"
+          }
+        },
+        {
+          "name": "super-manager-list",
+          "path": "home/SuperManagerList",
+          "style": {
+            "navigationBarTitleText": "超级管理员管理"
+          }
+        },
+        {
+          "name": "staff-poster",
+          "path": "home/share/StaffSharePage",
+          "style": {
+            "navigationBarTitleText": "邀请员工注册",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "sell-card-detail",
+          "path": "home/sellCardDetail",
+          "style": {
+            "navigationBarTitleText": "售卡详情页",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-index",
+          "path": "admin/index/index",
+          "style": {
+            "navigationBarTitleText": "员工工作台",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-QrcodeSpreadPosterList",
+          "path": "admin/QrcodeSpreadPosterList/QrcodeSpreadPosterList",
+          "style": {
+            "navigationBarTitleText": "推广海报",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-kpi-index",
+          "path": "admin/kpi/KpiList/KpiList",
+          "style": {
+            "navigationBarTitleText": "KPI",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-kpi-add",
+          "path": "admin/kpi/AddKpi/AddKpi",
+          "style": {
+            "navigationBarTitleText": "新增任务目标",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-kpi-detail",
+          "path": "admin/kpi/OrgKpiProgress/OrgKpiProgress",
+          "style": {
+            "navigationBarTitleText": "商场KPI",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-product-productSetting",
+          "path": "admin/product/ProductSetting/ProductSetting",
+          "style": {
+            "navigationBarTitleText": "商品设置"
+          }
+        },
+        {
+          "name": "activity-product-CardSettingDetail",
+          "path": "admin/product/CardSettingDetail/CardSettingDetail",
+          "style": {
+            "navigationBarTitleText": "售卡商品设置"
+          }
+        },
+        {
+          "name": "activity-product-LiveSettingDetail",
+          "path": "admin/product/LiveSettingDetail/LiveSettingDetail",
+          "style": {
+            "navigationBarTitleText": "直播商品设置"
+          }
+        },
+        {
+          "name": "activity-product-HelpSeckillSettingDetail",
+          "path": "admin/product/HelpSeckillSettingDetail/HelpSeckillSettingDetail",
+          "style": {
+            "navigationBarTitleText": "助力秒杀商品设置"
+          }
+        },
+        {
+          "name": "activity-product-SeckillSettingDetail",
+          "path": "admin/product/SeckillSettingDetail/SeckillSettingDetail",
+          "style": {
+            "navigationBarTitleText": "限时抢购商品设置"
+          }
+        },
+        {
+          "name": "activity-product-GroupSettingDetail",
+          "path": "admin/product/GroupSettingDetail/GroupSettingDetail",
+          "style": {
+            "navigationBarTitleText": "拼团商品设置"
+          }
+        },
+        {
+          "name": "activity-product-CouponSettingDetail",
+          "path": "admin/product/CouponSettingDetail/CouponSettingDetail",
+          "style": {
+            "navigationBarTitleText": "优惠券设置"
+          }
+        },
+        {
+          "name": "activity-admin-ActivityRecharge",
+          "path": "admin/ActivityRecharge/ActivityRecharge",
+          "style": {
+            "navigationBarTitleText": "活动充值"
+          }
+        },
+        {
+          "name": "activity-admin-RedPacket",
+          "path": "admin/RedPacket/RedPacket",
+          "style": {
+            "navigationBarTitleText": "红包设置"
+          }
+        },
+        {
+          "name": "activity-fund-Income",
+          "path": "admin/fund/Income/Income",
+          "style": {
+            "navigationBarTitleText": "活动收入",
+            "navigationBarBackgroundColor": "#EB7637",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "activity-fund-Record",
+          "path": "admin/fund/Record/Record",
+          "style": {
+            "navigationBarTitleText": "提现记录"
+          }
+        },
+        {
+          "name": "activity-fund-Explain",
+          "path": "admin/fund/Explain/Explain",
+          "style": {
+            "navigationBarTitleText": "提现说明"
+          }
+        },
+        {
+          "name": "activity-fund-WithdrawDeposit",
+          "path": "admin/fund/WithdrawDeposit/WithdrawDeposit",
+          "style": {
+            "navigationBarTitleText": "奖励提现",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "activity-fund-Cashout",
+          "path": "admin/fund/Cashout/Cashout",
+          "style": {
+            "navigationBarTitleText": "提现"
+          }
+        },
+        {
+          "name": "activity-office-index",
+          "path": "office/index/index",
+          "style": {
+            "navigationBarTitleText": "我的公告"
+          }
+        },
+        {
+          "name": "activity-office-detail",
+          "path": "office/detail/detail",
+          "style": {
+            "navigationBarTitleText": "公告内容"
+          }
+        },
+        {
+          "name": "activity-admin-ActivityDataStatistics",
+          "path": "admin/ActivityDataStatistics/ActivityDataStatistics",
+          "style": {
+            "navigationBarTitleText": "活动数据",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-dataExport",
+          "path": "admin/DataExport/DataExport",
+          "style": {
+            "navigationBarTitleText": "数据导出",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-fakeData",
+          "path": "admin/FakeData/FakeData",
+          "style": {
+            "navigationBarTitleText": "虚拟数据",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-customerList",
+          "path": "admin/customer/CustomerList",
+          "style": {
+            "navigationBarTitleText": "客户明细",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "activity-admin-customerDetail",
+          "path": "admin/customer/CustomerDetail",
+          "style": {
+            "navigationBarTitleText": "客户订单明细",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-orderDetail",
+          "path": "admin/customer/OrderDetail",
+          "style": {
+            "navigationBarTitleText": "订单详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "activity-admin-myOrderDetail",
+          "path": "user/MyOrderDetail",
+          "style": {
+            "navigationBarTitleText": "订单详情"
+          }
+        },
+        {
+          "name": "activity-admin-addOrgManager",
+          "path": "admin/addOrgManager/index",
+          "style": {
+            "navigationBarTitleText": "添加经管"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-price-book",
+      "pages": [
+        {
+          "name": "price-book",
+          "path": "home/index",
+          "style": {
+            "navigationBarTitleText": "价格手册"
+          }
+        },
+        {
+          "name": "price-book-list",
+          "path": "home/list",
+          "style": {
+            "navigationBarTitleText": "价格手册列表"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-crm",
+      "pages": [
+        {
+          "name": "customer",
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "客户列表",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "potential-batches-delete",
+          "path": "potential-batches-delete/index",
+          "style": {
+            "navigationBarTitleText": "选择客户",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "add-customer",
+          "path": "add-customer/index",
+          "style": {
+            "navigationBarTitleText": "新增服务号"
+          }
+        },
+        {
+          "name": "assign-designer",
+          "path": "assign-designer/index",
+          "style": {
+            "navigationBarTitleText": "分配设计师"
+          }
+        },
+        {
+          "name": "install-housekeeper",
+          "path": "install-housekeeper/index",
+          "style": {
+            "navigationBarTitleText": "装管家项目"
+          }
+        },
+        {
+          "name": "market-activity",
+          "path": "market-activity/index",
+          "style": {
+            "navigationBarTitleText": "营销活动"
+          }
+        },
+        {
+          "name": "old-introduced-new",
+          "path": "old-introduced-new/index",
+          "style": {
+            "navigationBarTitleText": "老介新列表"
+          }
+        },
+        {
+          "name": "third-party-recommend",
+          "path": "third-party-recommend/index",
+          "style": {
+            "navigationBarTitleText": "第三方推荐人列表"
+          }
+        },
+        {
+          "name": "third-party-recommend-add",
+          "path": "third-party-recommend/add",
+          "style": {
+            "navigationBarTitleText": "新增第三方推荐人"
+          }
+        },
+        {
+          "name": "hand-bag",
+          "path": "hand-bag/index",
+          "style": {
+            "navigationBarTitleText": "关联拎包项目"
+          }
+        },
+        {
+          "name": "enterprise-project",
+          "path": "enterprise-project/index",
+          "style": {
+            "navigationBarTitleText": "装企项目"
+          }
+        },
+        {
+          "name": "customer-info",
+          "path": "customer-info/index",
+          "style": {
+            "navigationBarTitleText": "客户详情",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "navigationBarBackgroundColor": "#5779CC",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "customer-collection",
+          "path": "customer-info/customer-collection",
+          "style": {
+            "navigationBarTitleText": "客户收藏",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "customer-chooseCustomer",
+          "path": "customer-info/chooseCustomer",
+          "style": {
+            "navigationBarTitleText": "选择客户",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "customer-customerInherit",
+          "path": "customer-info/customerInherit",
+          "style": {
+            "navigationBarTitleText": "选择继承员工",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "customer-inheritRecord",
+          "path": "customer-info/inheritRecord",
+          "style": {
+            "navigationBarTitleText": "已继承记录",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "jsonConfigDetail",
+          "path": "customer-info/jsonConfigDetail",
+          "style": {
+            "navigationBarTitleText": "详情"
+          }
+        },
+        {
+          "name": "customerShowArticle",
+          "path": "customer-info/customerShowArticle",
+          "style": {
+            "navigationBarTitleText": "详情"
+          }
+        },
+        {
+          "name": "einvoiceInfo",
+          "path": "customer-info/einvoiceInfo",
+          "style": {
+            "navigationBarTitleText": "发票详情"
+          }
+        },
+        {
+          "name": "deliverInstallDetail",
+          "path": "customer-info/deliverInstallDetail",
+          "style": {
+            "navigationBarTitleText": "送货安装信息",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "potential-info",
+          "path": "potential-info/index",
+          "style": {
+            "navigationBarTitleText": "潜客详情",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "navigationBarBackgroundColor": "#5779CC",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "member-club",
+          "path": "potential-info/memberClubPage",
+          "style": {
+            "navigationBarTitleText": "会员俱乐部",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "member-club-rule",
+          "path": "potential-info/memberClubRulePage",
+          "style": {
+            "navigationBarTitleText": "会员等级与权益说明"
+          }
+        },
+        {
+          "name": "potential-choosePotential",
+          "path": "potential-info/choosePotential",
+          "style": {
+            "navigationBarTitleText": "要变更的潜客",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "commercial-measuring",
+          "path": "commercial-measuring/index",
+          "style": {
+            "navigationBarTitleText": "量尺锁客"
+          }
+        },
+        {
+          "name": "commercial-todo-task",
+          "path": "commercial-measuring/todoTask",
+          "style": {
+            "navigationBarTitleText": "指派任务"
+          }
+        },
+        {
+          "name": "report",
+          "path": "report/index",
+          "style": {
+            "navigationBarTitleText": "业务报备"
+          }
+        },
+        {
+          "name": "reportInfo",
+          "path": "report/reportInfo",
+          "style": {
+            "navigationBarTitleText": "报备信息"
+          }
+        },
+        {
+          "name": "saveReport",
+          "path": "report/saveReport",
+          "style": {
+            "navigationBarTitleText": "编辑报备"
+          }
+        },
+        {
+          "name": "addFollow",
+          "path": "addFollow/index",
+          "style": {
+            "navigationBarTitleText": "添加跟进"
+          }
+        },
+        {
+          "name": "customer-h5",
+          "path": "customer-h5/index",
+          "style": {
+            "navigationBarTitleText": "客户"
+          }
+        },
+        {
+          "name": "guideRegisteredMembers",
+          "path": "common/guideRegisteredMembers",
+          "style": {
+            "navigationBarTitleText": "引导会员注册"
+          }
+        },
+        {
+          "name": "grabbingOrders",
+          "path": "grabbing-orders/index",
+          "style": {
+            "navigationBarTitleText": "抢单池",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "addNationalSignApply",
+          "path": "nationalSignApply/index",
+          "style": {
+            "navigationBarTitleText": "国补标识申请"
+          }
+        },
+        {
+          "name": "historyApplyRecords",
+          "path": "nationalSignApply/historyApplyRecords",
+          "style": {
+            "navigationBarTitleText": "历史申请记录"
+          }
+        },
+        {
+          "name": "chooseNational",
+          "path": "nationalSignApply/chooseNational",
+          "style": {
+            "navigationBarTitleText": "选择国补记录"
+          }
+        },
+        {
+          "name": "report-project-list",
+          "path": "report-project/index",
+          "style": {
+            "navigationBarTitleText": "选择报备项目"
+          }
+        },
+        {
+          "name": "contract-management",
+          "path": "contract-sign/contractManagement",
+          "style": {
+            "navigationBarTitleText": "签约管理"
+          }
+        },
+        {
+          "name": "edit-contract",
+          "path": "contract-sign/detail",
+          "style": {
+            "navigationBarTitleText": "编辑电子签约"
+          }
+        },
+        {
+          "name": "mtds-contract-preview",
+          "path": "contract-sign/contractPreview",
+          "style": {
+            "navigationBarTitleText": "合同预览"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-userCenter",
+      "pages": [
+        {
+          "name": "recommend-index",
+          "path": "recommend/index",
+          "style": {
+            "navigationBarTitleText": "推荐有礼",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "recommend-list",
+          "path": "recommend/list",
+          "style": {
+            "navigationBarTitleText": "客户推荐",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "recommend-selectMember",
+          "path": "recommend/selectMember",
+          "style": {
+            "navigationBarTitleText": "选择分配人员"
+          }
+        },
+        {
+          "name": "customShow-scanCase",
+          "path": "customShow/scanCase",
+          "style": {
+            "navigationBarTitleText": "欧派定制家居案例"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-video",
+      "pages": [
+        {
+          "name": "video-list",
+          "path": "video/index",
+          "style": {
+            "navigationBarTitleText": "视频模块",
+            "navigationBarTextStyle": "#fff",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "video-hot",
+          "path": "video/hot",
+          "style": {
+            "navigationBarTitleText": "视频模块",
+            "navigationBarTextStyle": "#fff",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "video-list-landscape",
+          "path": "video/landscape",
+          "style": {
+            "navigationBarTitleText": "视频模块",
+            "navigationBarTextStyle": "#fff",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            },
+            "pageOrientation": "landscape"
+          }
+        },
+        {
+          "name": "video-subject",
+          "path": "subject/index",
+          "style": {
+            "navigationBarTitleText": "视频话题",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "#fff",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-business",
+      "pages": [
+        {
+          "name": "charging-index",
+          "path": "charging/index",
+          "style": {
+            "navigationBarTitleText": "系统升级通知"
+          }
+        },
+        {
+          "name": "charging-description",
+          "path": "charging/description",
+          "style": {
+            "navigationBarTitleText": "终端营销系统账号开通协议"
+          }
+        },
+        {
+          "name": "state-subsidy",
+          "path": "state-subsidy/index",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-activity-list",
+          "path": "state-subsidy/activity-list",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-jiadian-list",
+          "path": "state-subsidy/jiadian-list",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-share",
+          "path": "state-subsidy/share",
+          "style": {
+            "navigationBarTitleText": "登记成功"
+          }
+        },
+        {
+          "name": "gb-list",
+          "path": "state-subsidy/list",
+          "style": {
+            "navigationBarTitleText": "登记列表"
+          }
+        },
+        {
+          "name": "gb-detail",
+          "path": "state-subsidy/detail",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-delivery",
+          "path": "state-subsidy/delivery",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-delivery-image",
+          "path": "state-subsidy/delivery-image",
+          "style": {
+            "navigationBarTitleText": "上传送货图"
+          }
+        },
+        {
+          "name": "gb-delivery-image-102",
+          "path": "state-subsidy/delivery-image-102",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-installation",
+          "path": "state-subsidy/installation",
+          "style": {
+            "navigationBarTitleText": "上传安装图"
+          }
+        },
+        {
+          "name": "gb-installation-v2",
+          "path": "state-subsidy/installation-v2",
+          "style": {
+            "navigationBarTitleText": "上传安装图"
+          }
+        },
+        {
+          "name": "gb-outer-package",
+          "path": "state-subsidy/outer-package",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-quotation-list",
+          "path": "state-subsidy/quotation-list",
+          "style": {
+            "navigationBarTitleText": "报价清单"
+          }
+        },
+        {
+          "name": "gb-pos-pay",
+          "path": "state-subsidy/pos-pay",
+          "style": {
+            "navigationBarTitleText": "订单收款码",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "gb-pos-refund",
+          "path": "state-subsidy/pos-refund",
+          "style": {
+            "navigationBarTitleText": "订单退款码",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "gb-guideline-list",
+          "path": "state-subsidy/guideline-list",
+          "style": {
+            "navigationBarTitleText": "操作指引"
+          }
+        },
+        {
+          "name": "gb-guideline-detail",
+          "path": "state-subsidy/guideline-detail",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "name": "gb-ec",
+          "path": "state-subsidy/e-commerce/index",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-ec-list",
+          "path": "state-subsidy/e-commerce/list",
+          "style": {
+            "navigationBarTitleText": "登记列表"
+          }
+        },
+        {
+          "name": "gb-ec-detail",
+          "path": "state-subsidy/e-commerce/detail",
+          "style": {
+            "navigationBarTitleText": "专享补贴"
+          }
+        },
+        {
+          "name": "gb-ec-choose-customer",
+          "path": "state-subsidy/e-commerce/choose-customer",
+          "style": {
+            "navigationBarTitleText": "选择客户",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "service-no-item": "view",
+              "screen-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "gb-ec-share",
+          "path": "state-subsidy/e-commerce/share",
+          "style": {
+            "navigationBarTitleText": "登记成功"
+          }
+        },
+        {
+          "name": "bill-query",
+          "path": "bill-query/index",
+          "style": {
+            "navigationBarTitleText": "账单查询"
+          }
+        },
+        {
+          "name": "gb-withdraw",
+          "path": "bill-query/withdraw",
+          "style": {
+            "navigationBarTitleText": "提现"
+          }
+        },
+        {
+          "name": "family-reward-index",
+          "path": "family-reward/index",
+          "style": {
+            "navigationBarTitleText": "客户家访"
+          }
+        },
+        {
+          "name": "family-reward-list",
+          "path": "family-reward/list",
+          "style": {
+            "navigationBarTitleText": "我的记录"
+          }
+        },
+        {
+          "name": "family-reward-points",
+          "path": "family-reward/points",
+          "style": {
+            "navigationBarTitleText": "我的奖励"
+          }
+        },
+        {
+          "name": "family-reward-proposal",
+          "path": "family-reward/proposal",
+          "style": {
+            "navigationBarTitleText": "家访提案"
+          }
+        },
+        {
+          "name": "reward-application-index",
+          "path": "reward-application/index",
+          "style": {
+            "navigationBarTitleText": "家配套餐奖励申请"
+          }
+        },
+        {
+          "name": "reward-application-list",
+          "path": "reward-application/list",
+          "style": {
+            "navigationBarTitleText": "我的记录"
+          }
+        },
+        {
+          "name": "live-training-index",
+          "path": "live-training/index",
+          "style": {
+            "navigationBarTitleText": "培训直播",
+            "navigationBarBackgroundColor": "#0B1840",
+            "backgroundColor": "#0B1840",
+            "backgroundColorTop": "#0B1840",
+            "backgroundColorBottom": "#0B1840",
+            "navigationBarTextStyle": "white",
+            "h5": {
+              "titleNView": false
+            }
+          }
+        },
+        {
+          "name": "live-training-room",
+          "path": "live-training/room/index",
+          "style": {
+            "navigationBarTitleText": "直播间"
+          }
+        },
+        {
+          "name": "live-training-history",
+          "path": "live-training/history/index",
+          "style": {
+            "navigationBarTitleText": "超级导购学院",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "live-training-history-playback",
+          "path": "live-training/history/playback",
+          "style": {
+            "navigationBarTitleText": "直播回放",
+            "pageOrientation": "landscape"
+          }
+        },
+        {
+          "name": "group-info",
+          "path": "group-info/index",
+          "style": {
+            "navigationBarTitleText": "集团资讯",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "group-info-collection",
+          "path": "group-info/collection",
+          "style": {
+            "navigationBarTitleText": "我的收藏",
+            "enablePullDownRefresh": true,
+            "componentPlaceholder": {
+              "group-item": "view"
+            },
+            "h5": {
+              "titleNView": false
+            }
+          }
+        },
+        {
+          "name": "group-info-detail",
+          "path": "group-info/detail",
+          "style": {
+            "navigationBarTitleText": "资讯详情",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "html-json-parse": "view"
+            }
+          }
+        },
+        {
+          "name": "group-info-download",
+          "path": "group-info/download",
+          "style": {
+            "navigationBarTitleText": "附件下载"
+          }
+        },
+        {
+          "name": "group-info-webviwe",
+          "path": "group-info/webviwe",
+          "style": {
+            "navigationBarTitleText": "资讯详情"
+          }
+        },
+        {
+          "name": "scene-operation-guidance",
+          "path": "scenarioization/operationGuidance",
+          "style": {
+            "navigationBarTitleText": "操作指引"
+          }
+        },
+        {
+          "name": "scene-operation-guidance-List",
+          "path": "scenarioization/operationGuidanceList",
+          "style": {
+            "navigationBarTitleText": "操作指引"
+          }
+        },
+        {
+          "name": "scenarioization-product",
+          "path": "scenarioization/product",
+          "style": {
+            "navigationBarTitleText": "配套产品",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "follow-index",
+          "path": "follow/index",
+          "style": {
+            "navigationBarTitleText": "关注公众号",
+            "h5": {
+              "titleNView": {
+                "type": "none"
+              }
+            }
+          }
+        },
+        {
+          "name": "follow-auth",
+          "path": "follow/auth",
+          "style": {
+            "navigationBarTitleText": "关注公众号",
+            "navigationStyle": "custom",
+            "h5": {
+              "titleNView": {
+                "type": "none"
+              }
+            }
+          }
+        },
+        {
+          "name": "new-product-book",
+          "path": "new-product-book/index",
+          "style": {
+            "navigationBarTitleText": "新品画册",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "new-product-book-list",
+          "path": "new-product-book/list",
+          "style": {
+            "navigationBarTitleText": "新品画册列表",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "price-manual",
+          "path": "price-manual/index",
+          "style": {
+            "navigationBarTitleText": "价格手册",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "jiadiantaocan",
+          "path": "jiadiantaocan/index",
+          "style": {
+            "navigationBarTitleText": "家配/电器套餐",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "jiadiantaocan-list",
+          "path": "jiadiantaocan/list",
+          "style": {
+            "navigationBarTitleText": "家配/电器套餐列表",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "material-more": "view",
+              "findpage-share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "yearly-report-2024",
+          "path": "yearly-report/2024/index",
+          "style": {
+            "navigationBarTitleText": " ",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "communityManagement-list",
+          "path": "communityManagement/index",
+          "style": {
+            "navigationBarTitleText": "小区管理"
+          }
+        },
+        {
+          "name": "month-report-list",
+          "path": "month-report/list",
+          "style": {
+            "navigationBarTitleText": " ",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "month-report-detail",
+          "path": "month-report/detail",
+          "style": {
+            "navigationBarTitleText": " ",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "ku-painter": "view"
+            }
+          }
+        },
+        {
+          "name": "month-report-detail-group",
+          "path": "month-report/detail-group",
+          "style": {
+            "navigationBarTitleText": " ",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "ku-painter": "view"
+            }
+          }
+        },
+        {
+          "name": "group-product-index",
+          "path": "group-product-library/index",
+          "style": {
+            "navigationBarTitleText": "集团产品库",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "wall-fame-index",
+          "path": "wall-fame/index",
+          "style": {
+            "navigationBarTitleText": "荣誉墙"
+          }
+        },
+        {
+          "name": "wall-fame-detail",
+          "path": "wall-fame/detail",
+          "style": {
+            "navigationBarTitleText": "",
+            "componentPlaceholder": {
+              "share-footer": "view"
+            }
+          }
+        },
+        {
+          "name": "wall-fame-marketFilter",
+          "path": "wall-fame/marketFilter",
+          "style": {
+            "navigationBarTitleText": "选择商场"
+          }
+        },
+        {
+          "name": "group-product-defaultList",
+          "path": "group-product-library/defaultList",
+          "style": {
+            "navigationBarTitleText": "欧派零售-工艺篇",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "group-product-productList",
+          "path": "group-product-library/productList",
+          "style": {
+            "navigationBarTitleText": "欧派零售-产品篇",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "group-product-defaultDetails",
+          "path": "group-product-library/defaultDetails",
+          "style": {
+            "navigationBarTitleText": "欧派零售-详情",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "group-product-productDetails",
+          "path": "group-product-library/productDetails",
+          "style": {
+            "navigationBarTitleText": "欧派零售-产品篇",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "mcs-tabs": "view",
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "group-product-setDetails",
+          "path": "group-product-library/setDetails",
+          "style": {
+            "navigationBarTitleText": "欧派零售-套系篇",
+            "navigationStyle": "custom",
+            "componentPlaceholder": {
+              "mcs-tabs": "view",
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "group-product-search",
+          "path": "group-product-library/search",
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "group-product-gSearch",
+          "path": "group-product-library/gSearch",
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "withdraw-funds-bill",
+          "path": "withdraw-funds/index",
+          "style": {
+            "navigationBarTitleText": "资金提现"
+          }
+        },
+        {
+          "name": "withdraw-funds",
+          "path": "withdraw-funds/withdraw",
+          "style": {
+            "navigationBarTitleText": "提现"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-business-two",
+      "pages": [
+        {
+          "name": "floor-drawn",
+          "path": "floor-drawn/index",
+          "style": {
+            "navigationBarTitleText": "户型出图"
+          }
+        },
+        {
+          "name": "install-acceptance",
+          "path": "install-acceptance/index",
+          "style": {
+            "navigationBarTitleText": "安装验收"
+          }
+        },
+        {
+          "name": "ai-drawing",
+          "path": "ai-drawing/index",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "AI绘图",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "ai-drawing-generate",
+          "path": "ai-drawing/generate/index",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "AI绘图",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "ai-drawing-works-list",
+          "path": "ai-drawing/works/list",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "AI绘图",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "ai-drawing-works-detail",
+          "path": "ai-drawing/works/detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "我的作品",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "ai-drawing-works-beautify",
+          "path": "ai-drawing/works/ai-beautify",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "AI编辑",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "ai-drawing-works-replace",
+          "path": "ai-drawing/works/ai-replace",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "AI换搭",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "ai-drawing-works-remove",
+          "path": "ai-drawing/works/ai-remove",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "AI消除",
+            "navigationBarBackgroundColor": "#010D25",
+            "backgroundColor": "#010D25",
+            "backgroundColorTop": "#010D25",
+            "backgroundColorBottom": "#010D25",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "ai-drawing-material-group-case",
+          "path": "ai-drawing/material/group-case/index",
+          "style": {
+            "navigationBarTitleText": "素材广场"
+          }
+        },
+        {
+          "name": "ai-drawing-material-cabinet-type",
+          "path": "ai-drawing/material/cabinet-type/index",
+          "style": {
+            "navigationBarTitleText": "素材广场"
+          }
+        },
+        {
+          "name": "ai-drawing-material-case-detail",
+          "path": "ai-drawing/material/group-case/detail",
+          "style": {
+            "navigationBarTitleText": "素材广场"
+          }
+        },
+        {
+          "name": "fund-custody-index",
+          "path": "fund-custody/index",
+          "style": {
+            "navigationBarTitleText": "资管e家"
+          }
+        },
+        {
+          "name": "fund-custody-edit",
+          "path": "fund-custody/edit",
+          "style": {
+            "navigationBarTitleText": "资管e家"
+          }
+        },
+        {
+          "name": "fund-custody-detail",
+          "path": "fund-custody/detail",
+          "style": {
+            "navigationBarTitleText": "资管e家"
+          }
+        },
+        {
+          "name": "fund-custody-refund",
+          "path": "fund-custody/refund",
+          "style": {
+            "navigationBarTitleText": "退款"
+          }
+        },
+        {
+          "name": "group-product-announcement",
+          "path": "group-product-library/announcement",
+          "style": {
+            "navigationBarTitleText": "公告通知",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "group-product-announcement-history",
+          "path": "group-product-library/changeHistory",
+          "style": {
+            "navigationBarTitleText": "变更历史",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-price-package",
+      "pages": [
+        {
+          "name": "package-list",
+          "path": "list/index",
+          "style": {
+            "navigationBarTitleText": "智能套餐"
+          }
+        },
+        {
+          "name": "cupboard-package-detail",
+          "path": "cupboard/package-detail/index",
+          "style": {
+            "navigationBarTitleText": "套餐详情"
+          }
+        },
+        {
+          "name": "cupboard-shopping-cart",
+          "path": "cupboard/shopping-cart/index",
+          "style": {
+            "navigationBarTitleText": "套餐加购确定"
+          }
+        },
+        {
+          "name": "cupboard-shopping-detail",
+          "path": "cupboard/shopping-cart/detail",
+          "style": {
+            "navigationBarTitleText": "套餐加购详情",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        },
+        {
+          "name": "my-program",
+          "path": "my-program/index",
+          "style": {
+            "navigationBarTitleText": "我的套餐方案"
+          }
+        },
+        {
+          "name": "cupboard-product-list",
+          "path": "cupboard/product-list/index",
+          "style": {
+            "navigationBarTitleText": "选择国际名品",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "cupboard-package-advantage",
+          "path": "cupboard/package-advantage/index",
+          "style": {
+            "navigationBarTitleText": "套餐优势"
+          }
+        },
+        {
+          "name": "ouboli-budget-quotation",
+          "path": "ouboli/budget-quotation/index",
+          "style": {
+            "navigationBarTitleText": "全案套餐预算报价"
+          }
+        },
+        {
+          "name": "ouboli-comparison-package",
+          "path": "ouboli/comparison-package/index",
+          "style": {
+            "navigationBarTitleText": "选择比对套餐"
+          }
+        },
+        {
+          "name": "ouboli-package-detail",
+          "path": "ouboli/package-detail/index",
+          "style": {
+            "navigationBarTitleText": "套餐详情"
+          }
+        },
+        {
+          "name": "ouboli-package-comparison",
+          "path": "ouboli/package-comparison/index",
+          "style": {
+            "navigationBarTitleText": "套餐对比"
+          }
+        },
+        {
+          "name": "ouboli-parameter-comparison",
+          "path": "ouboli/parameter-comparison/index",
+          "style": {
+            "navigationBarTitleText": "参数对比"
+          }
+        },
+        {
+          "name": "ouboli-my-quotation-plan",
+          "path": "ouboli/my-quotation-plan/index",
+          "style": {
+            "navigationBarTitleText": "我的报价方案"
+          }
+        },
+        {
+          "name": "ouboni-budget-quotation",
+          "path": "ouboni/budget-quotation/index",
+          "style": {
+            "navigationBarTitleText": "全案套餐预算报价"
+          }
+        },
+        {
+          "name": "ouboni-comparison-package",
+          "path": "ouboni/comparison-package/index",
+          "style": {
+            "navigationBarTitleText": "选择比对套餐"
+          }
+        },
+        {
+          "name": "ouboni-package-detail",
+          "path": "ouboni/package-detail/index",
+          "style": {
+            "navigationBarTitleText": "套餐详情"
+          }
+        },
+        {
+          "name": "ouboni-package-comparison",
+          "path": "ouboni/package-comparison/index",
+          "style": {
+            "navigationBarTitleText": "套餐对比"
+          }
+        },
+        {
+          "name": "ouboni-parameter-comparison",
+          "path": "ouboni/parameter-comparison/index",
+          "style": {
+            "navigationBarTitleText": "参数对比"
+          }
+        },
+        {
+          "name": "ouboni-my-quotation-plan",
+          "path": "ouboni/my-quotation-plan/index",
+          "style": {
+            "navigationBarTitleText": "我的报价方案"
+          }
+        },
+        {
+          "name": "package-custom",
+          "path": "package-custom/index",
+          "style": {
+            "navigationBarTitleText": "套餐"
+          }
+        },
+        {
+          "name": "package-custom-list",
+          "path": "package-custom/list/index",
+          "style": {
+            "navigationBarTitleText": "套餐方案列表"
+          }
+        },
+        {
+          "name": "package-custom-detail",
+          "path": "package-custom/detail/index",
+          "style": {
+            "navigationBarTitleText": "套餐内容清单",
+            "componentPlaceholder": {
+              "share-popup": "view"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-measuring",
+      "pages": [
+        {
+          "name": "pages-measuring-index",
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "线上量尺本",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "pages-measuring-book",
+          "path": "book",
+          "style": {
+            "navigationBarTitleText": "线上量尺本",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "pages-measuring-simplify-book",
+          "path": "simplify-book",
+          "style": {
+            "navigationBarTitleText": "智能设计",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "pages-measuring-info",
+          "path": "info",
+          "style": {
+            "navigationBarTitleText": "量尺记录详情"
+          }
+        },
+        {
+          "name": "pages-measuring-familyInfo",
+          "path": "familyInfo",
+          "style": {
+            "navigationBarTitleText": "基础信息",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "pages-measuring-collection",
+          "path": "collection",
+          "style": {
+            "navigationBarTitleText": "资料合集"
+          }
+        },
+        {
+          "name": "pages-measuring-recommend",
+          "path": "recommend",
+          "style": {
+            "navigationBarTitleText": "柜类推荐",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "pages-measuring-takephoto",
+          "path": "takephoto",
+          "style": {
+            "navigationBarTitleText": "拍照标注",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-e-commerce",
+      "pages": [
+        {
+          "name": "pages-e-commerce-verification-list",
+          "path": "verification/list",
+          "style": {
+            "navigationBarTitleText": "电商核销"
+          }
+        },
+        {
+          "name": "pages-e-commerce-verification-detail",
+          "path": "verification/detail",
+          "style": {
+            "navigationBarTitleText": "拍付订单详情"
+          }
+        },
+        {
+          "name": "saveVerification",
+          "path": "verification/saveVerification",
+          "style": {
+            "navigationBarTitleText": "核销凭证详情"
+          }
+        },
+        {
+          "name": "chooseVerification",
+          "path": "verification/chooseVerification",
+          "style": {
+            "navigationBarTitleText": "选择拍付订单"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-standard-process",
+      "pages": [
+        {
+          "name": "customer-invite",
+          "path": "task/customerInvite/index",
+          "style": {
+            "navigationBarTitleText": "客户邀约"
+          }
+        },
+        {
+          "name": "plan-explain",
+          "path": "task/planExplain/index",
+          "style": {
+            "navigationBarTitleText": "方案讲解"
+          }
+        },
+        {
+          "name": "choose-effect-pic",
+          "path": "task/customerInvite/ChooseEffectPic",
+          "style": {
+            "navigationBarTitleText": "选择效果图"
+          }
+        },
+        {
+          "name": "standard-process-customer-list",
+          "path": "customer/index",
+          "style": {
+            "navigationBarTitleText": "设计流程管理",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "standard-process-customer-detail",
+          "path": "customer-detail/index",
+          "style": {
+            "navigationBarTitleText": "任务列表",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "standard-process-customer-baseinfo",
+          "path": "customer-detail/baseinfo-detail",
+          "style": {
+            "navigationBarTitleText": "客户详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "install-index",
+          "path": "task/install/index",
+          "style": {
+            "navigationBarTitleText": "商场安装单",
+            "navigationBarBackgroundColor": "#fd8a2c",
+            "backgroundColor": "#fd8a2c",
+            "backgroundColorTop": "#fd8a2c",
+            "backgroundColorBottom": "#fd8a2c",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "plan-taskalteration-index",
+          "path": "task/planAlteration/index",
+          "style": {
+            "navigationBarTitleText": "需求变更记录",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "plan-taskalteration-table",
+          "path": "task/planAlteration/table",
+          "style": {
+            "navigationBarTitleText": "需求变更记录"
+          }
+        },
+        {
+          "name": "plan-taskalteration-detail",
+          "path": "task/planAlteration/detail",
+          "style": {
+            "navigationBarTitleText": "需求变更记录详情"
+          }
+        },
+        {
+          "name": "plan-taskalteration-add",
+          "path": "task/planAlteration/add",
+          "style": {
+            "navigationBarTitleText": "新增变更记录",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "standard-process-measure",
+          "path": "task/measure/index",
+          "style": {
+            "navigationBarTitleText": "初尺"
+          }
+        },
+        {
+          "name": "standard-process-contract",
+          "path": "task/contract/index",
+          "style": {
+            "navigationBarTitleText": "合同签订",
+            "componentPlaceholder": {
+              "ku-painter": "view",
+              "customer-confirmation-modal": "view",
+              "number-confirmation-modal": "view"
+            }
+          }
+        },
+        {
+          "name": "task-contract-change",
+          "path": "task/contract/contractChange",
+          "style": {
+            "navigationBarTitleText": "变更合同",
+            "componentPlaceholder": {
+              "ku-painter": "view"
+            }
+          }
+        },
+        {
+          "name": "plan-first-draft",
+          "path": "task/planFirstDraft/index",
+          "style": {
+            "navigationBarTitleText": "方案初稿"
+          }
+        },
+        {
+          "name": "plan-inspect",
+          "path": "task/planInspect/index",
+          "style": {
+            "navigationBarTitleText": "方案检查"
+          }
+        },
+        {
+          "name": "plan-definitive-draft",
+          "path": "task/planDefinitiveDraft/index",
+          "style": {
+            "navigationBarTitleText": "方案确稿"
+          }
+        },
+        {
+          "name": "plan-finalization",
+          "path": "task/planFinalization/index",
+          "style": {
+            "navigationBarTitleText": "方案定稿"
+          }
+        },
+        {
+          "name": "standard-process-task-contractOrder",
+          "path": "task/contractOrder/index",
+          "style": {
+            "navigationBarTitleText": "合同下单"
+          }
+        },
+        {
+          "name": "standard-process-task-returnRecordDetails",
+          "path": "task/contractOrder/returnRecordDetails",
+          "style": {
+            "navigationBarTitleText": "审核详情"
+          }
+        },
+        {
+          "name": "standard-process-task-contractReviewDrawing",
+          "path": "task/contractReviewDrawing/index",
+          "style": {
+            "navigationBarTitleText": "防错技审"
+          }
+        },
+        {
+          "name": "standard-process-task-contractReviewPrice",
+          "path": "task/contractReviewPrice/index",
+          "style": {
+            "navigationBarTitleText": "合同审价"
+          }
+        },
+        {
+          "name": "leaflet-production",
+          "path": "task/leafletProduction/index",
+          "style": {
+            "navigationBarTitleText": "传单详情"
+          }
+        },
+        {
+          "name": "caxa-rendering",
+          "path": "task/caxaRendering/index",
+          "style": {
+            "navigationBarTitleText": "CAXA渲染图"
+          }
+        },
+        {
+          "name": "plan-rendering",
+          "path": "task/planRendering/index",
+          "style": {
+            "navigationBarTitleText": "选择效果图"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-decoration",
+      "pages": [
+        {
+          "name": "project-list",
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "装修项目",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "project-detail",
+          "path": "detail",
+          "style": {
+            "navigationBarTitleText": "装修项目",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "data-auth",
+          "path": "dataAuth",
+          "style": {
+            "navigationBarTitleText": "资料审核",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "contract-sign",
+          "path": "contractSign",
+          "style": {
+            "navigationBarTitleText": "电子签约"
+          }
+        },
+        {
+          "name": "contract-preview",
+          "path": "contractPreview",
+          "style": {
+            "navigationBarTitleText": "合同预览"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-super-broker",
+      "pages": [
+        {
+          "name": "broker-list",
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "合作列表",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "name": "choose-broker-customer",
+          "path": "chooseBrokerCustomer",
+          "style": {
+            "navigationBarTitleText": "选择客户",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "broker-detail",
+          "path": "cooperate/detail",
+          "style": {
+            "navigationBarTitleText": "查看详情",
+            "navigationStyle": "custom",
+            "navigationBarTextStyle": "white"
+          }
+        },
+        {
+          "name": "cooperate-set-commission",
+          "path": "cooperate/cooperateSetCommission",
+          "style": {
+            "navigationBarTitleText": "设置佣金",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "commission-rule-detail",
+          "path": "cooperate/commissionRuleDetail",
+          "style": {
+            "navigationBarTitleText": "佣金规则详情"
+          }
+        },
+        {
+          "name": "select-owner",
+          "path": "cooperate/selectOwner",
+          "style": {
+            "navigationBarTitleText": "选择中介"
+          }
+        },
+        {
+          "name": "broker-customer-Info",
+          "path": "bringOrder/customerInfo",
+          "style": {
+            "navigationBarTitleText": "客户详情"
+          }
+        },
+        {
+          "name": "broker-customer-report",
+          "path": "bringOrder/report",
+          "style": {
+            "navigationBarTitleText": "编辑客户"
+          }
+        },
+        {
+          "name": "broker-commission",
+          "path": "workbenches/commission",
+          "style": {
+            "navigationBarTitleText": "我的佣金"
+          }
+        },
+        {
+          "name": "broker-todoList",
+          "path": "workbenches/todoList",
+          "style": {
+            "navigationBarTitleText": "待办事项"
+          }
+        },
+        {
+          "name": "broker-business-config-list",
+          "path": "workbenches/businessConfigList",
+          "style": {
+            "navigationBarTitleText": "业务配置"
+          }
+        },
+        {
+          "name": "broker-customer-config-style",
+          "path": "workbenches/businessConfig/customerConfigStyle",
+          "style": {
+            "navigationBarTitleText": "客户确认样式配置"
+          }
+        },
+        {
+          "name": "broker-customer-config-style-form",
+          "path": "workbenches/businessConfig/customerConfigStyleForm",
+          "style": {
+            "navigationBarTitleText": "新增样式"
+          }
+        },
+        {
+          "name": "broker-rule-template",
+          "path": "workbenches/ruleTemplate",
+          "style": {
+            "navigationBarTitleText": "佣金规则模板"
+          }
+        },
+        {
+          "name": "broker-enterprises-list",
+          "path": "workbenches/enterprisesList",
+          "style": {
+            "navigationBarTitleText": "企业合作列表"
+          }
+        },
+        {
+          "name": "broker-rule-template-info",
+          "path": "workbenches/ruleTemplateInfo",
+          "style": {
+            "navigationBarTitleText": "佣金规则详情"
+          }
+        },
+        {
+          "name": "broker-enterprise-rule-template-info",
+          "path": "workbenches/enterpriseRuleTemplateInfo",
+          "style": {
+            "navigationBarTitleText": "企业佣金规则详情"
+          }
+        },
+        {
+          "name": "report-defined-config",
+          "path": "workbenches/reportDefinedConfig/index",
+          "style": {
+            "navigationBarTitleText": "客户报备信息编辑"
+          }
+        },
+        {
+          "name": "attachmentList",
+          "path": "attachmentList",
+          "style": {
+            "navigationBarTitleText": "附件导出"
+          }
+        },
+        {
+          "name": "broker-business-config-agent",
+          "path": "workbenches/brokerBusinessConfigAgent/index",
+          "style": {
+            "navigationBarTitleText": "成为合伙人"
+          }
+        },
+        {
+          "name": "broker-business-config-local-introduce",
+          "path": "workbenches/localIntroduce/index",
+          "style": {
+            "navigationBarTitleText": "本地介绍",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "broker-business-config-local-introduce-form",
+          "path": "workbenches/localIntroduce/localIntroduceForm",
+          "style": {
+            "navigationBarTitleText": "本地介绍"
+          }
+        },
+        {
+          "name": "broker-business-config-local-introduce-detail",
+          "path": "workbenches/localIntroduce/localIntroduceDetail",
+          "style": {
+            "navigationBarTitleText": "本地介绍",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "name": "stage-config",
+          "path": "workbenches/stageConfig",
+          "style": {
+            "navigationBarTitleText": "配置阶梯"
+          }
+        },
+        {
+          "name": "level-rules-config",
+          "path": "workbenches/levelRulesConfig",
+          "style": {
+            "navigationBarTitleText": "等级规则配置"
+          }
+        },
+        {
+          "name": "quick-budget-config",
+          "path": "workbenches/quickBudgetConfig",
+          "style": {
+            "navigationBarTitleText": "快速预算单价配置"
+          }
+        }
+      ]
+    },
+    {
+      "root": "root-components",
+      "pages": [
+        {
+          "name": "root-components-index",
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "分包组件"
+          }
+        },
+        {
+          "name": "common-poster",
+          "path": "common/poster",
+          "style": {
+            "navigationBarTitleText": "海报"
+          }
+        }
+      ]
+    }
+  ],
+  "preloadRule": {
+    "pages/home/index": {
+      "network": "all",
+      "packages": ["root-components/"]
+    },
+    "pages/my/index": {
+      "network": "all",
+      "packages": ["root-components/"]
+    },
+    "pages/findpage/index": {
+      "network": "all",
+      "packages": ["root-components/"]
+    }
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "欧派超级导购",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#f1f3f5",
+    "navigationStyle": "default",
+    "usingComponents": {},
+    "handleWebviewPreload": "auto"
+  },
+  "tabBar": {
+    "borderStyle": "black",
+    "backgroundColor": "#FFFFFF",
+    "color": "#8D8D8D",
+    "selectedColor": "#0F1E37",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/findpage/index",
+        "text": "发现"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "text": "工作台"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+module.exports = {
+  presets: [
+    [
+      '@vue/cli-plugin-babel/preset',
+      {
+        jsx: {
+          compositionAPI: true,
+        },
+      },
+    ],
+    '@babel/preset-env',
+  ],
+}

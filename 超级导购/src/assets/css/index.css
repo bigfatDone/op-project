@@ -1,0 +1,36 @@
+@import './iconfont.css';
+
+/* 处理image标签 mode裁剪模式之后的模糊问题 */
+image {
+	image-rendering:-moz-crisp-edges;
+	image-rendering:-o-crisp-edges;
+	image-rendering:-webkit-optimize-contrast;
+	image-rendering: crisp-edges;
+	-ms-interpolation-mode:nearest-neighbor;
+  display: flex;
+  height: 150rpx;
+  /* width: 150px; */
+  /* overflow: hidden; */
+}
+
+img {
+  display: flex;
+}
+
+.vip-tag {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.1);
+  background-image: url('https://mtdsosscdn.oppein.com/MTDS/sale-tool-frontend/images/home/icon-vip.png');
+  border-radius: 8rpx;
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: 59rpx 34rpx;
+}
+
+uni-modal{
+  z-index: 19999 !important;
+}

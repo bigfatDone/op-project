@@ -1,0 +1,120 @@
+---
+description: 
+globs: *.vue
+alwaysApply: false
+---
+# 私有组件库文档
+
+## OpTable
+
+op-table是基于element-ui的el-table的二次封装，继承el-table的所有属性，需配套op-column使用。
+
+### 基本使用
+```vue
+<template>
+  <op-table :data="tableData" :loading="loading" :maxHeight="300">
+      <op-column
+        v-for="column in tableHeader"
+        :key="column.key"
+        :type="column.type"
+        :width="column.width"
+        :label="column.name"
+        :template="column.template"
+        :prop="column.key"
+      ></op-column>
+    </op-table>
+</template>
+<script>
+export default {
+  data() {
+    return {
+      loading: false,
+      tableData: [],
+      tableHeader: [
+        {
+          name: '姓名',
+          key: 'name',
+          
+        },
+        {
+          name: '学号',
+          key: 'studentNo',
+          width: 150,
+          template: (h, props) => {
+            return 'No.' + props.row.studentNo
+          }
+        },
+        {
+          name: '入学日期',
+          key: 'studyDate',
+          width: 150,
+          type: 'date'
+        }
+      ]
+    };
+  },
+  mounted() {
+    this.tableData = [
+      {
+        name: '王xx',
+        studentNo: '12',
+        studyDate: 1043035200000,
+      },
+      {
+        name: '李xx',
+        studentNo: '122',
+        studyDate: 1043035200000,
+      },
+      {
+        name: '我xx',
+        studentNo: '1022',
+        studyDate: 1043035200000
+      }
+    ]
+  }
+};
+</script>
+```
+### Table Attribute
+
+继承所有el-table的属性和事件
+
+| 参数 | 说明 | 类型 | 可选值 | 默认值 | 版本 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| data | 表格数据 | Array | - | - | |
+| tableId | 表格id，用于自定义表头配置 | String | - | - | |
+| routeNameId | 是否自动使用routeName作为tableId前缀 | Boolean | true/false | false| |
+| loading | 表格数据请求loading | Boolean | true/false | false | |
+| bottomOffset | 表格底部与页面底部的距离 | Number | - | 60 | |
+| updateToFix | 当前table所在的界面出现dom重排后，是否重新计算高度，所传的值是异步响应时间 | Number | - | 300 | |
+| maxHeight | 表格的最大高度，优先级大于bottomOffset | Number | -| 0 | |
+
+
+### Column Attribute
+
+继承所有el-column的所有属性和事件
+
+| 参数 | 说明 | 类型 | 可选值 | 默认值 | 版本 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| template | column内容渲染函数, 必须返回vnode | Function | - | - | |
+| tooltipTemplate | toolTip自定义内容渲染函数, 必须返回vnode | Function | - | - | |
+| toolTipPlacement | toolTip位置自定义函数，值必须返回'top', 'left', 'right', 'bottom'其中一个 | Function | - | - | |
+| showTooltip | 是否强制展示tooltip | Boolean | true/false | false | |
+| edit | 字符串值的单元格是否可直接修改 | Boolean | true/false | false | |
+| type | column类型 | String | 'date','index','selection'| - | |
+| formatDate | type = date时的时间转化格式 | String | - | 'YYYY-MM-DD HH:mm:ss' | |
+| initDisplayedColumn | 当前列的表头是否展示表头配置按钮, 必须先在opTable传入tableId | Boolean | true/false | false| |
+| hidden | 当前列是否隐藏 | Boolean | true/false | false | |
+| align | 当前列的对齐方式 | String | 'center'/'left'/'right' | 'center' | |
+
+### Column Event
+
+| 事件名 | 说明 | 参数 |
+| :--- | :---: | :---: |
+| columnClick |  column点击事件, 返回scope当前单元格数据和所在列的key | {scope: Object, key: String}|
+| textChange | 字符串单元格修改回调，返回scope当前单元格数据、所在列的key和修改后的值 | {scope: Object, key: String, val: String}|
+
+
+
+
+

@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "rootDir": "src",
+    "declarationDir": "dist/types",
+    "outDir": "dist/lib",
+    "typeRoots": [
+      "node_modules/@types",
+      "../../node_modules/@types"
+    ],
+    "module": "ESNext",
+    "lib": [
+      "ESNext",
+      "dom"
+    ],
+    "pretty": true,
+    "strict": true,
+    "sourceMap": true,
+    "declaration": true,
+    "allowSyntheticDefaultImports": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "moduleResolution": "node",
+    "types": [
+      "node",
+      "miniprogram-api-typings"
+    ]
+  },
+  "include": [
+    "src",
+    "./src/**/*.ts",
+    "./types/**/*.ts",
+    "../../node_modules/.pnpm/@dcloudio+types@2.5.18/node_modules/@dcloudio/types/uni-app/uni.d.ts"
+  ]
+}

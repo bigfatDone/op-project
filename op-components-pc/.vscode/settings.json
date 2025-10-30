@@ -1,0 +1,10 @@
+{
+    "editor.tabSize": 2,
+    "files.eol": "\n",
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    },
+    // "editor.defaultFormatter": "vscode.typescript-language-features",
+    // "typescript.format.enable": true,
+    "editor.formatOnSave": true
+}

@@ -1,0 +1,12 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/webview/webview"
+    ],
+    "plugins": {
+        "assp-consumer-service": {
+            "version": "dev",
+            "provider": "wx5f094b7e59912d3e"
+        }
+    }
+}

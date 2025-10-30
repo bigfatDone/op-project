@@ -1,0 +1,24 @@
+/* 改变主题色变量 */
+$--color-primary: #f08519;
+$--color-secondary: #dfebfc;
+
+/* 左侧树宽度设置 */
+$--aside-width: 230px;
+/* 自定义主题色变量 */
+.primaryColor {
+  background-color: #f08519;
+}
+/*移动端定义下拉框最大宽度*/
+.el-select-dropdown {
+  max-width: 350px;
+}
+.el-tag--info {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+//主要的一步：
+:export {
+  aside_width: $--aside-width;
+}

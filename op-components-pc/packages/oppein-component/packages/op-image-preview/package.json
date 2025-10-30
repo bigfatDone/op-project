@@ -1,0 +1,6 @@
+{
+  "name": "op-image-preview",
+  "main": "index.js",
+  "version": "0.0.1",
+  "private": "true"
+}

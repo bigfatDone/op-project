@@ -1,0 +1,17 @@
+import { useCreateApi } from '@oppein-component-plus/hooks'
+import type { DialogResult, DialogType } from '@oppein/vue-component-plus'
+import DetailDialog from './Dialog.vue'
+
+export function useDetailDialog() {
+  const [DetailDialogFunc] = useCreateApi<DialogResult<boolean>, [DialogType, string?]>(DetailDialog)
+
+  async function openDetailDialog(type: DialogType, id?: string): Promise<DialogResult<boolean>> {
+    return await DetailDialogFunc.start(type, id)
+  }
+
+  return {
+    openDetailDialog,
+  }
+}
+
+export default DetailDialog

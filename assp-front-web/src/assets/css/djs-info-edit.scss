@@ -1,0 +1,97 @@
+.el-tag + .el-tag {
+  margin-left: 10px;
+}
+
+.button-new-tag {
+  margin-left: 10px;
+  height: 32px;
+  line-height: 30px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.input-new-tag {
+  width: 90px;
+  margin-left: 10px;
+  vertical-align: bottom;
+}
+
+.border {
+  margin: 0 auto;
+  border-width: 0px;
+  width: 90%;
+  background: inherit;
+  background-color: rgba(255, 255, 255, 1);
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(215, 215, 215, 1);
+  border-radius: 5px;
+  -moz-box-shadow: none;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+
+.block {
+  display: flex;
+}
+::v-deep {
+  .mainForm {
+    padding: 0 20px;
+  }
+  .phone {
+    margin-top: 15px;
+  }
+  .recordDialog {
+    .el-form-item__content {
+      display: inline-block;
+      width: 300px;
+    }
+    .el-form-item__label {
+      width: 80px;
+      text-align: right;
+    }
+    .el-date-editor {
+      width: 300px;
+    }
+  }
+  .op-upload {
+    margin-top: 10px;
+  }
+}
+.recordTable {
+  margin-bottom: 20px;
+}
+.uploadSection {
+  padding: 0 20px 0;
+}
+.rateSection {
+  display: inline-block;
+  position: relative;
+  bottom: 2px;
+  margin-left: 5px;
+}
+.headFont {
+  margin-right: 5px;
+}
+.evaluationType {
+  text-decoration: none;
+  color: #ff6600;
+  margin-left: 5px;
+}
+.hideUpload ::v-deep {
+  .op-upload-active {
+    display: none !important;
+  }
+  .op-wall-list-item .el-icon-delete {
+    display: none !important;
+  }
+}
+.img_bottom_btn {
+  margin-top: -10px;
+  text-align: center;
+  width: 100px;
+}
+.upload_intro {
+  font-size: 12px;
+}

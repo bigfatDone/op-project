@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "EleTemplateManageList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "EleTemplateManageDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

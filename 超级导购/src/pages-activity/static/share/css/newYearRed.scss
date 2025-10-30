@@ -1,0 +1,371 @@
+.newYearRed {
+  .activity-main {
+    background: #8c2214;
+
+    .content-box {
+      position: relative;
+      padding-top: 30rpx;
+      background-size: 100% 100%;
+      background-repeat: repeat-y;
+      .package {
+        position: absolute;
+        width: 85rpx;
+        height: 112rpx;
+      }
+      .package-1 {
+        top: 70rpx;
+        right: 0;
+      }
+      .package-2 {
+        top: 530rpx;
+        left: 0;
+      }
+      .package-3 {
+        top: 830rpx;
+        right: 0;
+      }
+      .package-4 {
+        top: 1430rpx;
+        left: 0;
+      }
+      .package-5 {
+        top: 1950rpx;
+        right: 0;
+      }
+      .package-6 {
+        top: 2430rpx;
+        left: 0;
+      }
+
+      .signup-block {
+        padding-bottom: 30rpx;
+        .sign-up-button {
+          height: 110rpx;
+        }
+      }
+
+      .guide-image {
+        position: relative;
+        left: 8rpx;
+        margin: 0 45rpx;
+        width: calc(100% - 90rpx);
+        height: 170rpx;
+        display: block;
+      }
+    }
+    .home-bg-bottom {
+      margin-top: -20rpx;
+      width: 100%;
+      display: block;
+    }
+  }
+
+  // 直播倒计时
+  /deep/.live {
+    margin-bottom: 0;
+
+    .booking {
+      padding-top: 10rpx;
+      height: 85rpx;
+      background-size: 100%;
+      background-repeat: no-repeat;
+    }
+
+    .booking-btn {
+      width: 179rpx;
+      height: 48rpx;
+      line-height: 48rpx;
+      color: #8c2214;
+      background: linear-gradient(0deg, #fff2d5, #ffcd69);
+    }
+
+    .data {
+      position: relative;
+      top: -30rpx;
+      margin: 0 14rpx -30rpx;
+      padding: 30rpx 24rpx 20rpx;
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      background-color: unset;
+
+      .data-item {
+        padding-top: 10rpx;
+        height: 100rpx;
+        border: none;
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+      }
+
+      .people-num {
+        color: #fff;
+      }
+
+      .label {
+        color: #fff;
+      }
+    }
+  }
+  /deep/.home-promise {
+    margin-left: 63rpx;
+    margin-right: 63rpx;
+    padding: 0;
+  }
+  /deep/.home-advert {
+    margin: -10rpx 0 -8rpx;
+    padding: 0;
+    background: unset;
+    .advert {
+      margin-top: 0;
+      //border-radius: 10rpx;
+    }
+  }
+  /deep/.second-kill-wrap {
+    margin-left: 58rpx;
+    margin-right: 58rpx;
+    margin-bottom: 0;
+    padding: 0;
+    background: unset;
+    .section-bg-1,
+    .section-bg-3,
+    .content-bg-1,
+    .content-bg-3 {
+      width: 100%;
+      display: block;
+    }
+    .outside-content {
+      background-size: 100% 100%;
+      background-repeat: repeat-y;
+      .header-img-box {
+        position: relative;
+        top: -30rpx;
+        margin: 0 auto -20rpx;
+        width: 322rpx;
+        height: 56rpx;
+        line-height: 56rpx;
+        text-align: center;
+        background-size: 100% 100%;
+        .title-text {
+          color: #fffbef;
+          font-weight: bold;
+          font-size: 36rpx;
+          letter-spacing: 2rpx;
+        }
+      }
+      .content {
+        margin: 0 32rpx;
+        background-size: 100% 100%;
+        background-repeat: repeat-y;
+        &:not(:last-child) {
+          margin-bottom: 20rpx;
+        }
+        .top {
+          position: relative;
+          top: 0;
+          margin-bottom: 10rpx;
+          padding: 0 16rpx;
+          .top-img {
+            width: 182rpx;
+            border-radius: 10rpx;
+          }
+          .right {
+            .name {
+              font-size: 28rpx;
+              color: #b0743d;
+            }
+            .brand {
+              font-size: 22rpx;
+              color: #b0743d;
+            }
+            .price {
+              .original-price {
+                left: 10rpx;
+                bottom: 4rpx;
+                color: #999;
+                .value {
+                  font-size: 20rpx;
+                  font-weight: normal;
+                }
+              }
+              .current-price {
+                width: 157rpx;
+                right: 0;
+                .unit {
+                  font-size: 20rpx;
+                }
+                &-number {
+                  height: 36rpx;
+                  line-height: 40rpx;
+                }
+              }
+            }
+          }
+        }
+        .bottom {
+          color: #6b1712;
+          background: unset;
+          .process {
+            border-color: #9d0000;
+            .line {
+              height: 14rpx;
+              background: linear-gradient(#f9be07, #ec7e0d, #f9be07);
+            }
+          }
+        }
+        .footer {
+          margin: 0 18rpx;
+          padding: 0 0 0 10rpx;
+          background: #fddccc;
+          border-radius: 27rpx;
+          .date {
+            padding: 2rpx 16rpx 2rpx 16rpx;
+            background: linear-gradient(15deg, #ff2f32, #ff8049);
+            border-radius: 18rpx;
+          }
+          .buy-button {
+            width: 144rpx;
+            height: 56rpx;
+            background: unset;
+          }
+        }
+      }
+    }
+    .date-theme-grey {
+      background: linear-gradient(-15deg, #b4a3a3, #c6b9b9) !important;
+    }
+
+    .style2-content {
+      .row {
+        padding: 0 15rpx;
+      }
+    }
+    .style2 {
+      margin: 0 10rpx 20rpx;
+      border-radius: 10rpx;
+      .unit {
+        font-size: 20rpx;
+      }
+      .price {
+        font-size: 36rpx;
+      }
+      .original-price {
+        padding: 0 10rpx;
+      }
+      .cover-image {
+        border-radius: 10rpx;
+      }
+      .sale {
+        padding: 0 10rpx;
+      }
+      .price-block {
+        padding: 0 10rpx;
+      }
+      .product-name {
+        padding: 10rpx;
+        color: #b0743d;
+        font-size: 26rpx;
+      }
+      .start-time {
+        margin: 20rpx 10rpx 0;
+        font-size: 22rpx;
+        background: linear-gradient(-15deg, #ff8049, #ff2f32);
+        border-radius: 16rpx;
+      }
+      .btn-block {
+        margin: 20rpx 0;
+      }
+    }
+  }
+
+  /deep/.group-purchase-wrap {
+    margin-left: 58rpx;
+    margin-right: 58rpx;
+    margin-bottom: 0;
+    padding: 0;
+    background: unset;
+    .content {
+      padding: 0 10rpx;
+      background: unset;
+      .mission {
+        padding: 12rpx 20rpx 12rpx 28rpx;
+        width: auto;
+        background: #e4251e;
+        box-shadow: 0px 10px 13px 0px rgba(255, 174, 157, 0.43);
+        border-top-left-radius: 24rpx;
+        border-bottom-left-radius: 24rpx;
+      }
+      .title-box {
+        padding: 0 26rpx 0 30rpx;
+        align-items: center;
+      }
+      .title {
+        margin: 26rpx 0;
+        padding: 0;
+      }
+      .join-button {
+        margin-bottom: 35rpx;
+        color: #eb3e34;
+        background: linear-gradient(180deg, #ffedc6, #e7a966);
+        box-shadow: 0px 3px 6px 0px #d03423;
+      }
+      .buy-num {
+        font-size: 22rpx;
+        color: #ffffff;
+        text-align: center;
+      }
+      .yellow-text {
+        padding: 0 6rpx;
+        color: #ffec47;
+      }
+    }
+    .content2 {
+      .footer {
+        padding: 14rpx 21rpx 13rpx 21rpx;
+      }
+      .product-info {
+        margin-bottom: 0rpx;
+      }
+    }
+    .footer {
+      margin: 0 24rpx;
+      .count {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #282828;
+        .clock {
+          width: 28rpx;
+          height: 28rpx;
+        }
+        .count-text {
+          margin-left: 10rpx;
+          padding-right: 20rpx;
+        }
+      }
+      .head-image-list {
+        .head-image {
+          margin-right: 14rpx;
+        }
+        .circle {
+          margin-left: 0;
+        }
+      }
+      .swiper-tips {
+        background: unset;
+        .head-image {
+          margin-right: 10rpx;
+        }
+      }
+    }
+    .content2 {
+      background-color: unset;
+      .product-info {
+        .name {
+          color: #b0743d;
+        }
+        .head-btn {
+          background: #fddccc;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,432 @@
+$secondary_color: #ededed; // 次要颜色
+$mobile_color: #4a90e2; // 手机号颜色
+$wechat_color: #07c160; // 微信颜色
+$wxwork_color: #4477bc; // 企微颜色
+
+@for $num from 0 through 5 {
+  // 主要(默认)
+  .op_border#{$num} {
+    border: unquote($num + 'px solid' + $u-primary + '!important');
+  }
+  .op_border_top#{$num} {
+    border-top: unquote($num + 'px solid' + $u-primary);
+  }
+  .op_border_right#{$num} {
+    border-right: unquote($num + 'px solid' + $u-primary);
+  }
+  .op_border_bottom#{$num} {
+    border-bottom: unquote($num + 'px solid' + $u-primary);
+  }
+  .op_border_left#{$num} {
+    border-left: unquote($num + 'px solid' + $u-primary);
+  }
+}
+.op_border1_eee {
+  border: 1px solid #eeeeee;
+}
+.op_border1_fff {
+  border: 1px solid #ffffff;
+}
+.op_border_top1_eee {
+  border-top: 1px solid #eee;
+}
+.op_border_right1_eee {
+  border-right: 1px solid #eee;
+}
+.op_border_bottom1_eee {
+  border-bottom: 1px solid #eee;
+}
+.op_border_left1_eee {
+  border-left: 1px solid #eee;
+}
+.op_border_top1_fff {
+  border-top: 1px solid #fff;
+}
+.op_border_right1_fff {
+  border-right: 1px solid #fff;
+}
+.op_border_bottom1_fff {
+  border-bottom: 1px solid #fff;
+}
+.op_border_left1_fff {
+  border-left: 1px solid #fff;
+}
+@for $num from 1 through 9 {
+  $size: $num * 111111;
+  .op_border1_#{$num}#{$num}#{$num} {
+    border: 1px solid unquote('#' + $size);
+  }
+  .op_border2_#{$num}#{$num}#{$num} {
+    border: 2px solid unquote('#' + $size);
+  }
+  .op_border3_#{$num}#{$num}#{$num} {
+    border: 3px solid unquote('#' + $size);
+  }
+  .op_border_top#{$num}_#{$num}#{$num}#{$num} {
+    border-top: unquote($num + 'px solid' + $size);
+  }
+  .op_border_right#{$num}_#{$num}#{$num}#{$num} {
+    border-right: unquote($num + 'px solid' + $size);
+  }
+  .op_border_bottom#{$num}_#{$num}#{$num}#{$num} {
+    border-bottom: unquote($num + 'px solid' + $size);
+  }
+  .op_border_left#{$num}_#{$num}#{$num}#{$num} {
+    border-left: unquote($num + 'px solid' + $size);
+  }
+  .op_border_radius0#{$num} {
+    -webkit-border-radius: unquote($num / 10 + 'em');
+    border-radius: unquote($num / 10 + 'em');
+  }
+  .op_border_radius#{$num} {
+    -webkit-border-radius: unquote($num + 'em') !important;
+    border-radius: unquote($num + 'em') !important;
+  }
+  .op_border_top_left_radius0#{$num} {
+    -webkit-border-top-left-radius: unquote($num / 10 + 'em');
+    border-top-left-radius: unquote($num / 10 + 'em');
+  }
+  .op_border_top_right_radius0#{$num} {
+    -webkit-border-top-right-radius: unquote($num / 10 + 'em');
+    border-top-right-radius: unquote($num / 10 + 'em');
+  }
+  .op_border_bottom_left_radius0#{$num} {
+    -webkit-border-bottom-left-radius: unquote($num / 10 + 'em');
+    border-bottom-left-radius: unquote($num / 10 + 'em');
+  }
+  .op_border_bottom_right_radius0#{$num} {
+    -webkit-border-bottom-right-radius: unquote($num / 10 + 'em');
+    border-bottom-right-radius: unquote($num / 10 + 'em');
+  }
+  .op_border_top_left_radius#{$num} {
+    -webkit-border-top-left-radius: unquote($num + 'em');
+    border-top-left-radius: unquote($num + 'em');
+  }
+  .op_border_top_right_radius#{$num} {
+    -webkit-border-top-right-radius: unquote($num + 'em');
+    border-top-right-radius: unquote($num + 'em');
+  }
+  .op_border_bottom_left_radius#{$num} {
+    -webkit-border-bottom-left-radius: unquote($num + 'em');
+    border-bottom-left-radius: unquote($num + 'em');
+  }
+  .op_border_bottom_right_radius#{$num} {
+    -webkit-border-bottom-right-radius: unquote($num + 'em');
+    border-bottom-right-radius: unquote($num + 'em');
+  }
+  $size2: $num + 0.5;
+  .op_border_top_left_radius#{$num}05 {
+    -webkit-border-top-left-radius: unquote($size2 + 'em');
+    border-top-left-radius: unquote($size2 + 'em');
+  }
+  .op_border_top_right_radius#{$num}05 {
+    -webkit-border-top-right-radius: unquote($size2 + 'em');
+    border-top-right-radius: unquote($size2 + 'em');
+  }
+  .op_border_bottom_left_radius#{$num}05 {
+    -webkit-border-bottom-left-radius: unquote($size2 + 'em');
+    border-bottom-left-radius: unquote($size2 + 'em');
+  }
+  .op_border_bottom_right_radius#{$num}05 {
+    -webkit-border-bottom-right-radius: unquote($size2 + 'em');
+    border-bottom-right-radius: unquote($size2 + 'em');
+  }
+}
+// -----------------分隔线border、border-radius-----------------
+
+// -----------------按下的颜色-----------------
+// 按下的主要字体颜色
+.op_opacity_color {
+  opacity: 0.8;
+  color: $u-primary;
+}
+// 按下的主要背景颜色
+.op_opacity_background {
+  opacity: 0.8;
+  background: $u-primary;
+}
+// 按下的透明度 opacity
+@for $num from 1 through 9 {
+  $size: $num * 0.1;
+  .op_opacity0#{$num} {
+    opacity: $size;
+  }
+}
+
+@for $i from 0 through 12 {
+  .op_margin_right#{$i} {
+    margin-right: unquote($i + 'em') !important;
+  }
+  .op_margin_bottom#{$i} {
+    margin-bottom: unquote($i + 'em') !important;
+  }
+  .op_margin_left#{$i} {
+    margin-left: unquote($i + 'em') !important;
+  }
+  .op_margin#{$i} {
+    margin: unquote($i + 'em') !important;
+  }
+
+  // padding
+  .op_padding_top#{$i} {
+    padding-top: unquote($i + 'em') !important;
+  }
+  .op_padding_right#{$i} {
+    padding-right: unquote($i + 'em') !important;
+  }
+  .op_padding_bottom#{$i} {
+    padding-bottom: unquote($i + 'em') !important;
+  }
+  .op_padding#{$i} {
+    padding: unquote($i + 'em') !important;
+  }
+  .op_padding_tb#{$i} {
+    padding-top: unquote($i + 'em') !important;
+    padding-bottom: unquote($i + 'em') !important;
+  }
+  .op_padding_rl#{$i} {
+    padding-left: unquote($i + 'em') !important;
+    padding-right: unquote($i + 'em') !important;
+  }
+
+  // top、right、bottom、left
+  .op_top#{$i} {
+    top: unquote($i + 'em') !important;
+  }
+  .op_right#{$i} {
+    right: unquote($i + 'em') !important;
+  }
+  .op_bottom#{$i} {
+    bottom: unquote($i + 'em') !important;
+  }
+  .op_left#{$i} {
+    left: unquote($i + 'em') !important;
+  }
+}
+
+@for $size from 1 through 9 {
+  .op_margin_right0#{$size} {
+    margin-right: unquote($size / 10 + 'em') !important;
+  }
+  .op_margin_left0#{$size} {
+    margin-left: unquote($size / 10 + 'em') !important;
+  }
+
+  .op_padding_top0#{$size} {
+    padding-top: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding0#{$size} {
+    padding: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding_tb0#{$size} {
+    padding-top: unquote($size / 10 + 'em') !important;
+    padding-bottom: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding_rl0#{$size} {
+    padding-left: unquote($size / 10 + 'em') !important;
+    padding-right: unquote($size / 10 + 'em') !important;
+  }
+
+  .op_right0#{$size} {
+    right: unquote($size / 10 + 'em') !important;
+  }
+  .op_left0#{$size} {
+    left: unquote($size / 10 + 'em') !important;
+  }
+}
+
+@for $i from 1 through 9 {
+  $size: ($i * 2 + 1) * 5;
+  .op_margin_right#{$size} {
+    margin-right: unquote($size / 10 + 'em') !important;
+  }
+  .op_margin_bottom#{$size} {
+    margin-bottom: unquote($size / 10 + 'em') !important;
+  }
+  .op_margin_left#{$size} {
+    margin-left: unquote($size / 10 + 'em') !important;
+  }
+  .op_margin#{$size} {
+    margin: unquote($size / 10 + 'em') !important;
+  }
+
+  .op_padding_top#{$size} {
+    padding-top: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding_right#{$size} {
+    padding-right: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding_bottom#{$size} {
+    padding-bottom: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding#{$size} {
+    padding: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding_tb#{$size} {
+    padding-top: unquote($size / 10 + 'em') !important;
+    padding-bottom: unquote($size / 10 + 'em') !important;
+  }
+  .op_padding_rl#{$size} {
+    padding-left: unquote($size / 10 + 'em') !important;
+    padding-right: unquote($size / 10 + 'em') !important;
+  }
+
+  // top、right、bottom、left
+  .op_top#{$size} {
+    top: unquote($size / 10 + 'em') !important;
+  }
+  .op_right#{$size} {
+    right: unquote($size / 10 + 'em') !important;
+  }
+  .op_bottom#{$size} {
+    bottom: unquote($size / 10 + 'em') !important;
+  }
+  .op_left#{$size} {
+    left: unquote($size / 10 + 'em') !important;
+  }
+}
+
+.op_top_left0 {
+  top: 0;
+  left: 0;
+}
+.op_top_right0 {
+  top: 0;
+  right: 0;
+}
+.op_bottom_left0 {
+  bottom: 0;
+  left: 0;
+}
+
+// width、height、line-height、min-width、max-width、min-height、max-height
+@for $i from 0 through 10 {
+  // width、height、line-height
+  // 值范围：0~20
+  // 单位em
+  .op_width#{$i} {
+    width: unquote($i + 'em') !important;
+  }
+  .op_height#{$i} {
+    height: unquote($i + 'em') !important;
+  }
+  .op_height_line#{$i} {
+    height: unquote($i + 'em') !important;
+    line-height: unquote($i + 'em') !important;
+  }
+  $half: $i + 0.5;
+  .op_width#{$i}05 {
+    width: unquote($half + 'em') !important;
+  }
+  .op_height#{$i}05 {
+    height: unquote($half + 'em') !important;
+  }
+  .op_height_line#{$i}05 {
+    height: unquote($half + 'em') !important;
+    line-height: unquote($half + 'em') !important;
+  }
+  .op_min_height#{$i} {
+    min-height: unquote($i + 'em');
+    height: auto !important;
+    height: unquote($i + 'em');
+  }
+}
+
+// width、height
+// 值范围：10~100
+// 单位%
+@for $i from 1 through 10 {
+  $size: $i * 10;
+  .op_width_#{$size} {
+    width: unquote($size + '%') !important;
+  }
+  .op_height_#{$size} {
+    height: unquote($size + '%') !important;
+  }
+}
+// z-index 99~999999
+.op_zindex99 {
+  z-index: 99;
+}
+.op_zindex999 {
+  z-index: 999;
+}
+.op_zindex9999 {
+  z-index: 9999;
+}
+.op_zindex99999 {
+  z-index: 99999;
+}
+
+.op_rotate90 {
+  -webkit-transform: rotate(90deg);
+  transform: rotate(90deg);
+  -webkit-transition: -webkit-transform 0.3s;
+  transition: transform 0.3s;
+}
+
+.op_overflow_yscroll {
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch !important;
+}
+// -----------------以下为flex-----------------
+// display
+.op_flex {
+  display: flex !important;
+}
+.op_inline {
+  display: inline;
+}
+.op_inline_block {
+  display: inline-block;
+}
+.op_position_absolute {
+  position: absolute !important;
+}
+.op_position_fixed {
+  position: fixed !important;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  overflow: hidden;
+}
+.op_position_relative {
+  position: relative !important;
+}
+.op_text_center {
+  text-align: center !important;
+}
+// op_flex1~12
+@for $num from 1 through 12 {
+  .op_flex#{$num} {
+    -webkit-flex: $num !important;
+    flex: $num !important;
+  }
+}
+// op-col-**(1~12) 与u-col类似
+@for $i from 1 through 12 {
+  $size: 100 / 12 * $i;
+  .op_col_#{$i} {
+    @extend .op_position_relative;
+    @extend .op_inline_block;
+    width: unquote($size + '%') !important;
+  }
+}
+.op_flex_center {
+  -webkit-display: flex !important;
+  display: flex !important;
+  -webkit-align-items: center !important;
+  align-items: center !important;
+  -webkit-justify-content: center !important;
+  justify-content: center !important;
+}
+.flex_center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.op_justify_start {
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+// -----------------以上为MTDS移动端设计规范-----------------
+@import 'op_base.scss';

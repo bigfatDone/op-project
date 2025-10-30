@@ -1,0 +1,22 @@
+{
+  "extends": "../../config/tsconfig.vue.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "~pkg/*": ["./packages/*"]
+    },
+  },
+  "vueCompilerOptions": {
+    "target": 2
+  },
+  "include": [
+    "src/**/*",
+    "packages/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "lib",
+    "dist"
+  ],
+}

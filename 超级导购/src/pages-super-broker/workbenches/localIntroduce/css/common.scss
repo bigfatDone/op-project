@@ -1,0 +1,41 @@
+:root {
+  --color-primary: #4378ff;
+  --color-membership-primary: #ff853f;
+  --color-danger-primary: #e62424;
+}
+.footer-button {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 160rpx;
+  background-color: #ffffff;
+  padding-left: 24rpx;
+  padding-right: 24rpx;
+  padding-top: 24rpx;
+  box-sizing: border-box;
+  justify-content: space-between;
+  z-index: 99;
+  .button-item {
+    height: 88rpx;
+    width: 100%;
+    line-height: 88rpx;
+    text-align: center;
+    border: 1px solid #979797;
+    border-radius: 44rpx;
+    box-sizing: border-box;
+    font-weight: 600;
+    font-size: 32rpx;
+    color: #333333;
+  }
+  .primary-btn {
+    background: var(--color-primary);
+    color: #fff;
+    border: solid 1rpx var(--color-primary);
+  }
+}
+.safe-container-bottom {
+  padding-bottom: calc(constant(safe-area-inset-bottom) + 120rpx);
+  padding-bottom: calc(env(safe-area-inset-bottom) + 120rpx);
+}

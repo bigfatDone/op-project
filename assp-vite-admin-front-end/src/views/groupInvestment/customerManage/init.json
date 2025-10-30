@@ -1,0 +1,148 @@
+{
+  "name": "customerManage",
+  "pages": {
+    "list": true,
+    "detail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "read": "",
+    "records": "/investment/dealer/pageFindByCriteria",
+    "delete": "",
+    "export": "/investment/dealer/export",
+    "import": ""
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "招商渠道",
+      "property": "channel",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "所属省份",
+      "property": "provinceCode",
+      "type": "region",
+      "level": 1
+    },
+    {
+      "label": "所属地级市",
+      "property": "cityCode",
+      "type": "region",
+      "level": 2
+    },
+    {
+      "label": "所属县级",
+      "property": "countyCode",
+      "type": "region",
+      "level": 3
+    },
+    {
+      "label": "加盟时间",
+      "property": "time",
+      "type": "date"
+    },
+    {
+      "label": "客户编码",
+      "property": "id",
+      "type": "input"
+    },
+    {
+      "label": "品牌-品类",
+      "property": "brandCategoryName",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "type": "index",
+      "label": "序号",
+      "fixed": "left",
+      "width": 80
+    },
+    {
+      "prop": "customerName",
+      "label": "客户姓名",
+      "fixed": "left",
+      "width": 150
+    },
+    {
+      "prop": "customerMobile",
+      "label": "客户手机号码",
+      "fixed": "left",
+      "width": 150
+    },
+    {
+      "prop": "belongMarketClassifyName",
+      "label": "所属事业部",
+      "width": 150
+    },
+    {
+      "prop": "name",
+      "label": "招商区域名称",
+      "width": 220
+    },
+    {
+      "prop": "channel",
+      "label": "招商渠道",
+      "width": 150
+    },
+    {
+      "prop": "brandCategoryName",
+      "label": "品牌-品类",
+      "width": 150
+    },
+    {
+      "prop": "province",
+      "label": "所属省级",
+      "width": 150
+    },
+    {
+      "prop": "city",
+      "label": "所属地级市",
+      "width": 150
+    },
+    {
+      "prop": "county",
+      "label": "所属县级",
+      "width": 150
+    },
+    {
+      "prop": "belongLineName",
+      "label": "所属线别",
+      "width": 150
+    },
+    {
+      "prop": "marketLevelName",
+      "label": "市场级别",
+      "width": 150
+    },
+    {
+      "prop": "franchiseType",
+      "label": "加盟类型",
+      "width": 150
+    },
+    {
+      "prop": "createStatus",
+      "label": "商场创建状态",
+      "width": 150
+    },
+    {
+      "prop": "joinDateTime",
+      "label": "加盟时间",
+      "width": 180
+    },
+    {
+      "prop": "id",
+      "label": "客户编码",
+      "width": 150
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "electronicBookManage",
+  "api": {
+    "c": "/apply/ebook/create",
+    "u": "/apply/ebook/update",
+    "r": "/apply/ebook/page",
+    "d": "/apply/ebook/delete"
+  },
+  "formConfig": [
+    {
+      "label": "状态",
+      "property": "status",
+      "type": "select",
+      "options": [
+        {
+          "label": "草稿",
+          "value": 0
+        },
+        {
+          "label": "下线",
+          "value": 1
+        },
+        {
+          "label": "上线",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "label": "电子书名称",
+      "property": "name",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "type": "selection",
+      "width": 50
+    },
+    {
+      "prop": "name",
+      "label": "电子书籍名称",
+      "width": 280
+    },
+    {
+      "prop": "categoryName",
+      "label": "分类",
+      "width": 120
+    },
+    {
+      "prop": "startDt",
+      "label": "有效时间",
+      "width": 280
+    },
+    {
+      "prop": "status",
+      "label": "状态",
+      "width": 120
+    },
+    {
+      "prop": "downloadTimes",
+      "label": "下载次数",
+      "width": 80
+    },
+    {
+      "prop": "onlineDt",
+      "label": "上线时间",
+      "type": "date",
+      "width": 150
+    },
+    {
+      "prop": "lastUpdator",
+      "label": "更新人",
+      "width": 160
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "更新时间",
+      "type": "date",
+      "width": 150
+    },
+    {
+      "prop": "creator",
+      "label": "创建人",
+      "width": 120
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "type": "date",
+      "width": 180
+    }
+  ]
+}

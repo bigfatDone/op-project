@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "MsgcenterSmsNoticeList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "MsgcenterSmsNoticeDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

@@ -1,0 +1,57 @@
+.op-tree{
+  min-width:150px;
+}
+.custom-node{
+   position: relative;
+   .label-text{
+    display: inline-block;
+    font-size:12px;
+    &.translate-y{
+      transform: translateY(-6px);
+    }
+    &.light-text{
+      color:red;
+    }
+   }
+   &.mg-l{
+      margin-left:16px;
+   }
+  .icon-area{
+   display: inline-block;
+   color:var(--primary-color);
+   width:24px;
+   height:24px;
+   line-height: 24px;
+   font-size:18px;
+   background-position:center center;
+   background-repeat:no-repeat;
+   background-size:85%;
+    &.checked-color{
+      color:#409EFF;
+    }
+  }
+  .has-checkbox{
+     margin-left:18px;
+  }
+  .replace-ico-expand-click{
+   position: absolute;
+   display: inline-block;
+   width: 24px;
+   height: 26px;
+   box-sizing:border-box;
+   top:50%;
+   transform:translateY(-50%) ;
+   left:-24px;
+   background-position:7px -80px;
+   background-image:url('../../../../assets/img/ucenter/z-tree.png');
+   background-repeat: no-repeat;
+   .has-sibling-is-expand{
+     position:absolute;
+     width: 0;
+     top:26px;
+     left:11px;
+     border-left:1px dashed #ddd;
+     transition: height 0.2s ease-in-out;
+   }
+ }
+}

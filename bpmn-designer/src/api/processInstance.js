@@ -1,0 +1,15 @@
+export default {
+  pageFindActiveByCriteria: '/workflow/processInstance/pageFindActiveByCriteria',
+  delete: '/workflow/processInstance/delete/{processInstanceId}',
+  suspend: '/workflow/processInstance/suspend/{processInstanceId}',
+  activate: '/workflow/processInstance/activate/{processInstanceId}',
+  stop: '/workflow/processInstance/stop/{processInstanceId}',
+  trace: '/workflow/processInstance/trace/{processInstanceId}',
+  pageFindManagementInstanceByCriteria: '/workflow/processInstance/pageFindManagementInstanceByCriteria',
+  processInstanceDetail: '/workflow/processInstance/detail',
+  processInstanceFormDataUpdate: '/workflow/form/formInstance/formData/{processInstanceId}',
+  getProcessDraftDetail: '/workflow/process/getProcessDraftDetail',
+  processDraftPageFindByCriteria: '/workflow/process/processDraft/pageFindByCriteria',
+  deleteProcessDraft: '/workflow/process/deleteProcessDraft/{id}',
+  startProcessByDefinition: '/workflow/process/definition/start',
+};

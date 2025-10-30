@@ -1,0 +1,60 @@
+import Vue from "vue";
+import {
+  Notify,
+  Grid,
+  GridItem,
+  Icon,
+  Row,
+  Col,
+  DropdownMenu,
+  DropdownItem,
+  Dialog,
+  Image,
+  ImagePreview,
+  Tag,
+  NavBar,
+  ActionSheet,
+  Lazyload,
+  Picker,
+  Tab,
+  Tabs,
+  Search,
+  PullRefresh,
+  List,
+  Popup,
+  Button,
+  Toast,
+  Field,
+  Empty,
+  Cascader,
+  Calendar
+} from "vant";
+
+Vue.use(ActionSheet);
+Vue.use(Dialog);
+Vue.use(Tag);
+Vue.use(Field);
+Vue.use(DropdownMenu);
+Vue.use(DropdownItem);
+Vue.use(Icon);
+Vue.use(Row);
+Vue.use(Col);
+Vue.use(Image);
+Vue.use(ImagePreview);
+Vue.use(NavBar);
+Vue.use(Grid);
+Vue.use(GridItem);
+Vue.use(Notify);
+Vue.use(Lazyload);
+Vue.use(Button);
+Vue.use(Picker);
+Vue.use(Toast);
+Vue.use(Tab);
+Vue.use(Tabs);
+Vue.use(Search);
+Vue.use(PullRefresh);
+Vue.use(List);
+Vue.use(Popup);
+Vue.use(Empty);
+Vue.use(Cascader);
+Vue.use(Calendar);

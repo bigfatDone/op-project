@@ -1,0 +1,171 @@
+/* 自定义品牌品类 start*/
+.op-brand {
+  width: 36rpx;
+  font-size: 24rpx;
+  font-weight: 400;
+  color: #666666;
+  line-height: 33rpx;
+}
+
+.op-brand.op-brand_oppein:before {
+  content: 'OP';
+}
+
+.op-brand.op-brand_oboli:before {
+  content: 'OB';
+}
+
+.op-brand.op-brand_oboni:before {
+  content: 'ON';
+}
+
+.op-brand.op-brand_baunis:before {
+  content: 'BN';
+}
+
+.op-brand.op-brand_starhomes:before {
+  content: 'SH';
+}
+
+.op-brand.op-brand_fitzcarl:before {
+  content: 'FL';
+}
+
+.op-brand.op-brand_oboladi:before {
+  content: 'OL';
+}
+
+.op-brand.op-brand_outu:before {
+  content: 'OT';
+}
+
+.op-brand.op-brand_owell:before {
+  content: 'OW';
+}
+
+.op-brand.op-brand_miform:before {
+  content: 'MF';
+}
+
+.op-brand.op-brand_baunis_starhomes:before {
+  content: 'Bs';
+}
+
+.op-category {
+  // width: 60rpx;
+  height: 33rpx;
+  line-height: 33rpx;
+  border-radius: 4rpx;
+  color: #fff;
+  font-weight: 500;
+  font-size: 22rpx;
+  margin: 4rpx 8rpx;
+  text-align: center;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    line-height: 100%;
+    padding: 4rpx 8rpx;
+    border-radius: 4rpx;
+  }
+}
+
+.op-category_chugui:before {
+  content: '橱柜';
+  background-color: #f36c60;
+}
+
+.op-category_yigui:before {
+  content: '衣柜';
+  background-color: #BDD259;
+}
+
+.op-category_mumen:before {
+  content: '木门';
+  background-color: #5991f7;
+}
+
+.op-category_weiyu:before {
+  content: '卫浴';
+  background-color: #FFC000;
+}
+
+.op-category_qiangshi:before {
+  content: '软装';
+  background-color: #9d87fc;
+}
+
+.op-category_ruanzhuang:before {
+  content: '软装';
+  background-color: #f2af4a;
+}
+
+.op-category_jinshumenchuang:before {
+  content: '金属';
+  background-color: #c8b49c;
+}
+
+.op-category_zhuangjiamen:before {
+  content: '装甲';
+  background-color: #a4afc6;
+}
+
+.op-category_zhuangxiu:before {
+  content: '装修';
+  background-color: #a4afc6;
+}
+
+.op-category_youcai:before {
+  content: '优材';
+  background-color: #a4afc6;
+}
+
+.op-category_zhinengjiaju:before {
+  content: '智能家居';
+  background-color: #a4afc6;
+}
+
+.op_repair {
+  display: inline-block;
+  vertical-align: middle;
+  z-index: 1;
+  text-align: center;
+  font-size: 24rpx;
+  line-height: 1em;
+  position: relative;
+  text-align: center;
+}
+
+.op_repair:after {
+  display: inline-block;
+  vertical-align: middle;
+  content: '';
+  width: 24rpx;
+  height: 24rpx;
+  line-height: 24rpx;
+  padding: 5rpx;
+  border-radius: 5rpx;
+  z-index: -1;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: #ffd9de;
+}
+
+.op_repair:before {
+  display: inline-block;
+  width: 24rpx;
+  height: 24rpx;
+  line-height: 24rpx;
+  padding: 5rpx;
+  content: '补';
+  color: #d0021b;
+}
+
+.op-brand-category-desc {
+  font-size: 24rpx;
+  font-weight: 400;
+  color: #999;
+  line-height: 32rpx;
+}

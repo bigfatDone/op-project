@@ -1,0 +1,2 @@
+<!--pages/webview/webview.wxml-->
+<web-view src="http://localhost:5173/#/pages/feedbackForm/form"></web-view>

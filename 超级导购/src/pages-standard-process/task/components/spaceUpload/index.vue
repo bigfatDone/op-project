@@ -1,0 +1,569 @@
+<template>
+  <view>
+    <Upload
+      :customUploadBtn="customUploadBtn"
+      :showCameraBtn="showCameraBtn"
+      :hasCaxa="hasCaxa"
+      :fileList="fileShowList"
+      :maxCount="maxCount"
+      :disabled="disabled"
+      :deletable="deletable"
+      :editable="editable"
+      :multiple="multiple"
+      :accept="accept"
+      :capture="capture"
+      :maxSize="maxSize"
+      :maxDuration="maxDuration"
+      :previewImage="listType === 'previewImage'"
+      :width="width"
+      :height="height"
+      :customStyle="customStyle"
+      :uploadText="uploadText"
+      :signInWatermark="signInWatermark"
+      :signInData="signInData"
+      @oversize="oversize"
+      @afterRead="afterRead"
+      @delete="handleDelete"
+      @toCaxa="toCaxa"
+      @customUploadBtnClick="customUploadBtnClick"
+      @edit="handleEdit"
+    >
+      <template v-if="!disabled">
+        <view v-if="$slots.default || $slots.$default">
+          <slot />
+        </view>
+        <view
+          v-else
+          class="u-upload__button op-flex op-flex-xy-center"
+          :hover-class="!disabled ? 'u-upload__button--hover' : ''"
+          hover-stay-time="150"
+          :class="[disabled && 'u-upload__button--disabled']"
+          :style="[
+            {
+              width: $u.addUnit(width),
+              height: $u.addUnit(height)
+            }
+          ]"
+        >
+          <u-icon :name="uploadIcon" size="26" :color="uploadIconColor"></u-icon>
+          <text v-if="uploadText" class="u-upload__button__text">{{ uploadText }}</text>
+        </view>
+      </template>
+    </Upload>
+    <view class="upload-tips" v-if="tipsText">
+      {{ tipsText }}
+    </view>
+
+    <view class="error-tips" v-if="failFileMessages.length > 0">
+      <text class="error-text">上传失败信息：</text>
+      <text class="error-item" v-for="err in failFileMessages" :key="JSON.stringify(err)">
+        {{ (err && err.mergeText) || JSON.stringify(err) }}
+      </text>
+    </view>
+  </view>
+</template>
+
+<script>
+import { Confirm, Alert, Toast } from '@/utils/dialog'
+import { uploadMultipleImage as uploadFilePublic, uploadErrorCollector } from '@/libs/alioss/uploadFilePublic'
+import { uploadMultipleImage as uploadFileSpecial } from '@/libs/alioss/uploadFileSpecial'
+import { handlePath } from '@/utils/tools'
+import Upload from './upload.vue'
+import { IMAGE_SUFFIX, VIDEO_SUFFIX } from '@/utils/_var'
+// 参考 https://uviewui.com/components/upload.html
+const uploadMultipleImage = function (isPrivate) {
+  return isPrivate ? uploadFileSpecial : uploadFilePublic
+}
+export default {
+  components: { Upload },
+  props: {
+    // 自定义按钮
+    customUploadBtn: {
+      type: String,
+      default: ''
+    },
+    // 是否有拍照按钮
+    showCameraBtn: {
+      type: Boolean,
+      default: true
+    },
+    // 是否有caxa按钮
+    hasCaxa: {
+      type: Boolean,
+      default: true
+    },
+    // 接受的文件类型, 可选值为all media image file video （默认 'image' ）
+    // accept	接受的文件类型，file只支持H5（只有微信小程序才支持把accept配置为all、media）
+    accept: {
+      type: String,
+      default: 'image'
+    },
+    // 图片或视频拾取模式，当accept为image类型时设置capture可选额外camera可以直接调起摄像头（默认 ['album', 'camera'] ）
+    capture: {
+      type: [String, Array],
+      default: () => ['album', 'camera']
+    },
+    // 当accept为video时生效，拍摄视频最长拍摄时间，单位秒
+    maxDuration: {
+      type: Number,
+      default: 60
+    },
+    // 是否开启图片多选，部分安卓机型不支持 （默认 false ）
+    multiple: {
+      type: Boolean,
+      default: true
+    },
+    // 是否展示删除按钮（默认 true ）
+    deletable: {
+      type: Boolean,
+      default: true
+    },
+    // 是否显示编辑按钮（默认 false ）
+    editable: {
+      type: Boolean,
+      default: false
+    },
+    // 是否禁用（默认 false ）
+    disabled: {
+      type: Boolean,
+      default: false
+    },
+    // 附件是否上传到私有库
+    isPrivate: {
+      type: Boolean,
+      default: false
+    },
+    // 最大上传数量（默认 52 ）
+    maxCount: {
+      type: [String, Number],
+      default: 10
+    },
+    // 文件大小限制，单位为byte
+    maxSize: {
+      type: [String, Number],
+      default: Number.MAX_VALUE
+    },
+    // 显示已上传的文件列表
+    value: {
+      type: Array,
+      default: () => []
+    },
+
+    // 上传区域的提示文字
+    uploadText: {
+      type: String,
+      default: ''
+    },
+    // 内部预览图片区域和选择图片按钮的区域宽度（默认 80 ）
+    width: {
+      type: [String, Number],
+      default: 80
+    },
+    // 内部预览图片区域和选择图片按钮的区域高度（默认 80 ）
+    height: {
+      type: [String, Number],
+      default: 80
+    },
+    // 组件的样式，对象形式
+    customStyle: {
+      type: Object,
+      default: () => ({})
+    },
+    // 上传区域的图标，只能内置图标
+    uploadIcon: {
+      type: String,
+      default: 'camera-fill'
+    },
+    // 上传区域的图标的颜色，默认
+    uploadIconColor: {
+      type: String,
+      default: '#D3D4D6'
+    },
+
+    // 预览模式：previewImage:预览图片, text:文件名列表, ''空字符串为不显示预览
+    listType: {
+      type: String,
+      default: 'previewImage'
+    },
+    // 逻辑删除（墓碑状态）键值对：
+    tombstonedKeyValue: {
+      type: Array,
+      // 如果需要逻辑删除，传入键值对例如['deleted', 1]则删除自动返回正确的值，默认判断为有id时启用逻辑删除。如需要更换主键，传入第三个参数。
+      default: () => []
+    },
+    tipsText: {
+      type: String,
+      default: ''
+    },
+    customFileOperate: {
+      type: Boolean,
+      default: false
+    },
+    // 是否展示定位水印
+    signInWatermark: {
+      type: Boolean,
+      default: false
+    },
+    // 水印信息
+    signInData: {
+      type: Object,
+      default: () => ({})
+    }
+  },
+  data() {
+    return {
+      // ossImgConfig: 'x-oss-process=image/resize,w_216',
+      failFile: [], // 显示的fileList
+      fileList: [], // 显示的fileList
+      realList: [] // 真实的list
+    }
+  },
+  computed: {
+    fileShowList() {
+      return this.fileList
+    },
+    failFileMessages() {
+      const rs = []
+      this.failFile.forEach((f) => {
+        if (!rs.includes(f.err)) {
+          rs.push(f.err)
+        }
+      })
+      return rs
+    }
+  },
+  watch: {
+    // 监听文件列表的变化，重新整理内部数据
+    value: {
+      immediate: true,
+      handler() {
+        this.formatFileList()
+      }
+    }
+  },
+  methods: {
+    // 隐藏上传按钮时，开放手动触发上传方法
+    startUpload() {
+      this.$refs.myUpload.chooseFile()
+    },
+    handlePath,
+    downloadedFileConfirm(downloadedFileName) {
+      return new Promise((resolve, reject) => {
+        Confirm({
+          title: '提示',
+          content: `此文件[${downloadedFileName}]不支持预览，是否继续下载`,
+          confirm: () => {
+            resolve()
+          },
+          cancel: () => {
+            reject()
+          }
+        })
+      })
+    },
+    async previewFile(fileLink) {
+      if (!fileLink) {
+        return false
+      }
+      let previewFile = true
+
+      const tmp = fileLink.split('/')
+      const downloadedFileName = tmp[tmp.length - 1]
+      if (!this.checkSuffix(downloadedFileName, ['doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'pdf'])) {
+        await this.downloadedFileConfirm(downloadedFileName)
+        previewFile = false
+      }
+
+      // 单次下载允许的最大文件为 200MB
+      wx.downloadFile({
+        url: fileLink, // 地址已打码，自己换个其他的地址（"https://www.xxxxx.com/file/测试通知.pdf"）
+        success: function (res) {
+          if (res.statusCode !== 200) {
+            return false
+          }
+          const Path = res.tempFilePath //返回的文件临时地址，用于后面打开本地预览所用
+          if (previewFile) {
+            wx.openDocument({
+              filePath: Path,
+              showMenu: true,
+              success: function (res) {
+                console.log('打开成功')
+              },
+              fail: function (err) {
+                console.error(err, 'wx.openDocument fail err')
+                Toast('打开文件失败')
+                // wx.getFileSystemManager()
+              }
+            })
+          } else {
+            wx.getFileSystemManager().saveFile({
+              tempFilePath: Path,
+              //wx.env.USER_DATA_PATH 是微信提供了一个用户文件目录给开发者，开发者对这个目录有完全自由的读写权限
+              filePath: `${wx.env.USER_DATA_PATH}/${downloadedFileName}`,
+              success(res) {
+                //保存图片
+                wx.saveImageToPhotosAlbum({
+                  filePath: res.savedFilePath,
+                  success(res) {
+                    Alert('文件下载成功，请自行到文件管理器里面找到后重命名')
+                    //这里可以出个弹窗，给用户提醒，让他去文件管理器里面找到后重命名
+                  }
+                })
+              }
+            })
+
+            // Toast('文件已保存到文件系统，文件后缀不支持预览')
+          }
+        },
+        fail: function (err) {
+          console.error(err, 'wx.downloadFile fail err')
+          Toast('下载失败')
+        }
+      })
+    },
+    // 根据文件后缀判断属于什么类型
+    // 目前只判断了视频、图片类型
+    judgSuffix(suffix) {
+      if (!suffix) {
+        return ''
+      }
+      const fileExt = suffix.toLocaleUpperCase()
+      const imgType = IMAGE_SUFFIX
+      const videpType = VIDEO_SUFFIX
+      let type = ''
+      if (imgType.indexOf(fileExt) > -1) {
+        type = 'IMG'
+      } else if (videpType.indexOf(fileExt) > -1) {
+        type = 'VIDEO'
+      } else {
+        type = fileExt
+      }
+      return type
+    },
+    checkSuffix(suffix = '', list = []) {
+      let tmp = suffix.toLocaleLowerCase()
+      if (tmp.includes('.')) {
+        tmp = tmp.split('.')[1]
+      }
+      return list.includes(tmp)
+    },
+    formatFileList() {
+      this.realList = this.value.map((x) => {
+        if (!this.isPrivate) {
+          if (x.ossKey) {
+            x.url = handlePath(x.ossKey)
+          } else if (x.path) {
+            x.url = handlePath(x.path)
+          }
+        }
+        return x
+      })
+      this.fileList = this.realList.filter((x) => {
+        if (this.tombstonedKeyValue.length >= 2) {
+          const [key, value] = this.tombstonedKeyValue
+          return x[key] !== value
+        } else {
+          return true
+        }
+      })
+    },
+    // 删除图片
+    handleDelete(event) {
+      Confirm({
+        title: '提示',
+        content: '您确定要删除此项吗？',
+        confirm: () => {
+          const file = this.fileList[event.index]
+          if (this.tombstonedKeyValue.length >= 2) {
+            // 存在逻辑删除逻辑
+            const [key, value, idName] = this.tombstonedKeyValue
+            const id = file[idName || 'id']
+            if (id) {
+              // 判断是否需要逻辑删除
+              const index = this.realList.findIndex((x) => x[idName || 'id'] === id)
+              this.realList[index][key] = value
+            } else {
+              const index = this.realList.findIndex((x) => x.url === file.url)
+              this.realList.splice(index, 1)
+            }
+          } else {
+            this.realList.splice(event.index, 1)
+          }
+          this.fileList.splice(event.index, 1)
+          this.$emit('input', this.realList)
+          this.$emit('changeImg', this.realList)
+          this.$emit('delete', event)
+          this.$emit('on-remove', event)
+          // 抛出全部已删除事件 用于隐藏上传框。
+          if (this.fileList.length === 0) {
+            this.$emit('all-deleted', event)
+          }
+        }
+      })
+    },
+    async oversize(file, lists, name) {
+      const msg = '文件大小超出了限制'
+      Toast(msg)
+      uploadErrorCollector(file, { msg })
+    },
+    toCaxa() {
+      this.$emit('toCaxa')
+    },
+    customUploadBtnClick() {
+      this.$emit('customUploadBtnClick')
+    },
+    // 编辑图片
+    handleEdit(item) {
+      this.$emit('edit', item)
+    },
+    // 新增图片
+    async afterRead(event, error) {
+      if (this.customFileOperate) {
+        this.$emit('customFileOperate', event.file)
+        return
+      }
+      // console.log('afterRead error', error)
+      // 当设置 mutiple 为 true 时, file 为数组格式，否则为对象格式
+      let lists = [].concat(event.file)
+      // const fileListLen = this.fileList.length
+      const videoFailList = []
+      lists = lists.filter((item) => {
+        this.fileList.push({
+          ...item,
+          status: 'uploading',
+          message: '上传中'
+        })
+        // 过滤视频时长超出的，不上传
+        if (item.type === 'video' && item.duration > this.maxDuration) {
+          videoFailList.push({
+            ...item,
+            err: `视频时长不能超过${this.maxDuration}秒`
+          })
+          return false
+        }
+        return true
+      })
+
+      const { successList, failList } = await uploadMultipleImage(this.isPrivate)({
+        fileList: lists,
+        sysPlatform: 'MTDS',
+        businessType: 'sale-tool-frontend/files'
+      })
+      const afterUploadList = this.fileList.filter((x) => !x.status || x.status === 'success')
+      const totalFailList = (failList || []).concat(videoFailList)
+      this.failFile = []
+      if (totalFailList.length) {
+        // 上传失败的埋点已封装在每个上传文件中。
+        this.failFile = totalFailList
+        // 失败个数>0
+        totalFailList.forEach((x, i) => {
+          console.error('upload error', i, x)
+          let message = '上传失败'
+          if (x.type === 'video' && x.duration > this.maxDuration) {
+            message = '视频过长'
+          }
+          afterUploadList.push({
+            ...x,
+            status: 'failed',
+            message
+          })
+        })
+      }
+      successList.forEach((x, i) => {
+        const successFile = {
+          ...x,
+          status: 'success',
+          message: ''
+        }
+        afterUploadList.push(successFile)
+        this.realList.push(successFile)
+      })
+
+      this.fileList = afterUploadList
+      this.$emit('input', this.realList)
+      this.$emit('changeImg', this.realList)
+      this.$emit('on-uploaded', this.realList)
+      this.$emit('fail-file', this.failFile)
+    }
+  }
+}
+</script>
+<style lang="scss" scoped>
+$u-upload-button-width: 80px !default;
+$u-upload-button-height: $u-upload-button-width;
+$u-upload-button-bgColor: rgb(244, 245, 247) !default;
+$u-upload-button-border-radius: 2px !default;
+// $u-upload-botton-margin: 0 8px 8px 0 !default;
+$u-upload-botton-margin: 0 8px 8px 0 !default;
+$u-upload-text-font-size: 11px !default;
+$u-upload-text-color: $u-tips-color !default;
+$u-upload-text-margin-top: 2px !default;
+$u-upload-hover-bgColor: rgb(230, 231, 233) !default;
+$u-upload-disabled-opacity: 0.5 !default;
+.u-upload__button {
+  width: $u-upload-button-width;
+  height: $u-upload-button-height;
+  background-color: $u-upload-button-bgColor;
+  border-radius: $u-upload-button-border-radius;
+  margin: $u-upload-botton-margin;
+  /* #ifndef APP-NVUE */
+  box-sizing: border-box;
+  /* #endif */
+
+  &__text {
+    font-size: $u-upload-text-font-size;
+    color: $u-upload-text-color;
+    margin-top: $u-upload-text-margin-top;
+  }
+
+  &--hover {
+    background-color: $u-upload-hover-bgColor;
+  }
+
+  &--disabled {
+    opacity: $u-upload-disabled-opacity;
+  }
+}
+.custom-preview-wrap {
+  display: inline-block;
+  border: 1px solid rgb(235, 236, 238);
+}
+
+.custom-list-item {
+  overflow: hidden;
+  background: rgb(244, 245, 246);
+  position: relative;
+  border-radius: 10rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.custom-list-name {
+  font-size: 20rpx;
+  font-weight: 400;
+  background: rgba($color: #000000, $alpha: 0.5);
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.upload-tips {
+  background: #ecf4ff;
+  color: #547ce0;
+  font-size: 22rpx;
+  font-weight: 400;
+  padding: 12rpx;
+}
+.error-tips {
+  background: $u-type-error-light;
+  color: $u-type-error;
+  font-size: 22rpx;
+  font-weight: 400;
+  padding: 12rpx;
+  .error-item {
+    display: inline-block;
+    margin-right: 8rpx;
+  }
+}
+</style>

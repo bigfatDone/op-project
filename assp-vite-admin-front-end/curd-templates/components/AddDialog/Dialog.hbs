@@ -1,0 +1,45 @@
+<script setup lang="ts">
+import { Close, Plus } from '@element-plus/icons-vue'
+import type { PromiseComponentProps } from '@oppein-component-plus/hooks/dist/index.d.mts'
+import { Result, DialogParams } from './types'
+import { OpDialog } from '@oppein/vue-component-plus'
+import { ref } from 'vue'
+
+const props = defineProps<PromiseComponentProps<Result, DialogParams>>()
+
+const visible = ref(true)
+
+async function handleSubmit() {
+  visible.value = false
+  props.resolve({
+    status: true,
+  })
+}
+
+function close() {
+  visible.value = false
+  props.resolve({
+    status: false,
+  })
+}
+</script>
+
+<template>
+  <div>
+    <op-dialog v-model="visible" :close-on-click-modal="false" :show-arrow="false" title="标题" @closed="close">
+      <template #default="{ dialogSize }">
+        <div :style="{ maxHeight: dialogSize.contentHeight }">
+          <div>
+            内容
+          </div>
+        </div>
+      </template>
+      <template #footer>
+        <div class="text-center">
+          <el-button :icon="Close" @click="close">关闭</el-button>
+          <el-button :icon="Plus" type="primary" @click="handleSubmit">提交</el-button>
+        </div>
+      </template>
+    </op-dialog>
+  </div>
+</template>

@@ -1,0 +1,168 @@
+
+
+.w120 {
+  width: 120rpx;
+}
+.w220 {
+  width: 220rpx;
+}
+.m-b-0{
+  margin-bottom: 0 !important;
+}
+// 页面分组模块样式
+.cell-group {
+  padding: 24rpx;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  .cell-group__title {
+    line-height: 45rpx;
+    font-weight: 600;
+    font-size: 32rpx;
+    color: #333333;
+  }
+  .cell-group__tips {
+    color: red;
+    font-size: 24rpx;
+    font-weight: 400;
+  }
+  .cell-group__sub-title {
+    font-weight: 600;
+    font-size: 28rpx;
+    color: #333333;
+  }
+  .cell-group__sub2-title {
+    font-weight: 400;
+    font-size: 28rpx;
+    color: #333333;
+  }
+  .cell-group__customer-name {
+    font-size: 36rpx;
+    font-weight: 500;
+    max-width: 500rpx;
+    padding-right: 30rpx;
+    color: #333;
+    line-height: 1.5;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 16rpx;
+    &.small{
+      line-height: 1;
+      font-size: 28rpx;
+      margin-bottom: 12rpx;
+    }
+    .cell-group__customer-name--bg {
+      position: absolute;
+      height: 22rpx;
+      background-image: linear-gradient(270deg, #ffffff 0%, #dce6ff 100%);
+      border-radius: 11px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: -1;
+      &.small{
+        height: 15rpx;
+      }
+    }
+  }
+  .cell-group__status {
+    line-height: 40rpx;
+    font-size: 28rpx;
+    color: #ff630a;
+    font-weight: 400;
+    &.success {
+      color: #00be37;
+    }
+  }
+  .cell-group__info {
+    margin-bottom: 8rpx;
+    line-height: 37rpx;
+    font-weight: 400;
+    font-size: 26rpx;
+    color: #666666;
+  }
+  .cell-group__money {
+    min-width: 35%;
+    font-size: 26rpx;
+    color: #333;
+    font-weight: 400;
+    margin-top: 24rpx;
+    line-height: 40rpx;
+    &:nth-child(n + 3) {
+      margin-top: 16rpx;
+    }
+  }
+  .cell-group__money--num {
+    line-height: 50rpx;
+    font-weight: 500;
+    font-size: 28rpx;
+    color: #ff630a;
+  }
+  .cell-group__file {
+    font-weight: 400;
+    font-size: 24rpx;
+    color: #ff853f;
+    margin-top: 16rpx;
+    &.info {
+      color: #999999;
+    }
+  }
+}
+
+// 以table形式展示的样式
+.business-table {
+  text-align: center;
+  font-size: 28rpx;
+  color: #333333;
+  .business-table__th {
+    padding: 0 24rpx;
+    background: #fafbff;
+    color: #999;
+    font-size: 24rpx;
+    font-weight: 400;
+    line-height: 72rpx;
+  }
+  .business-table__tr {
+    padding: 0 24rpx;
+    line-height: 72rpx;
+    color: #333;
+    font-size: 24rpx;
+    font-weight: 400;
+    border-bottom: 1rpx solid #eee;
+  }
+  .category-name {
+    flex: 1;
+    text-align: left;
+  }
+}
+
+// 多规格形式展示的样式
+.business-specification {
+  font-size: 28rpx;
+  color: #666;
+  font-weight: 400;
+  .business-specification__input {
+    width: 100%;
+    text-align: center;
+    height: 40rpx;
+    line-height: 40rpx;
+    color: #333;
+    font-size: 28rpx;
+  }
+  .business-specification__line {
+    width: 100%;
+    height: 1rpx;
+    background: #ececec;
+  }
+}
+// SN码示例确认按钮
+.sn-modal-button{
+  display: inline-block;
+  color: #ffff;
+  height: 110rpx;
+  border-radius: 55rpx;
+  background: #e29300;
+  font-size: 36rpx;
+  font-weight: 600;
+  text-align: center;
+  line-height: 110rpx;
+}

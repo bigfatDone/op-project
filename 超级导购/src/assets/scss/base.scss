@@ -1,0 +1,310 @@
+// 定义字体(px)单位
+@for $i from 20 through 100 {
+
+  // 单数字体大小不支持的。
+  @if $i % 4==0 {
+    .op-font-#{$i} {
+      font-size: $i + rpx !important;
+    }
+  }
+}
+
+// 定义内外边距，历遍0-80
+@for $i from 0 through 80 {
+
+  // 只要能被10除尽的数
+  @if $i % 10==0 {
+
+    // op-m-30
+    .op-m-#{$i} {
+      margin: $i + rpx;
+    }
+
+    .op-m-x-#{$i} {
+      margin-left: $i + rpx;
+      margin-right: $i + rpx;
+    }
+
+    .op-m-y-#{$i} {
+      margin-top: $i + rpx;
+      margin-bottom: $i + rpx;
+    }
+
+    // op-p-30
+    .op-p-#{$i} {
+      padding: $i + rpx;
+    }
+
+    .op-p-x-#{$i} {
+      padding-left: $i + rpx;
+      padding-right: $i + rpx;
+    }
+
+    .op-p-y-#{$i} {
+      padding-top: $i + rpx;
+      padding-bottom: $i + rpx;
+    }
+
+    @each $short,
+    $long in l left,
+    t top,
+    r right,
+    b bottom {
+
+      // 缩写版，结果如： op-m-l-30
+      // 定义外边距
+      .op-m-#{$short}-#{$i} {
+        margin-#{$long}: $i + rpx;
+      }
+
+      // 定义内边距
+      .op-p-#{$short}-#{$i} {
+        padding-#{$long}: $i + rpx;
+      }
+    }
+  }
+}
+
+.op-font-sm {
+  font-size: $uni-font-size-sm !important;
+}
+
+.op-font-base {
+  font-size: $uni-font-size-base !important;
+}
+
+.op-font-lg {
+  font-size: $uni-font-size-lg !important;
+}
+
+/* 间距 */
+$spacing-array: sm $uni-spacing-row-sm $uni-spacing-col-sm,
+  base $uni-spacing-row-base $uni-spacing-col-base,
+  lg $uni-spacing-row-lg $uni-spacing-col-lg;
+
+@each $name,
+$row-value,
+$col-value in $spacing-array {
+
+  .op-m-#{$name} {
+    margin: $col-value $row-value;
+  }
+
+  .op-m-x-#{$name} {
+    margin-left: $row-value;
+    margin-right: $row-value;
+  }
+
+  .op-m-y-#{$name} {
+    margin-top: $col-value;
+    margin-bottom: $col-value;
+  }
+
+  .op-p-#{$name} {
+    padding: $col-value $row-value;
+  }
+
+  .op-p-x-#{$name} {
+    padding-left: $row-value;
+    padding-right: $row-value;
+  }
+
+  .op-p-y-#{$name} {
+    padding-top: $col-value;
+    padding-bottom: $col-value;
+  }
+
+  @each $short,
+  $long in l left,
+  r right {
+
+    .op-m-#{$short}-#{$name} {
+      margin-#{$long}: $row-value;
+    }
+
+    .op-p-#{$short}-#{$name} {
+      padding-#{$long}: $row-value;
+    }
+  }
+
+  @each $short,
+  $long in t top,
+  b bottom {
+
+    .op-m-#{$short}-#{$name} {
+      margin-#{$long}: $col-value;
+    }
+
+    .op-p-#{$short}-#{$name} {
+      padding-#{$long}: $col-value;
+    }
+  }
+}
+
+$colorNumber: 0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  'a',
+  'b',
+  'c',
+  'd',
+  'e',
+  'f';
+
+@each $num in $colorNumber {
+  $size: unquote('' + $num+$num+$num);
+
+  // color: op-color-000 ~ op-color-fff
+  .op-color-#{$size} {
+    color: unquote('#' + $size+$size);
+  }
+
+  // background: op-bg-000 ~ op-bg-fff
+  .op-bg-#{$size} {
+    background: unquote('#' + $size+$size);
+  }
+}
+
+
+
+
+
+// 浮动相关
+.op-clear {
+
+  &:before,
+  &:after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 0;
+    clear: both;
+    zoom: 1;
+  }
+}
+
+.op-left {
+  float: left;
+}
+
+.op-right {
+  float: right;
+}
+
+.op-nofloat {
+  float: none !important;
+}
+
+// 对齐方向
+.op-text-left {
+  text-align: left;
+}
+
+.op-text-right {
+  text-align: right;
+}
+
+.op-text-center {
+  text-align: center;
+}
+
+.op-pointer {
+  cursor: pointer;
+}
+
+.op-nowrap {
+  white-space: nowrap;
+  word-break: keep-all;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.op-ellipsis {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap !important;
+  outline: 0 !important;
+}
+
+// 控制第几行开始省略
+@for $i from 1 through 5 {
+  .op-nowrap-#{$i} {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: #{$i};
+    overflow: hidden;
+  }
+}
+
+.op-align-center {
+  text-align: center;
+}
+
+.op-right-top-new {
+  position: absolute;
+  top: -10rpx;
+  right: -32rpx;
+  width: 82rpx;
+  font-size: 18rpx;
+  padding: 16rpx 10rpx 0;
+  transform: rotate(30deg);
+  text-align: center;
+  background: #f04a3e;
+  color: #fff;
+}
+
+// 公共块样式
+.op-card {
+  background-color: #fff;
+  margin-left: 24rpx;
+  margin-right: 24rpx;
+  padding: 24rpx;
+  border-radius: 16rpx;
+
+  &-title {
+    font-size: 32rpx;
+    font-weight: 500;
+    color: #333;
+  }
+
+  &-content {
+    padding: 26rpx 24rpx 0;
+  }
+}
+
+.op-disabled-scroll {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: fixed;
+  z-index: 999;
+}
+
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+  color: transparent;
+}
+
+.op-width-100 {
+  width: 100%;
+}
+
+.op-height-100 {
+  height: 100%;
+}
+
+.op-copy {
+  position: fixed;
+  z-index: 999;
+  top: 200rpx;
+  right: 0;
+}

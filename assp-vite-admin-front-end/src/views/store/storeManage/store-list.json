@@ -1,0 +1,109 @@
+{
+  "projectName": "store",
+  "name": "storeManage",
+  "pages": {
+    "list": true,
+    "detail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "api/ucenter/physicalShop/queryPageV2",
+    "delete": "",
+    "read": ""
+  },
+  "formConfig": [
+  ],
+  "tableConfig": [
+    {
+      "label": "店面编码",
+      "property": "shopNo",
+      "width": 100
+    },
+    {
+      "label": "店面名称",
+      "property": "shopName",
+      "width": 180
+    },
+    {
+      "label": "店面自编号",
+      "property": "shopCode",
+      "width": 200
+    },
+    {
+      "label": "店面类型",
+      "property": "shopTypeName",
+      "width": 120
+    },
+    {
+      "label": "商场名称",
+      "property": "orgName",
+      "width": 180
+    },
+    {
+      "label": "招商渠道",
+      "property": "channelNameList",
+      "width": 120
+    },
+    {
+      "label": "店面状态",
+      "property": "closedName",
+      "width": 120
+    },
+    {
+      "label": "所属经销部",
+      "property": "belongClassifySalesName",
+      "width": 200
+    },
+    {
+      "label": "所属线别",
+      "property": "belongClassifyName",
+      "width": 140
+    },
+    {
+      "label": "市场级别",
+      "property": "marketRank",
+      "width": 100
+    },
+    {
+      "label": "所属营销线",
+      "property": "marketClassifyName",
+      "width": 200
+    },
+    {
+      "label": "省、地、县级行政区",
+      "property": "shopRegionName",
+      "width": 200
+    },
+    {
+      "label": "地址详情信息",
+      "property": "shopAddress",
+      "width": 200
+    },
+    {
+      "label": "商场组织编码",
+      "property": "orgNo",
+      "width": 120
+    },
+    {
+      "label": "更新人",
+      "property": "updateByName",
+      "width": 120
+    },
+    {
+      "label": "更新时间",
+      "property": "updateDate",
+      "width": 180
+    },
+    {
+      "label": "创建人",
+      "property": "createByName",
+      "width": 120
+    },
+    {
+      "label": "创建时间",
+      "property": "createDate",
+      "width": 180
+    }
+  ]
+}

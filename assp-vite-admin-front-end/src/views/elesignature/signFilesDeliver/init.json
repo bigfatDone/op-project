@@ -1,0 +1,57 @@
+{
+  "name": "signFilesDeliver",
+  "api": {
+    "create": "/comprehensive/common/dataRelease/create",
+    "update": "/comprehensive/common/dataRelease/update",
+    "records": "/comprehensive/common/dataRelease/page",
+    "delete": "/comprehensive/common/dataRelease/delete",
+    "read": "/comprehensive/elec/contract/template/getById"
+  },
+  "pages": {
+    "list": true,
+    "detail": true,
+    "dialogDetail": false
+  },
+  "formConfig": [
+    {
+      "label": "资料发布名称",
+      "property": "name",
+      "type": "input"
+    },
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "资料类型",
+      "property": "type",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "接收范围",
+      "property": "receiveRange",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "发布说明",
+      "property": "requiredDesc",
+      "type": "textarea"
+    }
+  ],
+  "tableConfig": [
+    { "label": "序号", "width": 80, "type": "index" },
+    { "label": "资料发布ID", "prop": "id", "width": 180 },
+    { "label": "资料发布名称", "prop": "name", "width": 230 },
+    { "label": "所属事业部", "prop": "belongMarketClassifyName", "width": 170 },
+    { "label": "资料类型", "prop": "type", "width": 130 },
+    { "label": "状态", "prop": "status", "width": 130 },
+    { "label": "更新人", "prop": "lastUpdator", "width": 170 },
+    { "label": "更新时间", "prop": "lastUpdateDt", "width": 230 },
+    { "label": "创建人", "prop": "creator", "width": 170 },
+    { "label": "创建时间", "prop": "createDt", "width": 230 }
+  ]
+}

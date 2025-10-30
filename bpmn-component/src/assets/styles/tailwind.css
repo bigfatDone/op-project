@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+button:focus {
+  outline: none;
+}
+
+@layer utilities {
+  .align-super {
+    vertical-align: super;
+  }
+}

@@ -1,0 +1,98 @@
+
+.card-item {
+  font-family: PingFangSC-SNaNrpxibold;
+  &-space {
+    font-weight: 600;
+    color: #333333;
+    letter-spacing: 0;
+    line-height: 48rpx;
+  }
+
+  &-chat {
+    &-wrap {
+      background: #f6f8fd;
+      border: 1rpx solid #c6d3f3;
+      border-radius: 12rpx;
+      position: relative;
+      &::before {
+        content: '';
+        position: absolute;
+        top: -23rpx;
+        left: 40rpx;
+        border-width: 15px;
+        border-style: solid;
+        border-color: transparent transparent #c6d3f3 transparent;
+        border-top-width: 0;
+      }
+      &::after {
+        content: '';
+        position: absolute;
+        top: -22rpx;
+        left: 40rpx;
+        border-width: 15px;
+        border-style: solid;
+        border-color: transparent transparent #f6f8fd transparent;
+        border-top-width: 0;
+      }
+      &-top {
+        position: absolute;
+        width: 100;
+        left: 0;
+        top: 0;
+        height: 5rpx;
+        width: 200rpx;
+        margin: 0 20rpx;
+        background: #f6f8fd;
+      }
+    }
+
+    &-customer {
+      &-name {
+        font-weight: 500;
+        font-size: 26rpx;
+        color: #6d7fac;
+        letter-spacing: 0;
+        line-height: 48rpx;
+      }
+      &-msg {
+        font-weight: 400;
+        font-size: 28rpx;
+        color: #6d7fac;
+        letter-spacing: 0;
+      }
+    }
+    &-position {
+      &-name {
+        font-family: PingFangSC-Medium;
+        font-weight: 500;
+        font-size: 26rpx;
+        color: #333333;
+        letter-spacing: 0;
+        line-height: 48rpx;
+      }
+      &-msg {
+      }
+    }
+  }
+
+  &-record {
+    &-wrap {
+      border: 1rpx solid #d6d6d6;
+      border-radius: 16rpx;
+    }
+    &-name {
+      font-family: PingFangSC-Medium;
+      font-weight: 500;
+      font-size: 26rpx;
+      color: #333333;
+      letter-spacing: 0;
+      line-height: 48rpx;
+    }
+    &-info {
+      font-weight: 400;
+      font-size: 28rpx;
+      color: #666666;
+      letter-spacing: 0;
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "projectName": "store",
+  "name": "storeFlowTask",
+  "pages": {
+    "list": true,
+    "detail": true
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "api/ucenter/storeFlowTask/queryPageV2",
+    "delete": "",
+    "read": "api/ucenter/processConfig/page"
+  },
+  "formConfig": [
+    {
+      "label": "标题",
+      "collapse": "",
+      "property": "name",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "流程编码",
+      "property": "id",
+      "type": "input"
+    },
+    {
+      "label": "店面编码",
+      "property": "shop_no",
+      "type": "input"
+    },
+    {
+      "label": "店面名称",
+      "property": "shop_name",
+      "type": "input"
+    },
+    {
+      "label": "商场名称",
+      "property": "org_no",
+      "type": "input"
+    },
+    {
+      "label": "商场名称",
+      "property": "org_name",
+      "type": "input"
+    },
+    {
+      "label": "流程状态",
+      "property": "status_name",
+      "type": "input"
+    },
+    {
+      "label": "所属营销线",
+      "property": "belong_market_classify_name",
+      "type": "select"
+    },
+    {
+      "label": "所属经销部",
+      "property": "belong_classify_sales_name",
+      "type": "select"
+    },
+    {
+      "label": "所属线别",
+      "property": "belong_classify_name",
+      "type": "select"
+    },
+    {
+      "label": "所属营销线",
+      "property": "marketClassifyName",
+      "type": "select"
+    },
+    {
+      "label": "市场级别",
+      "property": "market_rank",
+      "type": "select"
+    },
+    {
+      "label": "当前节点",
+      "property": "groupTaskName",
+      "type": "input"
+    },
+    {
+      "label": "当前节点审核人",
+      "property": "groupUserName",
+      "type": "input"
+    },
+    {
+      "label": "申请人",
+      "property": "starterUserName",
+      "type": "input"
+    },
+    {
+      "label": "申请时间",
+      "property": "startTime",
+      "type": "date"
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "标题",
+      "property": "name",
+      "width": 460
+    },
+    {
+      "label": "流程编码",
+      "property": "id",
+      "width": 220
+    },
+    {
+      "label": "店面编码",
+      "property": "shop_no",
+      "width": 120
+    },
+    {
+      "label": "店面名称",
+      "property": "shop_name",
+      "width": 120
+    },
+    {
+      "label": "商场名称",
+      "property": "org_no",
+      "width": 180
+    },
+    {
+      "label": "商场名称",
+      "property": "org_name",
+      "width": 120
+    },
+    {
+      "label": "流程状态",
+      "property": "status_name",
+      "width": 120
+    },
+    {
+      "label": "所属营销线",
+      "property": "belong_market_classify_name",
+      "width": 200
+    },
+    {
+      "label": "所属经销部",
+      "property": "belong_classify_sales_name",
+      "width": 200
+    },
+    {
+      "label": "所属线别",
+      "property": "belong_classify_name",
+      "width": 120
+    },
+    {
+      "label": "所属营销线",
+      "property": "marketClassifyName",
+      "width": 200
+    },
+    {
+      "label": "市场级别",
+      "property": "market_rank",
+      "width": 120
+    },
+    {
+      "label": "当前节点",
+      "property": "groupTaskName",
+      "width": 120
+    },
+    {
+      "label": "当前节点审核人",
+      "property": "groupUserName",
+      "width": 120
+    },
+    {
+      "label": "申请人",
+      "property": "starterUserName",
+      "width": 120
+    },
+    {
+      "label": "申请时间",
+      "property": "startTime",
+      "width": 180
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue"
+		}
+	},
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "欧派客户支持中心"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/order",
+			"style": {
+				"navigationBarTitleText": "选择订单",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/feedbackForm/form",
+			"style": {
+				"navigationBarTitleText": "填写反馈内容"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/detail",
+			"style": {
+				"navigationBarTitleText": "反馈详情"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/productCategory",
+			"style": {
+				"navigationBarTitleText": "购买类型"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/product/brand",
+			"style": {
+				"navigationBarTitleText": "请选择品牌"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/product/subCategory",
+			"style": {
+				"navigationBarTitleText": "请选择分类"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/product/specification",
+			"style": {
+				"navigationBarTitleText": "请选择型号"
+			}
+		},
+		{
+			"path": "pages/feedbackForm/product/otherBrandContact",
+			"style": {
+				"navigationBarTitleText": "其他品牌联系方式"
+			}
+		},
+		{
+			"path": "pages/serviceProgress/list",
+			"style": {
+				"navigationBarTitleText": "服务进度",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/serviceProgress/moreFeedback",
+			"style": {
+				"navigationBarTitleText": "补充内容"
+			}
+		},
+		{
+			"path": "pages/evaluation/list",
+			"style": {
+				"navigationBarTitleText": "评价列表",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/evaluation/detail",
+			"style": {
+				"navigationBarTitleText": "服务评价"
+			}
+		},
+		{
+			"path": "pages/evaluation/service",
+			"style": {
+				"navigationBarTitleText": "服务评价"
+			}
+		},
+		{
+			"path": "pages/jump",
+			"style": {
+				"navigationBarTitleText": "加载中..."
+			}
+		},
+		{
+			"path": "pages/myInterest/index",
+			"style": {
+				"navigationBarTitleText": "我的权益"
+			}
+		},
+		{
+			"path": "pages/myInterest/activateWarrantyCard",
+			"style": {
+				"navigationBarTitleText": "激活保修卡"
+			}
+		},
+		{
+			"path": "pages/myInterest/myWarrantyCardList",
+			"style": {
+				"navigationBarTitleText": "我的保修卡",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/myInterest/warrantyCardDetail",
+			"style": {
+				"navigationBarTitleText": "保修卡详情"
+			}
+		},
+		{
+			"path": "pages/installationGuide/index",
+			"style": {
+				"navigationBarTitleText": "加载中..."
+			}
+		},
+		{
+			"path": "pages/installationGuide/list",
+			"style": {
+				"navigationBarTitleText": "安装视频",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/installationGuide/detail",
+			"style": {
+				"navigationBarTitleText": "加载中..."
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "欧派客户支持中心",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#F5F5F5"
+	}
+}

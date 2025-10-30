@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "module": "ESNext",
+    "lib": [
+      "es2017",
+      "ESNext",
+      "dom",
+    ],
+    "isolatedModules": true,
+    "declaration": true,
+    "strict": true,
+    "moduleResolution": "node",
+    "outDir": "dist"
+  },
+}

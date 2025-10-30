@@ -1,0 +1,28 @@
+{
+  "name": "",
+  "api": {
+    "c": "",
+    "u": "",
+    "r": "",
+    "d": ""
+  },
+  "formConfig": [
+    {
+      "label": "",
+      "property": "",
+      "type": "",
+      "options": [],
+      "dict": "",
+      "search": false,
+      "extra": {
+        "businessType": ""
+      }
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "",
+      "property": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+// reset theme variable
+// $--color-primary: #FF7F26;
+$--color-primary: #4b63c1;
+
+$--font-path: '~element-ui/lib/theme-chalk/fonts';
+
+@import "~element-ui/packages/theme-chalk/src/index";
+
+@import '~element-ui/lib/theme-chalk/display.css';
+
+.el-input.is-disabled .el-input__inner,
+.el-textarea.is-disabled .el-textarea__inner {
+  color: #64676b;
+}
+
+.el-button--default {
+  border: 1px solid #333;
+  font-weight: 600;
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "MsgcenterMessageTemplateList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "MsgcenterMessageTemplateDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true
+    }
+  }
+]

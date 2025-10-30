@@ -1,0 +1,23 @@
+---
+description:
+globs:
+alwaysApply: false
+---
+# 项目代码规范
+
+## 目录规范
+
+## 路由规范
+vue-router的path要使用kebab-case, name要使用大驼峰
+
+## 页面规范
+
+### 列表页面
+
+### 详情页面
+
+### 接口封装方式
+
+## 组件规范
+
+### 组件库使用

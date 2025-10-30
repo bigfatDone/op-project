@@ -1,0 +1,84 @@
+/**
+ * @description 路由守卫，目前两种模式：all模式与intelligence模式
+ */
+import VabProgress from 'nprogress'
+import 'nprogress/nprogress.css'
+import type { Router } from 'vue-router'
+import { loginInterception, routesWhiteList, supportVisit } from '/@/config'
+import { useRoutesStore } from '/@/store/modules/routes'
+import { useSettingsStore } from '/@/store/modules/settings'
+import { useUserStore } from '/@/store/modules/user'
+import getPageTitle from '/@/utils/pageTitle'
+import { getOauth2AccessToken, redirectToLogin } from '/@/utils/query.ts'
+
+export const setupPermissions = (router: Router) => {
+  VabProgress.configure({
+    easing: 'ease',
+    speed: 500,
+    trickleSpeed: 200,
+    showSpinner: true,
+  })
+  router.beforeEach(async (to, from, next) => {
+    const {
+      getTheme: { showProgressBar },
+    } = useSettingsStore()
+    const { routes, setRoutes } = useRoutesStore()
+    const userStore = useUserStore()
+
+    if (showProgressBar) VabProgress.start()
+
+    let hasToken = !!getOauth2AccessToken()
+
+    if (!loginInterception) hasToken = true
+
+    if (hasToken) {
+      if (routes.length > 0) {
+        // 禁止已登录用户返回登录页
+        if (to.path === '/login') {
+          next({ path: '/' })
+          if (showProgressBar) VabProgress.done()
+        } else next()
+      } else {
+        try {
+          // 微前端时候注释，避免多次调用 TODO 后续优化
+          if (loginInterception && !userStore.getUserId) {
+            await userStore.getUserInfo()
+          }
+          // 根据路由模式获取路由并根据权限
+          await setRoutes()
+          next({ ...to, replace: true })
+        } catch (error) {
+          console.error('❌ 路由守卫异常:', error)
+          // await userStore.resetAll()
+          // next(toLoginRoute(to.fullPath))
+        }
+      }
+    } else {
+      if (routesWhiteList.includes(to.path)) {
+        // 设置游客路由(不需要可以删除)
+        if (supportVisit && routes.length === 0) {
+          next({ path: to.path, replace: true })
+        } else next()
+      } else {
+        // 重定向登录页面
+        if (!getOauth2AccessToken()) {
+          return redirectToLogin()
+        }
+        next()
+      } //next(toLoginRoute(to.fullPath))
+    }
+  })
+  router.afterEach((to) => {
+    if (typeof to.meta.title === 'string') document.title = getPageTitle(to.meta.title)
+    if (VabProgress.status) {
+      VabProgress.done()
+      document.getElementsByTagName('figure')[0]?.remove()
+    }
+  })
+
+  router.onError((error: any) => {
+    console.error('vue-shop-vite 错误拦截:', error.message)
+  })
+
+  return router
+}

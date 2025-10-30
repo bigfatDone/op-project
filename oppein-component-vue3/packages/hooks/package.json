@@ -1,0 +1,37 @@
+{
+  "name": "@oppein-component-plus/hooks",
+  "type": "module",
+  "version": "0.0.17",
+  "private": false,
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./*": "./*"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "scripts": {
+    "pub": "pnpm publish --access=public --no-git-checks"
+  },
+  "publishConfig": {
+    "registry": "http://10.10.2.120:8081/repository/op-ui-component/"
+  },
+  "peerDependencies": {
+    "@oppein-component-plus/services": "workspace: *",
+    "@oppein-component-plus/utils": "workspace: *",
+    "@oppein-lib/op-upload": "0.1.18",
+    "@vueuse/core": "^10.11.0",
+    "vue-demi": ">=0.14.8"
+  },
+  "dependencies": {
+    "@vueuse/core": "^10.11.0",
+    "js-base64": "3.7.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

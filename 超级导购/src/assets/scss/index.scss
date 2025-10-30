@@ -1,0 +1,136 @@
+@import './base.scss';
+@import './flex.scss';
+@import './brandCategory.scss';
+
+page {
+  background-color: #f1f3f5;
+}
+
+.uni-page-head,
+.uni-tabbar,
+.uni-app--maxwidth {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.u-cell__body {
+  padding: 12rpx 24rpx !important;
+}
+
+.u-collapse-item__content__text {
+  padding: 12rpx !important;
+}
+
+.op-full-page {
+  height: 100%;
+  @include flex(column);
+}
+
+.op-height-100vh {
+  height: 100vh;
+}
+
+.safe-bottom {
+  margin-bottom: constant(safe-area-inset-bottom);
+  /* 兼容 iOS < 11.2 */
+  margin-bottom: env(safe-area-inset-bottom);
+  /* 兼容 iOS >= 11.2 */
+}
+
+.bottom-btn-safe-margin-bottom {
+  margin-bottom: calc(constant(safe-area-inset-bottom) + 24rpx);
+  /* 兼容 iOS < 11.2 */
+  margin-bottom: calc(env(safe-area-inset-bottom) + 24rpx);
+  /* 兼容 iOS >= 11.2 */
+}
+
+.safe-padding-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  /* 兼容 iOS < 11.2 */
+  padding-bottom: env(safe-area-inset-bottom);
+  /* 兼容 iOS >= 11.2 */
+}
+
+.bottom-btn-safe-padding-bottom {
+  padding-bottom: calc(constant(safe-area-inset-bottom) + 24rpx);
+  /* 兼容 iOS < 11.2 */
+  padding-bottom: calc(env(safe-area-inset-bottom) + 24rpx);
+  /* 兼容 iOS >= 11.2 */
+}
+
+.op-border-box {
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  /* Firefox */
+  -webkit-box-sizing: border-box;
+  /* Safari */
+}
+
+.op-required:before {
+  content: '*';
+  color: red;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+.op-required-after:after {
+  content: '*';
+  color: red;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+.op-phone {
+  font-size: 24rpx;
+  font-weight: 400;
+  color: #0e8ee9;
+}
+
+.op_tag {
+  font-size: 24rpx;
+  font-weight: 400;
+  padding: 4rpx 8rpx;
+  border-radius: 4rpx;
+  background: #f5f5f5;
+}
+
+.op-color-main {
+  color: $u-primary;
+}
+.op-relative {
+  position: relative;
+}
+.op-absolute {
+  position: absolute;
+}
+.op-bg-color {
+  background: $control_color !important;
+}
+.op-bg-fff {
+  background: #ffffff !important;
+}
+.op-bg-color-wxwork {
+  background: $wxwork_color !important;
+}
+
+// 右上角添加按钮样式
+.package-custom--add {
+  position: absolute;
+  right: -24rpx;
+  top: -24rpx;
+  padding: 15rpx;
+  z-index: 1;
+}
+.package-custom--add-bg {
+  width: 32rpx;
+  height: 32rpx;
+  border-radius: 99rpx;
+  background-color: #fff;
+}
+
+.tpl_common_text {
+  padding: 24rpx;
+  margin: 24rpx;
+  background: #fff;
+  border-radius: 16rpx;
+}

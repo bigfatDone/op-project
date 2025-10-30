@@ -1,0 +1,38 @@
+{
+  "projectName": "",
+  "name": "",
+  "pages": {
+    "list": true,
+    "detail": true,
+    "dialogDetail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "",
+    "read": "",
+    "delete": ""
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "label": "",
+      "collapse": "",
+      "property": "",
+      "type": "",
+      "options": [],
+      "dict": "",
+      "search": false,
+      "extra": {
+        "businessType": ""
+      }
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "",
+      "property": "",
+      "valueProperty": ""
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "root": true,
+  "parser": "vue-eslint-parser",
+  "parserOptions": {
+    "parser": "@typescript-eslint/parser"
+  },
+  "extends": [
+    "eslint:recommended",
+    "plugin:vue/vue3-essential",
+    "@vue/eslint-config-typescript",
+    "prettier"
+  ],
+  "plugins": [
+    "@typescript-eslint",
+    "prettier"
+  ],
+  "globals": {
+    "opCollect": true
+  },
+  "rules": {
+    "no-prototype-builtins": "off",
+    "no-redeclare": "off",
+    "no-undef": "off",
+    "no-inner-declarations": "off",
+    "vue/multi-word-component-names": "off",
+    "vue/require-v-for-key": "off",
+    "vue/valid-v-for": "off",
+    "prettier/prettier": [
+      1,
+      {
+        "semi": false,
+        "singleQuote": true,
+        "trailingComma": "es5",
+        "printWidth": 100,
+        "arrowParens": "avoid"
+      }
+    ]
+  }
+}

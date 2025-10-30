@@ -1,0 +1,82 @@
+# 0.1.0 (2022-05-11)
+
+
+### Bug Fixes
+
+* 驳回逻辑bug ([8fa8a30](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/8fa8a303b980dab26b1ff073f48f297eea38a6f8))
+* 发起流程回调数据结构错误问题处理 ([b4d288f](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/b4d288f77b14c25102cc7a0972d30c58465e525f))
+* 流程审核人员异常选择处理后为清空用户的问题 ([6f1e9e2](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/6f1e9e2364cbb9a932763cbcee9319e552520d9f))
+* 流程实例管理组件返回emit问题，一起相关前置判断 ([2f791c1](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/2f791c105dc4fda0cda6952cc7d71f970b2f8fbf))
+* 流程图节点信息展示位置偏移，节点获取错误问题，popup编辑展示问题 ([8228a05](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/8228a05dfe6a0415cd2bf3a4614dac204c8338ca))
+* 流程图节点信息展示位置偏移，节点获取错误问题，popup编辑展示问题 ([403b665](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/403b6651aa1483021be66ac82a412ee16b2c35da))
+* 流程图节点信息展示位置偏移，节点获取错误问题，popup编辑展示问题 ([ea2d8f7](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/ea2d8f7eb2d8bbd23e04c20ce9bb244aa888c7b6))
+* 流程图展示定位计算优化 ([8126ab4](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/8126ab4ecf263a25eb92b68fe735725745daab0f))
+* 流程图展示z-index, call:this ([037e20b](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/037e20b8fbc1fff26ca7d089bd46c681d7c255e1))
+* 流程图展示z-index, call:this ([bc41ff4](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/bc41ff48b511adb557789a55db876f2bafa991b5))
+* 任务处理操作，返回按钮样式，其他回调调整 ([42f27f8](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/42f27f8255a542e276a2a6d16ad926e068567223))
+* 修复实例流程更新提示，以及样式z-index问题. ([07875e2](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/07875e2b316c141d0184f19a9a3d817d3b06d1dc))
+* dynamic-dialog组件内样式冲突 ([d13307b](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/d13307b5100535e744ee9e31d0c575290da50c75))
+* emit入参数据错误 ([7573e83](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/7573e83ad256bd950ad1e81427370f3da26743bd))
+* query args string transform boolean ([0fcb5c4](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/0fcb5c4be738172d671259014fa18f094d278d83))
+* query args string transform boolean ([34d2599](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/34d259902f01a031b0eeee378f6dc2e2a97a5e2e))
+
+
+### Features
+
+* 驳回交互调整 ([73ee9db](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/73ee9dbe874eefcec9542fb2b46cb4f0fe03df8c))
+* 处理记录序号更改为降序 ([cd63beb](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/cd63bebf33078e08cf01e0f4e0ecf2cf50a8d92c))
+* 处理记录组件支持洗新增支持可以配置隐藏处理人、处理意见，默认均展示，props：hiddenComment、hiddenAssignee ([d922ef0](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/d922ef08055d9da0c3ac3ba4c2149cd62a24837c))
+* 发起流程保存草稿操作新增loading ([4b43385](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/4b433857400ee1fcc8f507baaaeb0691a58f0096))
+* 发起流程操作，错误handle error为提供事件，默认弹出错误。 ([0dcac56](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/0dcac560edf42cd3a1b33c3c86da9705cc924365))
+* 流程处理逻辑重构，设计全部任务处理操作逻辑，一场逻辑 ([bbc27b5](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/bbc27b5fdebb170f0faee3b74dc4d6f6d1159989))
+* 流程单管理列表表头属性 ([dfce0db](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/dfce0dba5d99830ce61622545e05ab21bbdcdc01))
+* 流程发起按钮增加前置脚本校验 ([594c24b](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/594c24b83876c3b268538670091d8160f3ad3703))
+* 流程任务审核，下一步节点为网关，多个任何人异常，支持同时分步非配置功能 ([29a3863](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/29a3863032ae4e4c42c87186701c2613f2980e52))
+* 流程实例管理组件字段label显示更新 ([5d551e5](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/5d551e519eead0981a0244b6fc102fb500ce5bd8))
+* 流程实例列表，任务管理列表，新增回车change搜索，文字更新 ([7f6d3e7](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/7f6d3e74bc733f2827159678cef1fca03c2e1c16))
+* 流程图节点信息展示针对窗口边距做了优化展示。 ([0f16efe](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/0f16efe293a3e2a2ab84248e57e7e43b9ec1a01f))
+* 任务表单title新增prop属性 ([93fa361](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/93fa3612af4f143c5085272a818d99b73bab317d))
+* 任务管理、实力管理列表新增id搜索 ([3211ae1](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/3211ae1494e536ceef7c8bc1b27941c7a35a571a))
+* 任务管理、实例管理列表新增权限按钮控制（编辑、挂起/激活、删除、终止、更改执行人），新增tenantId过滤应用数据 ([28daf43](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/28daf43fe86fa8f56baca906c0b516efc5086000))
+* 任务管理列表TODO类型新增更新执行人 ([a29e93f](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/a29e93f11816a1c1ce670697116c14f5b929150c))
+* 删除多余代码 ([df04c11](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/df04c11a7b52ea4e2454cdb1269e96906a6db892))
+* 审批流程操作，如人员离职，或者不可用时选择人员操作增加节点和原因信息提示。 ([5811239](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/5811239415f6de3856c612c745d75030e1cb5ad0))
+* 通过草稿发起流程，需要上送businessKey参数 ([7b65734](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/7b6573440f0d974becffea705fce5143954ad633))
+* 完成子表特殊权限控制 ([5be4a83](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/5be4a837b06c4d47e54787e927821c19929707e1))
+* 完成pc端的相关流程组件开发 ([5776530](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/577653067b035468b49f88ee0b5c65c7a75d05e2))
+* 完善发起流程时的前置脚本逻辑 ([19110d4](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/19110d4b5059a7967c12ec0c94b389571b731462))
+* 新增定义id发起流程，其他改代码格式修改 ([886dbae](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/886dbae5204832e906f7b3836b4da569a5dec673))
+* 新增根据流程定义获取默认节点迁至操作脚本接口。适配指定定义版本发起定义的操作。 ([6b057fd](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/6b057fdc5f2a08535bc1c0c0d44e079e55348a32))
+* 新增根据流程定义获取默认节点迁至操作脚本接口。适配指定定义版本发起定义的操作。 ([3e92e97](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/3e92e970acf605e87507534573d078cf23092c22))
+* 新增根据流程定义获取默认节点迁至操作脚本接口。适配指定定义版本发起定义的操作。 ([301a1ea](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/301a1eacf5d6b4225a5d35c79e58b5a438d59240))
+* 新增工作流任务管理组件：flow-tasks ([7bd3df8](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/7bd3df85ae9985425b3469048cf13b9f03ded85a))
+* 新增流程实例组件，可路由query传参/props传递 ([2b7f82f](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/2b7f82ff6b804f578070b5e4aaae90104d00ce76))
+* 修复赋值报错 ([7a12a36](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/7a12a36b05810b48ae85826fe0352862d8320ada))
+* 修复没有脚本表单的bug ([d137d21](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/d137d21239763ffd39981037161c61cee0654403))
+* 修复移动端媒体查询宽度判断 ([d77d979](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/d77d979975873f44be3a05ff5500af9fd329c8c6))
+* 修复defaultFormData自带id的问题 ([937914d](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/937914df2b14acbc2b2ff56854b3ab4be9893567))
+* 修复row_readonly是，input后缀的显示错误 ([eb83e28](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/eb83e28c4a8ff4d84706d82f6b2b40d66a526256))
+* 修复taget.classList遍历时报错 ([88d0f39](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/88d0f3943f72247b2f93b3937f447ce3a32280b6))
+* 应用实例列表序号更改为降序 ([c63cf5b](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/c63cf5b2b9726d10b44777980dbb6e5bfceda093))
+* 增加是否隐藏保存草稿按钮 ([cd4614f](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/cd4614fe7d733e64f9b11c762f0bc0af21020976))
+* 增加defaultFormData，支持初始化数据的需求 ([a6f76c8](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/a6f76c8c2fed4d76f45e64c67a9ba0808e4e671a))
+* 增加relate-process ([dc8ce40](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/dc8ce404ad3320be270ce970033d5ffe6d936e62))
+* 增加setFirstOptionVal配置，数据字典和下拉框支持加载时获取第一个选项值 ([79a731e](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/79a731efb221c525d4e51302fa31aad4564acd60))
+* 支持强制选人操作处理任务审核 ([a89c3a1](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/a89c3a167dc2c9d8eb19b2a6880a754e40d77d54))
+* 支持强制选人操作处理任务审核 ([638e9f3](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/638e9f3cf9785d7b1e2039df5afd36dba3f996c0))
+* 支持强制选人操作处理任务审核 ([bfec74a](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/bfec74aee72702cfd927a8038f6bbf2e24c591a8))
+* 支持强制选人操作处理任务审核 ([de74de7](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/de74de751360c60e45fca4614a94e26e8088ec4f))
+* add before action for flow start. ([b5c3e3f](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/b5c3e3f59c0d18df9ba7768d2cf5b6dd69024edf))
+* add flow instance and editor dialog ([6ca1d65](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/6ca1d65d69adf4525f2f66ed9de3f8f2b1c3ceee))
+* add to read action button for FormContent.vue component. ([4b27dba](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/4b27dba30e8bae7d4dba0b4c304cc68e394fb063))
+* add toReader prop for FormContent. ([6f3849f](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/6f3849f7eb0112a2f06a4d24abe5ec7125fe18fc))
+* input完成流水号绑定逻辑 ([bd33abd](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/bd33abda008fa6c5151da009139b83f0da0c2ad6))
+* v-runtime-template本地维护 ([72a2281](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/72a22815481bcc668c36c643bc9ce43cca6e8876))
+
+
+### Reverts
+
+* Revert "Publish" ([e81d1f1](http://gitlab.oppein.com/Front-End-Team-MIMD/lerna-op-lib/commit/e81d1f1967915421aae7cbc49a99b41570bade08))
+
+
+

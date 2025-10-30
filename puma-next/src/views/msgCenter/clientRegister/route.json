@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "MsgCenterAppList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "MsgCenterAppDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

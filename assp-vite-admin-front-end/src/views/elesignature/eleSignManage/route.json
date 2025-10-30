@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "EleSignManageList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "EleSignManageDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true
+    }
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "path": "list",
+    "name": "EleDeliverManageList",
+    "meta": {
+      "title": ""
+    }
+  },
+  {
+    "path": "detail/:type",
+    "name": "EleDeliverManageDetail",
+    "props": true,
+    "meta": {
+      "title": "",
+      "hidden": true,
+      "noKeepAlive": true,
+    }
+  },
+]

@@ -1,0 +1,9 @@
+export * from './form'
+export * from './table'
+{{#if createPages.detail}}
+export * from './permission'
+{{else}}
+  {{#if createPages.dialogDetail}}
+export * from './permission'
+  {{/if}}
+{{/if}}

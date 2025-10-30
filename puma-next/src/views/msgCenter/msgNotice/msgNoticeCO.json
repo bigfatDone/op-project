@@ -1,0 +1,121 @@
+{
+  "projectName": "msgcenter",
+  "name": "smsNotice",
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "msgcenter/notice/pageSmsNotice",
+    "read": "",
+    "delete": ""
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "property": "traceId",
+      "label": "traceId",
+      "type": "input"
+    },
+    {
+      "property": "sysPlatform",
+      "label": "系统",
+      "type": "input"
+    },
+    {
+      "property": "sysModule",
+      "label": "模块",
+      "type": "input"
+    },
+    {
+      "property": "sysNode",
+      "label": "节点",
+      "type": "input"
+    },
+    {
+      "property": "receiverId",
+      "label": "手机号",
+      "type": "input"
+    },
+    {
+      "property": "title",
+      "label": "标题",
+      "type": "input"
+    },
+    {
+      "property": "content",
+      "label": "内容",
+      "type": "input"
+    },
+    {
+      "property": "pushResult",
+      "label": "推送结果",
+      "type": "input"
+    },
+    {
+      "property": "createDt",
+      "label": "创建时间",
+      "type": "input"
+    },
+    {
+      "property": "lastUpdateDt",
+      "label": "最后更新时间",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    {
+      "prop": "traceId",
+      "label": "traceId",
+      "width": 140
+    },
+    {
+      "prop": "sysPlatform",
+      "label": "系统",
+      "width": 140
+    },
+    {
+      "prop": "sysModule",
+      "label": "模块",
+      "width": 140
+    },
+    {
+      "prop": "sysNode",
+      "label": "节点",
+      "width": 140
+    },
+    {
+      "prop": "receiverId",
+      "label": "手机号",
+      "width": 140
+    },
+    {
+      "prop": "title",
+      "label": "标题",
+      "width": 140
+    },
+    {
+      "prop": "content",
+      "label": "内容",
+      "width": 140
+    },
+    {
+      "prop": "pushResult",
+      "label": "推送结果",
+      "width": 140
+    },
+    {
+      "prop": "createDt",
+      "label": "创建时间",
+      "width": 140
+    },
+    {
+      "prop": "lastUpdateDt",
+      "label": "最后更新时间",
+      "width": 140
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "page": [
+        "/pages/home/index",
+        "/pages-business/charging/index",
+        "/pages-my/order-query/index"
+    ],
+    "h5": [
+        "constructionPunch/myPunch/punchList",
+        "crm1cs"
+    ],
+    "fn": [
+        "sale-tool-frontend/dianshangpaidan",
+        "sale-tool-frontend/xuexizhongxin",
+        "sale-tool-frontend/study-map",
+        "sale-tool-frontend/chaojidaogouxueyuan",
+        "sale-tool-frontend/zhixuetang",
+        "sale-tool-frontend/yunpaipingtai",
+        "sale-tool-frontend/asspdianjiang",
+        "sale-tool-frontend/yijianfankui",
+        "sale-tool-frontend/dingdanchaxun",
+        "sale-tool-frontend/anzhuanggongju"
+    ]
+}

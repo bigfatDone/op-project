@@ -1,0 +1,35 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Instructions
+
+During your interaction with the user, if you find anything reusable in this project (e.g. version of a library, model name), especially about a fix to a mistake you made or a correction you received, you should take note in the `Lessons` section in the `docs/lessons.md` file so you will not make the same mistake again. 
+
+You should also use the `docs/scratchpad.md` file as a Scratchpad to organize your thoughts. Especially when you receive a new task, you should first review the content of the Scratchpad, clear old different task if necessary, first explain the task, and plan the steps you need to take to complete the task. You can use todo markers to indicate the progress, e.g.
+[X] Task 1
+[ ] Task 2
+
+Also update the progress of the task in the `docs/scratchpad.md` when you finish a subtask.
+Especially when you finished a milestone, it will help to improve your depth of task accomplishment to use the Scratchpad to reflect and plan.
+The goal is to help you maintain a big picture as well as the progress of the task. Always refer to the Scratchpad when you plan the next step.
+
+# How to Create Task
+
+User will introduce the requirement task document (in Markdown format) in the context. There are multiple functional points within the requirement task document, and each functional point has the following session.
+- 需求描述
+- 逻辑新增
+- 逻辑变更
+- 原代码文件内容
+- 后端接口
+- 流程图
+
+After you receive the document file, you need to understand and analyze the document according to the following steps.
+1. It is necessary to read the requirement description.
+2. Understand and analyze `新增逻辑`、`逻辑变更`、`原代码文件内容` and `后端接口` session. Output the Mermaid flowchart code to the `流程图` session of each functional point.
+3. Finally, create a task list markdown file in the `docs/task-list` directory with the same name as the requirement task document, and output the multiple task content to the task list markdown file.
+
+
+
+

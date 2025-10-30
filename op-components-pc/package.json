@@ -1,0 +1,71 @@
+{
+  "name": "pnpm-monorepo",
+  "version": "1.0.0",
+  "private": "true",
+  "description": "欧派统一公共组件库",
+  "main": "index.js",
+  "scripts": {
+    "plop": "plop",
+    "pre": "pnpm changeset pre enter alpha",
+    "pre:exit": "pnpm changeset pre exit",
+    "bump:pre": "pnpm changeset && pnpm changeset version",
+    "bump": "pnpm changeset version && pnpm install",
+    "change": "changeset",
+    "docs:dev": "vuepress dev docs",
+    "docs:build": "vuepress build docs",
+    "build": "npm run build:libs && npm run build:components && npm run docs:build",
+    "build:packages": "npm run build:libs && npm run build:components",
+    "build:libs": "pnpm -r --filter '@oppein-lib/*' build",
+    "build:components": "pnpm -r --filter '@oppein/*' build",
+    "lint:fix": "eslint ./packages/* --ext .js,.ts,.vue --fix",
+    "prepare": "husky install",
+    "release": "npm run build:packages && pnpm -r publish --access=public",
+    "release:only": "pnpm changeset publish"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.{js,ts,vue,html}": [
+      "eslint --fix --color",
+      "git add"
+    ]
+  },
+  "engines": {
+    "pnpm": ">=6"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.17.8",
+    "@babel/eslint-parser": "^7.17.0",
+    "@types/node": "^17.0.22",
+    "@typescript-eslint/eslint-plugin": "^5.16.0",
+    "@typescript-eslint/parser": "^5.16.0",
+    "ali-oss": "^6.16.0",
+    "axios": "^0.24.0",
+    "babel-plugin-import": "^1.13.3",
+    "core-js": "^2.6.12",
+    "element-ui": "^2.15.8",
+    "eslint": "^7.32.0",
+    "eslint-config-prettier": "^8.5.0",
+    "eslint-plugin-prettier": "^3.4.1",
+    "eslint-plugin-vue": "^8.5.0",
+    "husky": "^7.0.4",
+    "lint-staged": "^12.3.7",
+    "plop": "^3.1.1",
+    "rimraf": "^2.7.1",
+    "vue-demi": "~0.13.11",
+    "vite-plugin-dts": "^0.9.10",
+    "vue-eslint-parser": "^8.3.0",
+    "vuepress": "^1.9.7",
+    "vuepress-plugin-auto-sidebar": "^2.3.2",
+    "@vue/runtime-dom": "~3.2.47"
+  },
+  "dependencies": {
+    "@changesets/cli": "^2.21.1",
+    "commander": "^9.4.1"
+  }
+}

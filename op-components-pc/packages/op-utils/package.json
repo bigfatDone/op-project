@@ -1,0 +1,51 @@
+{
+  "name": "@oppein/op-utils",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "main": "./dist/index.umd.js",
+    "registry": "http://10.10.2.120:8081/repository/op-utilities-lib/"
+  },
+  "main": "./dist/index.umd.js",
+  "module": "./dist/index.es.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.es.js"
+    }
+  },
+  "version": "1.0.201",
+  "scripts": {
+    "nvm": "nvm use 16.16.0 && timeout /T 1 /NOBREAK",
+    "dev": "npm run nvm && vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "release": "npm run nvm && pnpm run build && pnpm version patch && pnpm publish --access=public --no-git-checks",
+    "yapi": "npm run nvm && yapi-to-code -p ./yapi-to-code.config.cjs -i 71741 -w append"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^2.5.13",
+    "@types/lodash-es": "^4.17.12",
+    "axios": "^1",
+    "deepmerge": "^4.2.2",
+    "miniprogram-api-typings": "^3.5.0",
+    "rollup-plugin-visualizer": "^5.5.2",
+    "typescript": "^4.5.4",
+    "vite": "^2.6.4",
+    "vite-plugin-dts": "^0.9.3",
+    "vue-demi": "^0.14.6",
+    "vue-router": "^3.5.3",
+    "yapi-to-code": "^1.0.3"
+  },
+  "peerDependencies": {
+    "axios": "^1 || ^0",
+    "vue-demi": "^0.14.6"
+  },
+  "dependencies": {
+    "axios-interceptor": "3.0.24",
+    "jszip": "^3.10.1",
+    "lodash-es": "^4"
+  }
+}

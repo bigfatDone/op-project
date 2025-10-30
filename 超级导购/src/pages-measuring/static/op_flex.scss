@@ -1,0 +1,74 @@
+
+.op_flex {
+  display: flex!important;
+}
+.op_flex1 {
+  flex: 1!important;
+}
+.op_flex2 {
+  flex: 2!important;
+}
+.op_flex_center {
+  display: flex!important;
+  align-items: center!important;
+  justify-content: center!important;
+}
+.op_inline_block {
+  display: inline-block;
+}
+.op_position_relative {
+  position: relative;
+  box-sizing: border-box;
+}
+.op_position_absolute {
+  position: absolute;
+  box-sizing: border-box;
+}
+.op_position_fixed {
+  position: fixed;
+  box-sizing: border-box;
+}
+// op-col-**(1~12) 与u-col类似
+@for $i from 1 through 12 {
+  $size: 100 / 12 * $i;
+  .op_col_#{$i} {
+    @extend .op_position_relative;
+    @extend .op_inline_block;
+    width: unquote($size + '%') !important;
+  }
+}
+.op_width100, .op_width_100 {
+  width: 100%;
+}
+.op_height100, .op_height_100 {
+  height: 100vh;
+}
+.op_min_height100 {
+  min-height: 100vh;
+}
+.op_overflow_yscroll {
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch !important;
+}
+// z-index 9~999999
+.op_zindex9 {
+  z-index: 9;
+}
+.op_zindex99 {
+  z-index: 99;
+}
+.op_zindex999 {
+  z-index: 999;
+}
+.op_zindex9999 {
+  z-index: 9999;
+}
+.op_zindex99999 {
+  z-index: 99999;
+}
+.op_rotate90 {
+  -webkit-transform: rotate(90deg);
+  transform: rotate(90deg);
+  -webkit-transition: -webkit-transform 0.3s;
+  transition: transform 0.3s;
+}

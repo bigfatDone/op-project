@@ -1,0 +1,8 @@
+
+node_modules
+dist
+/dist.zip
+/.idea
+/.idea/codeStyles/codeStyleConfig.xml
+/.idea/git_toolbox_prj.xml
+/.idea/misc.xml

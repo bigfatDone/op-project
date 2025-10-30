@@ -1,0 +1,134 @@
+{
+  "projectName": "marketSubsidy",
+  "name": "detailList",
+  "pages": {
+    "list": true,
+    "detail": false,
+    "dialogDetail": false
+  },
+  "api": {
+    "create": "",
+    "update": "",
+    "records": "/assp-portal-eureka/assp/subsidiesProject/v1/pageFindActiveByESAndAuth",
+    "read": "",
+    "delete": ""
+  },
+  "collapse": [],
+  "formConfig": [
+    {
+      "label": "流程状态",
+      "collapse": "",
+      "property": "status",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "bpm状态",
+      "collapse": "",
+      "property": "status",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "门店编码",
+      "collapse": "",
+      "property": "status",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "门店名称",
+      "collapse": "",
+      "property": "",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "流程编号",
+      "collapse": "",
+      "property": "id",
+      "type": "input",
+      "options": []
+    },
+    {
+      "label": "标题",
+      "collapse": "",
+      "property": "title",
+      "type": "input",
+      "options": []
+    }
+  ],
+  "tableConfig": [
+    {
+      "label": "标题",
+      "property": "name",
+      "valueProperty": ""
+    },
+    {
+      "label": "流程编号",
+      "property": "di",
+      "valueProperty": ""
+    },
+    {
+      "label": "审核状态",
+      "property": "statusName",
+      "valueProperty": ""
+    },
+    {
+      "label": "申请商场",
+      "property": "dyfo_ad_subsidy_assp_ba.org_name",
+      "valueProperty": ""
+    },
+    {
+      "label": "商场组织编码",
+      "property": "dyfo_ad_subsidy_assp_ba.shop_name",
+      "valueProperty": ""
+    },
+    {
+      "label": "店面名称",
+      "property": "dyfo_ad_subsidy_assp_ba.shop_name",
+      "valueProperty": ""
+    },
+    {
+      "label": "店面编码",
+      "property": "dyfo_ad_subsidy_assp_ba.shop_code",
+      "valueProperty": ""
+    },
+    {
+      "label": "所属事业部",
+      "property": "dyfo_ad_subsidy_assp_ba.belong_classify_type_name",
+      "valueProperty": ""
+    },
+    {
+      "label": "所属线别",
+      "property": "dyfo_ad_subsidy_assp_ba.belong_classify",
+      "valueProperty": ""
+    },
+    {
+      "label": "关联活动",
+      "property": "dyfo_ad_subsidy_assp_ba.activity_name",
+      "valueProperty": ""
+    },
+    {
+      "label": "当前处理人",
+      "property": "groupUserName",
+      "valueProperty": ""
+    },
+    {
+      "label": "填报提交时间",
+      "property": "startTime",
+      "valueProperty": "",
+      "type": "date"
+    },
+    {
+      "label": "当前节点",
+      "property": "groupTaskName",
+      "valueProperty": ""
+    },
+    {
+      "label": "bpm创建",
+      "property": "dyfo_subsidy_bpm.bpmStatus",
+      "valueProperty": ""
+    }
+  ]
+}

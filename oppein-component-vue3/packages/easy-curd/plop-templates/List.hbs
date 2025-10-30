@@ -1,0 +1,217 @@
+<script setup lang="tsx">
+import { OpAdvanceSearch, OpColumn, OpImportButton, OpTable, OpTableHeaderConfig } from '@oppein/vue-component-plus'
+import { ref, onMounted } from 'vue'
+import { Download, Plus, Refresh, Search } from '@element-plus/icons-vue'
+import { ElMessage } from 'element-plus'
+{{#if createPages.detail}}
+import { useRouter } from 'vue-router'
+{{/if}}
+import { use{{name}}Form, use{{name}}Table } from './composables'
+
+{{#if createPages.dialogDetail}}
+import { useDetailDialog } from './components/DetailDialog'
+const { openDetailDialog } = useDetailDialog()
+{{/if}}
+
+{{#if createPages.detail}}
+// FIXME: 这里要跟路由配置的name一致
+defineOptions({
+  name: '{{name}}List',
+})
+
+const router = useRouter()
+{{/if}}
+
+const { searchConfig } = use{{name}}Form()
+const { header, data, tableId, search, paginationSearch, total, loading, pagination } = use{{name}}Table()
+
+const opTableRef = ref()
+
+// 高级搜索
+const { getAdvanceParams, AdvanceButton, resetParams, SimpleCondition, getSimpleParams } = OpAdvanceSearch(searchConfig, ['{{firstSearchKey}}'], {
+  componentId: tableId,
+})
+async function handleAdvanceSearch() {
+  const res = await getAdvanceParams()
+  if (res.status) {
+    search(res.data)
+  }
+}
+
+async function handleSearch() {
+  const { data: params } = await getSimpleParams()
+  search(params)
+}
+
+async function handleReset() {
+  resetParams()
+  handleSearch()
+}
+
+// 新增
+async function handleAdd() {
+  // FIXME: 根据需求需要自行调整跳转逻辑
+  {{#if createPages.dialogDetail}}
+  const { status } = await openDetailDialog('add')
+  if (status) {
+    handleSearch()
+  }
+  {{/if}}
+  {{#if createPages.detail}}
+  router.push({
+    name: '{{name}}Detail',
+    params: {
+      type: 'add',
+    },
+  })
+  {{/if}}
+}
+
+async function handleEdit(row: any) {
+  // FIXME: 根据需求需要自行调整跳转逻辑
+  {{#if createPages.dialogDetail}}
+  const { status } = await openDetailDialog('edit', row)
+  if (status) {
+    handleSearch()
+  }
+  {{/if}}
+  {{#if createPages.detail}}
+  router.push({
+    name: '{{name}}Detail',
+    query: {
+      id: row.id,
+    },
+    params: {
+      type: 'edit',
+    },
+  })
+  {{/if}}
+}
+
+async function handleDelete(row: any) {
+  console.log('删除', row)
+  ElMessage.success('删除成功')
+  handleSearch()
+}
+
+async function handleView(row: any) {
+  // FIXME: 根据需求需要自行调整跳转逻辑
+  {{#if createPages.dialogDetail}}
+  openDetailDialog('view', row)
+  {{/if}}
+  {{#if createPages.detail}}
+  router.push({
+    name: '{{name}}Detail',
+    query: {
+      id: row.id,
+    },
+    params: {
+      type: 'view',
+    },
+  })
+  {{/if}}
+}
+async function handleExport() {
+  console.log('导出')
+}
+async function handleImport(file: any) {
+  console.log('导入', file)
+}
+
+onMounted(() => {
+  handleSearch()
+})
+</script>
+
+<template>
+  <div class="base-table">
+    <el-card shadow="hover" class="search-area">
+      <el-row :gutter="10">
+        <SimpleCondition />
+        <el-col :lg="8" :md="24" :sm="24" :xl="8" :xs="24">
+          <div class="text-right lt-xl:mt-2">
+            <el-button :icon="Search" type="primary" plain @click="handleSearch">
+              搜索
+            </el-button>
+            <AdvanceButton class="mx-2" @click="handleAdvanceSearch" />
+            <el-button :icon="Refresh" plain @click="handleReset">
+              重置
+            </el-button>
+          </div>
+        </el-col>
+      </el-row>
+    </el-card>
+    <el-card shadow="hover" class="table-area">
+      <template #header>
+        <el-row :gutter="10" class="w-full">
+          <el-col :span="6">
+            <div class="ml-2 mt-2">
+              {{!-- 这里可以添加表格标题 --}}
+            </div>
+          </el-col>
+          <el-col :span="18" class="text-right">
+            <el-button :icon="Plus" type="primary" plain @click="handleAdd">
+              新增
+            </el-button>
+            <OpImportButton class="mx-3" @import="handleImport" />
+            <el-button :icon="Download" @click="handleExport">
+              导出
+            </el-button>
+            <OpTableHeaderConfig class="ml-3" :table-id="tableId" :table-ref="opTableRef" />
+          </el-col>
+        </el-row>
+      </template>
+      <OpTable ref="opTableRef" :data="data" :table-id="tableId" :loading="loading" :bottom-offset="100">
+        <OpColumn
+          v-for="column in header"
+          :key="column.prop"
+          align="center"
+          :width="column.width"
+          :type="column.type"
+          :label="column.label"
+          :prop="column.prop"
+        />
+        <OpColumn
+          fixed="right"
+          label="操作"
+          header-align="center"
+          width="200"
+        >
+          <template #default="scope">
+            <div class="my-1 bg-white">
+              <el-button
+                size="small"
+                type="primary"
+                plain
+                @click="handleEdit(scope.row)"
+              >
+                编辑
+              </el-button>
+              <el-button size="small" @click="handleView(scope.row)">
+                查看
+              </el-button>
+              <el-popconfirm width="200px" title="确定删除该数据吗？" @confirm="handleDelete(scope.row)">
+                <template #reference>
+                  <el-button type="danger" size="small" plain>
+                    删除
+                  </el-button>
+                </template>
+              </el-popconfirm>
+            </div>
+          </template>
+        </OpColumn>
+      </OpTable>
+      <div class="flex justify-end">
+        <el-pagination
+          v-model:page-size="pagination.pageSize"
+          v-model:current-page="pagination.pageNo"
+          background
+          layout="total, prev, pager, next, sizes"
+          :total="total"
+          class="mt-2"
+          @change="paginationSearch"
+        />
+      </div>
+    </el-card>
+  </div>
+</template>

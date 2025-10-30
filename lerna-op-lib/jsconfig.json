@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "~webForm/*": ["./packages/web-form/src/*"],
+      "~hotentUi/*": ["./packages/hotent-ui/src/*"]
+    },
+    "target": "esnext",
+    "module": "commonjs"
+  },
+  "include": [
+    "./packages/**/*"
+  ],
+  "exclude": [
+    "node_modules", "lib", "dist", "./packages/**/lib", "./packages/**/dist"
+  ]
+}

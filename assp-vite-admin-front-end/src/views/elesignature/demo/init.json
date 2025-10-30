@@ -1,0 +1,80 @@
+{
+  "name": "eleTemplateManage",
+  "api": {
+    "create": "/comprehensive/elec/contract/template/create",
+    "update": "/comprehensive/elec/contract/template/publish",
+    "records": "/comprehensive/elec/contract/template/pageFindByCriteria",
+    "delete": "/comprehensive/elec/contract/template/delete",
+    "read": "/comprehensive/elec/contract/template/getById"
+  },
+  "pages": {
+    "list": true,
+    "detail": true,
+    "dialogDetail": false
+  },
+  "formConfig": [
+    {
+      "label": "所属事业部",
+      "property": "belongMarketClassify",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "模板类型",
+      "property": "type",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "状态",
+      "property": "status",
+      "type": "select",
+      "options": []
+    },
+    {
+      "label": "更新时间",
+      "property": "lastUpdateDt",
+      "type": "datePicker",
+      "options": []
+    },
+    {
+      "label": "请输入电子签模板ID/电子签模板名称关键字",
+      "property": "keyword",
+      "type": "input"
+    }
+  ],
+  "tableConfig": [
+    { "label": "序号", "width": 50, "type": "index" },
+    { "label": "电子签模板ID", "prop": "businessKey", "width": 150 },
+    {
+      "label": "电子签模板名称",
+      "prop": "name",
+      "minWidth": 200,
+      "showTooltip": true
+    },
+    { "label": "所属事业部", "prop": "belongMarketClassifyName", "width": 150 },
+    { "label": "模板类型", "prop": "type", "width": 120 },
+    { "label": "状态", "prop": "status", "width": 100 },
+    { "label": "版本号", "prop": "version", "width": 120 },
+    {
+      "label": "更新时间",
+      "prop": "lastUpdateDt",
+      "width": 140
+    },
+    {
+      "label": "更新人",
+      "prop": "lastUpdator",
+      "width": 100
+    },
+    {
+      "label": "创建时间",
+      "prop": "busCreateDt",
+      "width": 140
+    },
+    {
+      "label": "创建人",
+      "prop": "busCreator",
+      "width": 100
+    }
+  ]
+}

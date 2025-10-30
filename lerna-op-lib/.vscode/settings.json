@@ -1,0 +1,12 @@
+{
+  "path-intellisense.mappings": {
+    "@": "${workspaceRoot}/src",
+    "~webForm": "${workspaceRoot}/packages/web-form/src",
+    "~hotentUi": "${workspaceRoot}/packages/new-hotent-ui"
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.formatOnSave": false,
+  "editor.formatOnPaste": false,
+}

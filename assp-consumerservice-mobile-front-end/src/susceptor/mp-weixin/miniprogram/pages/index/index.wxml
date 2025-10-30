@@ -1,0 +1,6 @@
+<navigator id="nav" url="plugin://assp-consumer-service/index">
+  售后服务
+</navigator>
+<navigator id="nav" url="/pages/webview/webview">
+    web-view
+</navigator>

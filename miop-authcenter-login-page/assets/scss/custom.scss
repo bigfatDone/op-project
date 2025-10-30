@@ -1,0 +1,32 @@
+:root {
+  --el-color-primary: #FF771C;
+  --el-color-primary-light-3: #e78a4c;
+  --el-color-primary-light-5: #e79660;
+  --el-color-primary-light-7: #e0a178;
+  --el-color-primary-light-8: #e0b192;
+  --el-color-primary-light-9: #ffffff;
+  --el-color-primary-dark-2: #FF771C;
+}
+:root:root {
+   --van-blue: #69BA8C;
+ }
+
+.system-title-container {
+  @apply font-sans h-[auto] w-full font-medium text-[30px] text-center text-gray-800 pb-1 tracking-wide block
+    <md:hidden
+  bg-clip-text text-transparent bg-gradient-to-r from-yellow-500 to-gray-700;
+  position: absolute;
+  top: -60px;
+  left: 0;
+  font-weight: 500;
+}
+.login-box{
+  @apply bg-white px-8 pb-4 rounded-md bg-opacity-90 shadow-2xl pt-8 z-666
+  md:(fixed top-44 right-52 w-[400px])
+  lg:(fixed top-44 right-52 w-[400px])
+  <md:(bg-opacity-95 mx-2);
+}
+
+// .page-container-bg {}
+// .system-title {}
+// .custom-login-position {}
